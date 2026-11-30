@@ -1,42 +1,6 @@
 {
   "company": [
     {
-      "id": "bfb0183296",
-      "mode": "company",
-      "platform": "Facebook - HelloFides",
-      "pillar": "lesson",
-      "hook": "We once posted the same offer three different ways.",
-      "photocard_text": "Same discount, three different framings. One clearly outperformed the others, and it wasn't the one anyone expected.",
-      "caption": "For one client we tested the same discount with three different framings in one week: one led with urgency, one with the savings amount, one with the problem it solved. The problem-led version, which nobody on the team expected to win, clearly outperformed the other two in engagement and messages received. It was a reminder that assumptions about what \"should\" work are worth testing rather than trusting on instinct. We run small tests like this regularly so decisions are based on what the audience actually responds to. Want help testing your next promotion a few ways? Message us.",
-      "hashtags": [
-        "#MarketingLessons",
-        "#SmallBusiness"
-      ],
-      "source": "",
-      "photo_query": "three sticky notes comparison desk",
-      "created_at": "2026-11-26T02:25:57.466602+06:00",
-      "posted": false,
-      "provider_used": "local_bank"
-    },
-    {
-      "id": "7456c85823",
-      "mode": "company",
-      "platform": "Facebook - HelloFides",
-      "pillar": "lesson",
-      "hook": "We learned not to post on a day we almost skipped.",
-      "photocard_text": "A short, low-effort post on a quiet day once outperformed a week of planned content, just by showing up consistently.",
-      "caption": "One week the planned content wasn't ready in time, and the easy choice would have been to skip posting that day entirely. Instead a short, simple post went up - a quick behind-the-scenes photo with a couple of honest lines - and it got more engagement than most of the carefully planned posts that same week. Planning still matters most of the time, but showing up consistently, even imperfectly, matters more than waiting for a perfect post. We now keep a few simple, low-effort post ideas in reserve for exactly these moments. Ask us how we build that backup plan into your schedule.",
-      "hashtags": [
-        "#SocialMediaManagement",
-        "#SmallBusiness"
-      ],
-      "source": "",
-      "photo_query": "behind the scenes workspace candid photo",
-      "created_at": "2026-11-26T02:25:57.466602+06:00",
-      "posted": false,
-      "provider_used": "local_bank"
-    },
-    {
       "id": "5d7a30c8b1",
       "mode": "company",
       "platform": "Facebook - HelloFides",
@@ -53,52 +17,392 @@
       "created_at": "2026-11-26T02:25:57.466602+06:00",
       "posted": false,
       "provider_used": "local_bank"
+    },
+    {
+      "id": "bf1dd3ad82",
+      "mode": "company",
+      "platform": "Facebook - HelloFides",
+      "pillar": "lesson",
+      "hook": "Trying to please everyone on social media satisfies no one.",
+      "photocard_text": "Broad messaging attracts nobody. Narrow focus builds real brand loyalty.",
+      "caption": "When founders try to appeal to every possible buyer, their social media content loses its edge. We have seen time and again that speaking directly to a specific audience creates stronger engagement than watering down your message. Stop trying to capture the whole internet. Focus on the exact customers who already love what you do. Let HelloFides help you refine your voice and attract the right crowd. Drop us a message in our inbox or visit hellofides.com to start your journey.",
+      "hashtags": [
+        "#SmallBusiness",
+        "#ContentStrategy"
+      ],
+      "source": "",
+      "photo_query": "minimal desk setup laptop notebook",
+      "created_at": "2026-12-01T05:59:01.098016+06:00",
+      "posted": false,
+      "provider_used": "gemini_lite"
+    },
+    {
+      "id": "ba55c40358",
+      "mode": "company",
+      "platform": "Facebook - HelloFides",
+      "pillar": "strategy",
+      "hook": "Stop treating every social platform the exact same way.",
+      "photocard_text": "Cross-posting identical content across platforms hurts your reach.",
+      "caption": "Each social media channel has its own culture, pace, and unwritten rules. What works wonderfully on LinkedIn might completely fall flat on Facebook or Instagram. Tailoring your format and tone to fit the specific platform shows your audience that you respect their time and attention. If managing multiple distinct feeds feels overwhelming, you do not have to carry it alone. Reach out to HelloFides via our inbox or check out hellofides.com to see how we simplify multi-channel growth.",
+      "hashtags": [
+        "#SocialMediaStrategy",
+        "#MarketingTips"
+      ],
+      "source": "",
+      "photo_query": "smartphone and laptop on wooden table",
+      "created_at": "2026-12-01T05:59:01.098016+06:00",
+      "posted": false,
+      "provider_used": "gemini_lite"
+    },
+    {
+      "id": "af38d409ee",
+      "mode": "company",
+      "platform": "Facebook - HelloFides",
+      "pillar": "stats",
+      "hook": "Video content drives massive engagement across business pages.",
+      "photocard_text": "Video posts generate significantly higher engagement than standard text or links.",
+      "caption": "According to Sprout Social's 2024 index, video remains the top format for capturing consumer attention on social media. If your business page relies solely on static images or shared links, you are likely missing out on valuable conversations. Incorporating short, authentic clips can entirely transform your online presence. Let HelloFides take video planning off your plate. Send us a message in our inbox or visit hellofides.com to explore our full management services.",
+      "hashtags": [
+        "#SocialMediaStats",
+        "#VideoMarketing"
+      ],
+      "source": "Sprout Social, 2024",
+      "photo_query": "video production camera gear flatlay",
+      "created_at": "2026-12-01T05:59:01.098016+06:00",
+      "posted": false,
+      "provider_used": "gemini_lite"
+    },
+    {
+      "id": "3ab77a07ff",
+      "mode": "company",
+      "platform": "Facebook - HelloFides",
+      "pillar": "howto",
+      "hook": "Answer common customer questions right inside your captions.",
+      "photocard_text": "Turn your most frequent customer support emails into engaging social posts.",
+      "caption": "The best social media content often comes directly from your customer service inbox. Every time someone asks about your pricing, shipping, or return policy, you have an instant topic for a post. Answering these questions publicly saves your team time and builds deep trust with prospective buyers who have the exact same concerns. Ready to let HelloFides handle your daily posting schedule? Send us a message in our inbox or visit hellofides.com today.",
+      "hashtags": [
+        "#SmallBusinessTips",
+        "#SocialMediaHelp"
+      ],
+      "source": "",
+      "photo_query": "typing on keyboard closeup workspace",
+      "created_at": "2026-12-01T05:59:01.098016+06:00",
+      "posted": false,
+      "provider_used": "gemini_lite"
+    },
+    {
+      "id": "37f5ada2d8",
+      "mode": "company",
+      "platform": "Facebook - HelloFides",
+      "pillar": "lesson",
+      "hook": "Consistency matters far more than sporadic bursts of brilliance.",
+      "photocard_text": "Showing up steadily builds more trust than occasional viral hits.",
+      "caption": "Many business owners exhaust themselves trying to create the ultimate viral post once a month. In reality, algorithms and audiences reward steady, dependable publishing schedules. Showing up reliably in feeds keeps your brand top-of-mind when consumers are finally ready to make a purchase decision. If keeping up a steady posting rhythm feels impossible alongside running your company, HelloFides is here to help. Reach out through our inbox or visit hellofides.com to get started.",
+      "hashtags": [
+        "#BrandBuilding",
+        "#SmallBusiness"
+      ],
+      "source": "",
+      "photo_query": "calendar planner coffee cup desk",
+      "created_at": "2026-12-01T05:59:01.098016+06:00",
+      "posted": false,
+      "provider_used": "gemini_lite"
+    },
+    {
+      "id": "bda5cd9da8",
+      "mode": "company",
+      "platform": "Facebook - HelloFides",
+      "pillar": "strategy",
+      "hook": "Your social media comments section is a goldmine.",
+      "photocard_text": "Treat every comment as the start of a genuine conversation.",
+      "caption": "Social media is meant to be social, yet many businesses treat their pages like static broadcast billboards. Engaging thoughtfully with the comments you receive signals to the algorithm—and to potential buyers—that an active, caring team is behind the brand. Building community takes time, but the payoff for your business is immense. Let HelloFides manage your community engagement and inbound messages. Drop us a line in our inbox or visit hellofides.com.",
+      "hashtags": [
+        "#CommunityManagement",
+        "#SocialMediaStrategy"
+      ],
+      "source": "",
+      "photo_query": "hands typing on modern laptop",
+      "created_at": "2026-12-01T05:59:01.098016+06:00",
+      "posted": false,
+      "provider_used": "gemini_lite"
+    },
+    {
+      "id": "e29c55dd18",
+      "mode": "company",
+      "platform": "Facebook - HelloFides",
+      "pillar": "stats",
+      "hook": "Consumers expect quick responses on social media channels.",
+      "photocard_text": "Most buyers expect a brand response on social within hours.",
+      "caption": "Data from HubSpot's 2024 marketing reports highlights that modern consumers view social media as a primary customer service channel. Slow response times can quietly cost you sales without you ever knowing it. Keeping up with incoming direct messages requires dedicated attention. Let HelloFides handle your inbox management so you never miss an interested buyer. Connect with us in our inbox or learn more at hellofides.com.",
+      "hashtags": [
+        "#CustomerService",
+        "#MarketingStats"
+      ],
+      "source": "HubSpot, 2024",
+      "photo_query": "customer support headset on desk",
+      "created_at": "2026-12-01T05:59:01.098016+06:00",
+      "posted": false,
+      "provider_used": "gemini_lite"
+    },
+    {
+      "id": "1fec6438ca",
+      "mode": "company",
+      "platform": "Facebook - HelloFides",
+      "pillar": "howto",
+      "hook": "Audit your pinned posts for maximum business impact.",
+      "photocard_text": "Use your pinned post as a clear introduction to your business.",
+      "caption": "When new visitors land on your Facebook Page, what is the very first thing they see? If it is an outdated announcement from six months ago, you might be losing valuable leads. Pin a post that clearly explains what you offer, who you help, and how to take the next step. Let HelloFides optimize your entire social media presence from top to bottom. Send us a message in our inbox or visit hellofides.com to find out how we can help.",
+      "hashtags": [
+        "#BusinessGrowth",
+        "#SocialMediaTips"
+      ],
+      "source": "",
+      "photo_query": "social media icons on screen",
+      "created_at": "2026-12-01T05:59:01.098016+06:00",
+      "posted": false,
+      "provider_used": "gemini_lite"
+    },
+    {
+      "id": "669f1a393c",
+      "mode": "company",
+      "platform": "Facebook - HelloFides",
+      "pillar": "lesson",
+      "hook": "Clear value beats clever wordplay every single time.",
+      "photocard_text": "If your audience has to guess your offer, they will scroll past.",
+      "caption": "We have learned through countless experiments that clarity outperforms cleverness on social media. When business owners use industry jargon or overly abstract hooks, readers get confused and keep scrolling. State clearly how you solve a problem for your customers, and watch your engagement improve. If you want expert help crafting clear, compelling copy, HelloFides is ready to assist. Drop us a message in our inbox or visit hellofides.com to connect.",
+      "hashtags": [
+        "#ContentMarketing",
+        "#SmallBusiness"
+      ],
+      "source": "",
+      "photo_query": "notebook with pen and glasses",
+      "created_at": "2026-12-01T05:59:01.098016+06:00",
+      "posted": false,
+      "provider_used": "gemini_lite"
+    },
+    {
+      "id": "e1d4e1e8da",
+      "mode": "company",
+      "platform": "Facebook - HelloFides",
+      "pillar": "strategy",
+      "hook": "Batch your content creation to protect your valuable time.",
+      "photocard_text": "Create a month of content in one focused afternoon.",
+      "caption": "Scrambling every morning to figure out what to post on your business page is a fast track to burnout. Batch-creating your content ahead of time lets you maintain a cohesive message and frees you up to focus on running your actual business. Stop letting social media control your daily schedule. Let HelloFides plan, write, and schedule everything for you. Send a message to our inbox or visit hellofides.com to explore our monthly management packages.",
+      "hashtags": [
+        "#ProductivityTips",
+        "#SocialMediaManagement"
+      ],
+      "source": "",
+      "photo_query": "creative workspace with color swatches",
+      "created_at": "2026-12-01T05:59:01.098016+06:00",
+      "posted": false,
+      "provider_used": "gemini_lite"
     }
   ],
   "personal": [
     {
-      "id": "267d3f834b",
+      "id": "6a219a29e1",
       "mode": "personal",
       "platform": "LinkedIn - Personal",
       "pillar": "strategy",
-      "hook": "Posting every day is not the same as posting on purpose.",
-      "photocard_text": "Frequency without a reason behind each post burns out the team and bores the audience. Fewer, sharper posts beat daily filler.",
-      "caption": "I've taken over social accounts that were posting daily and getting almost nothing back - no inquiries, flat reach, a tired marketing person wondering why nobody engages. The instinct that \"more posts equals more growth\" is one of the most common and most costly assumptions in this industry. What actually moves the needle is relevance: does this specific post give someone a reason to stop scrolling, and does it connect to something the business wants to happen next. I'd rather help a client post 3 sharp, intentional pieces a week than 7 rushed ones, because each post should be able to answer \"who is this for and what do I want them to do after seeing it.\" If you can't answer that for a post you're about to publish, it's filler, and filler trains your audience to scroll past everything you post, including the good stuff. Quality and consistency both matter, but consistency of a low-effort post just means you're consistently being ignored. Slow down, ask the question, then publish.",
+      "hook": "DTC brands waste money treating all social platforms identically.",
+      "photocard_text": "Stop cross-posting the exact same asset across every single platform.",
+      "caption": "Running a direct-to-consumer brand means managing multiple channels with completely different user behaviors. Yet I still see founders dropping the exact same image and caption across Instagram, LinkedIn, and TikTok. That lazy cross-posting strategy wastes budget and ignores how audiences actually consume content. Each platform demands its own native format, pacing, and tone. If you are repurposing, adapt the packaging to fit the environment. Stop treating social media as a broadcast channel and start treating each network as a distinct community. When you tailor your approach, your engagement increases and your ad dollars work harder. Need help auditing your multi-channel approach? Send me a direct message and let's talk.",
       "hashtags": [
         "#SocialMediaStrategy",
-        "#ContentMarketing",
-        "#MarketingTips",
-        "#HelloFides"
+        "#DTCMarketing",
+        "#ContentCreation",
+        "#BrandGrowth"
       ],
       "source": "",
-      "photo_query": "phone social media app screen hand",
-      "created_at": "2026-11-26T02:25:20.512547+06:00",
+      "photo_query": "smartphone showing social media feeds",
+      "created_at": "2026-12-01T05:58:21.097848+06:00",
       "posted": false,
-      "provider_used": "local_bank"
+      "provider_used": "gemini_lite"
     },
     {
-      "id": "8fe3991048",
+      "id": "6670b3ee7b",
+      "mode": "personal",
+      "platform": "LinkedIn - Personal",
+      "pillar": "stats",
+      "hook": "Video drives more engagement than text alone.",
+      "photocard_text": "Short-form video dominates audience engagement metrics.",
+      "caption": "According to Sprout Social's 2024 Index, short-form video remains the most engaging content format for brands on social media. Consumers want fast, digestible insights rather than long corporate paragraphs. If your organic strategy relies solely on static images and text updates, you are likely missing a massive share of attention. This does not mean you need a Hollywood production crew. Raw, well-structured phone-recorded videos shot in your office or workspace often outperform polished commercials because they feel authentic. Shift a portion of your weekly content budget toward straightforward video content and watch your reach expand. If your video strategy needs direction, let's connect.",
+      "hashtags": [
+        "#VideoMarketing",
+        "#SocialMediaStats",
+        "#ContentStrategy",
+        "#MarketingTrends"
+      ],
+      "source": "Sprout Social, 2024",
+      "photo_query": "ring light and smartphone on desk",
+      "created_at": "2026-12-01T05:58:21.097848+06:00",
+      "posted": false,
+      "provider_used": "gemini_lite"
+    },
+    {
+      "id": "3cfd9706d2",
       "mode": "personal",
       "platform": "LinkedIn - Personal",
       "pillar": "howto",
-      "hook": "Here's how I plan a week of content in under an hour.",
-      "photocard_text": "Batch the thinking, not just the posting. One sitting to plan hooks for the week beats scattered daily brainstorming.",
-      "caption": "The biggest time sink in social media management isn't writing captions, it's the daily \"what do I even post today\" moment, repeated five or six times a week. I fixed this for myself and for clients by batching the thinking into one weekly sitting. I open the content pillars, pick one angle per pillar for the week, and write just the hook - one line, the idea that would make someone stop scrolling - for each planned post. That's it for the first pass. Only after all the hooks are down do I go back and write full captions, because writing five hooks back to back is a different, faster kind of thinking than writing five full posts one at a time with context-switching in between. The whole exercise takes under an hour once you've done it a few times, and it means you walk into the week already knowing what's going out and why, instead of improvising under a deadline. If your content planning feels slow, check whether you're mixing idea generation and writing into the same step - separating them is the single biggest speed-up I've found.",
+      "hook": "Here is how to structure a high-performing caption.",
+      "photocard_text": "Hook, body, value, call to action. Master the four-part caption formula.",
+      "caption": "Writing captions that actually convert requires a clear structure. Start with a hook that stops the scroll without relying on clickbait. Follow with a body paragraph that delivers a practical insight or perspective based on real operating experience. Deliver your core value quickly before the viewer loses interest. Finally, end with a low-friction call to action that invites a genuine response rather than demanding a hard sale. Keep your paragraphs short and leave plenty of white space so the text is easy to read on mobile devices. Master this framework and you will turn casual skimmers into loyal community members. What is your current caption process? Drop a comment below.",
       "hashtags": [
-        "#ContentPlanning",
+        "#ContentWriting",
         "#SocialMediaTips",
-        "#ProductivityTips",
-        "#HelloFides"
+        "#Copywriting",
+        "#MarketingAdvice"
       ],
       "source": "",
-      "photo_query": "laptop weekly planner desk workspace",
-      "created_at": "2026-11-26T02:25:20.512547+06:00",
+      "photo_query": "typing on laptop keyboard close up",
+      "created_at": "2026-12-01T05:58:21.097848+06:00",
       "posted": false,
-      "provider_used": "local_bank"
+      "provider_used": "gemini_lite"
+    },
+    {
+      "id": "6cff32e56d",
+      "mode": "personal",
+      "platform": "LinkedIn - Personal",
+      "pillar": "lesson",
+      "hook": "Adding more posting days rarely fixes low engagement.",
+      "photocard_text": "Quality over quantity: fixing depth beats increasing frequency.",
+      "caption": "When engagement drops, the knee-jerk reaction for many founders is to double down on volume and post twice as often. In my experience, forcing extra content through the pipeline usually dilutes quality and burns out your team. Instead of publishing five mediocre posts a week, focus on crafting two exceptional pieces of content that genuinely solve a problem for your audience. Better distribution and stronger messaging will always beat a crowded calendar filled with filler posts. Audit your analytics, find what actually resonates, and put your energy there. If you want to refine your publishing schedule for maximum impact, reach out to me.",
+      "hashtags": [
+        "#SocialMediaManagement",
+        "#ContentMarketing",
+        "#BusinessGrowth",
+        "#MarketingStrategy"
+      ],
+      "source": "",
+      "photo_query": "minimalist desk planner and pen",
+      "created_at": "2026-12-01T05:58:21.097848+06:00",
+      "posted": false,
+      "provider_used": "gemini_lite"
+    },
+    {
+      "id": "283c514de9",
+      "mode": "personal",
+      "platform": "LinkedIn - Personal",
+      "pillar": "strategy",
+      "hook": "Metrics matter, but vanity metrics destroy good strategies.",
+      "photocard_text": "Stop chasing follower counts and start tracking conversion metrics.",
+      "caption": "It is easy to get distracted by vanity metrics like total follower count and sudden spikes in post likes. But those numbers rarely translate to revenue for small businesses and startups. A page with five thousand targeted local customers who actually buy is vastly more valuable than a page with fifty thousand random followers who never convert. Build your strategy around community trust, saves, shares, and direct inquiries. When you optimize for business outcomes instead of algorithmic applause, your social media presence becomes an actual growth engine. Let us review your current analytics setup. Send me a quick message to get started.",
+      "hashtags": [
+        "#MarketingMetrics",
+        "#BusinessStrategy",
+        "#SocialMediaROI",
+        "#StartupGrowth"
+      ],
+      "source": "",
+      "photo_query": "analytics dashboard on computer screen",
+      "created_at": "2026-12-01T05:58:21.097848+06:00",
+      "posted": false,
+      "provider_used": "gemini_lite"
+    },
+    {
+      "id": "bf20906467",
+      "mode": "personal",
+      "platform": "LinkedIn - Personal",
+      "pillar": "stats",
+      "hook": "Audience response times dictate social media success.",
+      "photocard_text": "Consumers expect quick brand responses on social channels.",
+      "caption": "Data from HubSpot's 2024 Marketing Report highlights that modern consumers expect brands to respond to their social media inquiries within hours. Ignoring comments and direct messages is equivalent to leaving your storefront door locked during business hours. Social media is a two-way conversation, not a billboard. Set up clear notification workflows and assign dedicated response windows so your team never misses a potential customer reaching out. Fast, helpful replies build immediate trust and separate professional brands from amateur operations. If your social customer service needs streamlining, let's chat about building a better workflow.",
+      "hashtags": [
+        "#CustomerExperience",
+        "#SocialSelling",
+        "#MarketingData",
+        "#SmallBusiness"
+      ],
+      "source": "HubSpot, 2024",
+      "photo_query": "smartphone notifications screen close up",
+      "created_at": "2026-12-01T05:58:21.097848+06:00",
+      "posted": false,
+      "provider_used": "gemini_lite"
+    },
+    {
+      "id": "17be9d0140",
+      "mode": "personal",
+      "platform": "LinkedIn - Personal",
+      "pillar": "howto",
+      "hook": "Repurpose one piece of long content into five.",
+      "photocard_text": "Turn one long-form piece into a week of micro-content.",
+      "caption": "Stop starting from scratch every single time you need to post. Take one foundational asset—like a detailed blog post, an industry newsletter, or a podcast recording—and break it down. Extract a key statistic for an infographic, a controversial opinion for a text post, a practical framework for a carousel, and a quick tip for a short video. This approach ensures your messaging remains consistent across channels while saving hours of creative heavy lifting each week. Work smarter by building a content pipeline from assets you already own. How do you currently repurpose your best ideas? Let me know in the comments.",
+      "hashtags": [
+        "#ContentRepurposing",
+        "#WorkflowTips",
+        "#SocialMediaWorkflow",
+        "#Productivity"
+      ],
+      "source": "",
+      "photo_query": "notebook with outline notes and pen",
+      "created_at": "2026-12-01T05:58:21.097848+06:00",
+      "posted": false,
+      "provider_used": "gemini_lite"
+    },
+    {
+      "id": "02a0dac4e3",
+      "mode": "personal",
+      "platform": "LinkedIn - Personal",
+      "pillar": "lesson",
+      "hook": "Complex messaging kills high-performing social media campaigns.",
+      "photocard_text": "If your audience has to decode your message, you lose them.",
+      "caption": "One of the most common pitfalls I see is overly clever messaging. Founders often spend hours crafting sophisticated metaphors or industry jargon to explain what their product does. The reality is that social media users are scrolling quickly and will not pause to solve a riddle. If your value proposition is not instantly clear within three seconds, you have lost the viewer. Simplify your headlines, speak in plain English, and lead with the primary benefit you provide. Clarity always wins over cleverness in digital marketing. If your brand voice needs a tune-up, send me a message.",
+      "hashtags": [
+        "#BrandMessaging",
+        "#ClearCommunication",
+        "#MarketingLessons",
+        "#StartupMarketing"
+      ],
+      "source": "",
+      "photo_query": "whiteboard with simple marketing strategy",
+      "created_at": "2026-12-01T05:58:21.097848+06:00",
+      "posted": false,
+      "provider_used": "gemini_lite"
+    },
+    {
+      "id": "3840e09ef2",
+      "mode": "personal",
+      "platform": "LinkedIn - Personal",
+      "pillar": "strategy",
+      "hook": "Community management drives more loyalty than paid ads.",
+      "photocard_text": "Build active community spaces to retain your best customers.",
+      "caption": "Paid acquisition brings people through the front door, but community management keeps them inside. Many brands pour thousands into ads while completely ignoring the people hanging out in their comment sections and direct messages. True brand loyalty is built through consistent, human interaction. Answer questions thoughtfully, acknowledge feedback, and celebrate your community members publicly. When people feel seen and heard by a brand, they become lifelong advocates who sell for you. Shift some of your daily focus from broadcasting messages to building genuine relationships. Need a framework to improve your community engagement? Reach out today.",
+      "hashtags": [
+        "#CommunityBuilding",
+        "#BrandLoyalty",
+        "#SocialMediaStrategy",
+        "#CustomerSuccess"
+      ],
+      "source": "",
+      "photo_query": "hands typing on modern laptop",
+      "created_at": "2026-12-01T05:58:21.097848+06:00",
+      "posted": false,
+      "provider_used": "gemini_lite"
+    },
+    {
+      "id": "c185e9a79c",
+      "mode": "personal",
+      "platform": "LinkedIn - Personal",
+      "pillar": "stats",
+      "hook": "Posting frequency matters less than audience relevance.",
+      "photocard_text": "Relevance beats frequency in modern social media algorithms.",
+      "caption": "According to Hootsuite's 2024 Social Trends report, relevance and engagement rate heavily outweigh sheer posting frequency in driving organic reach. Brands that post three times a week with high-relevance, targeted content routinely outperform accounts spamming the feed twice a day with generic updates. Algorithms reward content that keeps users on the platform longer through meaningful interactions. Focus your energy on understanding your niche deeply rather than meeting arbitrary publishing quotas. Quality insights targeted at the right people will always win. Let's discuss how to audit your publishing frequency for better results.",
+      "hashtags": [
+        "#AlgorithmTips",
+        "#SocialMediaTrends",
+        "#ContentMarketing",
+        "#DigitalStrategy"
+      ],
+      "source": "Hootsuite, 2024",
+      "photo_query": "social media dashboard charts on screen",
+      "created_at": "2026-12-01T05:58:21.097848+06:00",
+      "posted": false,
+      "provider_used": "gemini_lite"
     }
   ],
   "last_refill_attempt": {
-    "company": "2026-11-25",
-    "personal": "2026-11-25"
+    "company": "2026-11-30",
+    "personal": "2026-11-30"
   }
 }
