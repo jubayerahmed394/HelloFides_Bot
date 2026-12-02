@@ -1,42 +1,6 @@
 {
   "company": [
     {
-      "id": "5d7a30c8b1",
-      "mode": "company",
-      "platform": "Facebook - HelloFides",
-      "pillar": "strategy",
-      "hook": "Your Page's bio is doing less work than you think.",
-      "photocard_text": "A vague bio makes a new visitor guess what you do. A clear one tells them in one line and points them to act.",
-      "caption": "The Page bio is one of the most overlooked parts of a Facebook presence, even though it's often the first thing a new visitor reads before deciding to follow or scroll past. A vague bio - just a name and a generic tagline - leaves a visitor guessing what the business does and why they should care. A clear one states plainly what it offers and who it's for, in one or two lines, and points toward the next step. It takes minutes to rewrite but affects every new visitor who lands on the Page. Haven't revisited yours in a while? We're happy to help you sharpen it.",
-      "hashtags": [
-        "#FacebookPage",
-        "#BrandingTips"
-      ],
-      "source": "",
-      "photo_query": "facebook page profile mockup screen",
-      "created_at": "2026-11-26T02:25:57.466602+06:00",
-      "posted": false,
-      "provider_used": "local_bank"
-    },
-    {
-      "id": "bf1dd3ad82",
-      "mode": "company",
-      "platform": "Facebook - HelloFides",
-      "pillar": "lesson",
-      "hook": "Trying to please everyone on social media satisfies no one.",
-      "photocard_text": "Broad messaging attracts nobody. Narrow focus builds real brand loyalty.",
-      "caption": "When founders try to appeal to every possible buyer, their social media content loses its edge. We have seen time and again that speaking directly to a specific audience creates stronger engagement than watering down your message. Stop trying to capture the whole internet. Focus on the exact customers who already love what you do. Let HelloFides help you refine your voice and attract the right crowd. Drop us a message in our inbox or visit hellofides.com to start your journey.",
-      "hashtags": [
-        "#SmallBusiness",
-        "#ContentStrategy"
-      ],
-      "source": "",
-      "photo_query": "minimal desk setup laptop notebook",
-      "created_at": "2026-12-01T05:59:01.098016+06:00",
-      "posted": false,
-      "provider_used": "gemini_lite"
-    },
-    {
       "id": "ba55c40358",
       "mode": "company",
       "platform": "Facebook - HelloFides",
@@ -200,46 +164,6 @@
     }
   ],
   "personal": [
-    {
-      "id": "6a219a29e1",
-      "mode": "personal",
-      "platform": "LinkedIn - Personal",
-      "pillar": "strategy",
-      "hook": "DTC brands waste money treating all social platforms identically.",
-      "photocard_text": "Stop cross-posting the exact same asset across every single platform.",
-      "caption": "Running a direct-to-consumer brand means managing multiple channels with completely different user behaviors. Yet I still see founders dropping the exact same image and caption across Instagram, LinkedIn, and TikTok. That lazy cross-posting strategy wastes budget and ignores how audiences actually consume content. Each platform demands its own native format, pacing, and tone. If you are repurposing, adapt the packaging to fit the environment. Stop treating social media as a broadcast channel and start treating each network as a distinct community. When you tailor your approach, your engagement increases and your ad dollars work harder. Need help auditing your multi-channel approach? Send me a direct message and let's talk.",
-      "hashtags": [
-        "#SocialMediaStrategy",
-        "#DTCMarketing",
-        "#ContentCreation",
-        "#BrandGrowth"
-      ],
-      "source": "",
-      "photo_query": "smartphone showing social media feeds",
-      "created_at": "2026-12-01T05:58:21.097848+06:00",
-      "posted": false,
-      "provider_used": "gemini_lite"
-    },
-    {
-      "id": "6670b3ee7b",
-      "mode": "personal",
-      "platform": "LinkedIn - Personal",
-      "pillar": "stats",
-      "hook": "Video drives more engagement than text alone.",
-      "photocard_text": "Short-form video dominates audience engagement metrics.",
-      "caption": "According to Sprout Social's 2024 Index, short-form video remains the most engaging content format for brands on social media. Consumers want fast, digestible insights rather than long corporate paragraphs. If your organic strategy relies solely on static images and text updates, you are likely missing a massive share of attention. This does not mean you need a Hollywood production crew. Raw, well-structured phone-recorded videos shot in your office or workspace often outperform polished commercials because they feel authentic. Shift a portion of your weekly content budget toward straightforward video content and watch your reach expand. If your video strategy needs direction, let's connect.",
-      "hashtags": [
-        "#VideoMarketing",
-        "#SocialMediaStats",
-        "#ContentStrategy",
-        "#MarketingTrends"
-      ],
-      "source": "Sprout Social, 2024",
-      "photo_query": "ring light and smartphone on desk",
-      "created_at": "2026-12-01T05:58:21.097848+06:00",
-      "posted": false,
-      "provider_used": "gemini_lite"
-    },
     {
       "id": "3cfd9706d2",
       "mode": "personal",
