@@ -1,42 +1,6 @@
 {
   "company": [
     {
-      "id": "ba55c40358",
-      "mode": "company",
-      "platform": "Facebook - HelloFides",
-      "pillar": "strategy",
-      "hook": "Stop treating every social platform the exact same way.",
-      "photocard_text": "Cross-posting identical content across platforms hurts your reach.",
-      "caption": "Each social media channel has its own culture, pace, and unwritten rules. What works wonderfully on LinkedIn might completely fall flat on Facebook or Instagram. Tailoring your format and tone to fit the specific platform shows your audience that you respect their time and attention. If managing multiple distinct feeds feels overwhelming, you do not have to carry it alone. Reach out to HelloFides via our inbox or check out hellofides.com to see how we simplify multi-channel growth.",
-      "hashtags": [
-        "#SocialMediaStrategy",
-        "#MarketingTips"
-      ],
-      "source": "",
-      "photo_query": "smartphone and laptop on wooden table",
-      "created_at": "2026-12-01T05:59:01.098016+06:00",
-      "posted": false,
-      "provider_used": "gemini_lite"
-    },
-    {
-      "id": "af38d409ee",
-      "mode": "company",
-      "platform": "Facebook - HelloFides",
-      "pillar": "stats",
-      "hook": "Video content drives massive engagement across business pages.",
-      "photocard_text": "Video posts generate significantly higher engagement than standard text or links.",
-      "caption": "According to Sprout Social's 2024 index, video remains the top format for capturing consumer attention on social media. If your business page relies solely on static images or shared links, you are likely missing out on valuable conversations. Incorporating short, authentic clips can entirely transform your online presence. Let HelloFides take video planning off your plate. Send us a message in our inbox or visit hellofides.com to explore our full management services.",
-      "hashtags": [
-        "#SocialMediaStats",
-        "#VideoMarketing"
-      ],
-      "source": "Sprout Social, 2024",
-      "photo_query": "video production camera gear flatlay",
-      "created_at": "2026-12-01T05:59:01.098016+06:00",
-      "posted": false,
-      "provider_used": "gemini_lite"
-    },
-    {
       "id": "3ab77a07ff",
       "mode": "company",
       "platform": "Facebook - HelloFides",
@@ -164,46 +128,6 @@
     }
   ],
   "personal": [
-    {
-      "id": "3cfd9706d2",
-      "mode": "personal",
-      "platform": "LinkedIn - Personal",
-      "pillar": "howto",
-      "hook": "Here is how to structure a high-performing caption.",
-      "photocard_text": "Hook, body, value, call to action. Master the four-part caption formula.",
-      "caption": "Writing captions that actually convert requires a clear structure. Start with a hook that stops the scroll without relying on clickbait. Follow with a body paragraph that delivers a practical insight or perspective based on real operating experience. Deliver your core value quickly before the viewer loses interest. Finally, end with a low-friction call to action that invites a genuine response rather than demanding a hard sale. Keep your paragraphs short and leave plenty of white space so the text is easy to read on mobile devices. Master this framework and you will turn casual skimmers into loyal community members. What is your current caption process? Drop a comment below.",
-      "hashtags": [
-        "#ContentWriting",
-        "#SocialMediaTips",
-        "#Copywriting",
-        "#MarketingAdvice"
-      ],
-      "source": "",
-      "photo_query": "typing on laptop keyboard close up",
-      "created_at": "2026-12-01T05:58:21.097848+06:00",
-      "posted": false,
-      "provider_used": "gemini_lite"
-    },
-    {
-      "id": "6cff32e56d",
-      "mode": "personal",
-      "platform": "LinkedIn - Personal",
-      "pillar": "lesson",
-      "hook": "Adding more posting days rarely fixes low engagement.",
-      "photocard_text": "Quality over quantity: fixing depth beats increasing frequency.",
-      "caption": "When engagement drops, the knee-jerk reaction for many founders is to double down on volume and post twice as often. In my experience, forcing extra content through the pipeline usually dilutes quality and burns out your team. Instead of publishing five mediocre posts a week, focus on crafting two exceptional pieces of content that genuinely solve a problem for your audience. Better distribution and stronger messaging will always beat a crowded calendar filled with filler posts. Audit your analytics, find what actually resonates, and put your energy there. If you want to refine your publishing schedule for maximum impact, reach out to me.",
-      "hashtags": [
-        "#SocialMediaManagement",
-        "#ContentMarketing",
-        "#BusinessGrowth",
-        "#MarketingStrategy"
-      ],
-      "source": "",
-      "photo_query": "minimalist desk planner and pen",
-      "created_at": "2026-12-01T05:58:21.097848+06:00",
-      "posted": false,
-      "provider_used": "gemini_lite"
-    },
     {
       "id": "283c514de9",
       "mode": "personal",
