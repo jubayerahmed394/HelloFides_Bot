@@ -5295,6 +5295,130 @@
         "source_url": "https://unsplash.com/photos/white-ceramic-mug-with-coffee-on-top-of-a-planner-aQfhbxailCs",
         "license_note": "Unsplash License - free for commercial use. Attribution required: \"Photo by Estée Janssens on Unsplash\" (unsplash.com/license)."
       }
+    },
+    "17be9d0140": {
+      "entry": {
+        "id": "17be9d0140",
+        "mode": "personal",
+        "platform": "LinkedIn - Personal",
+        "pillar": "howto",
+        "hook": "Repurpose one piece of long content into five.",
+        "photocard_text": "Turn one long-form piece into a week of micro-content.",
+        "caption": "Stop starting from scratch every single time you need to post. Take one foundational asset—like a detailed blog post, an industry newsletter, or a podcast recording—and break it down. Extract a key statistic for an infographic, a controversial opinion for a text post, a practical framework for a carousel, and a quick tip for a short video. This approach ensures your messaging remains consistent across channels while saving hours of creative heavy lifting each week. Work smarter by building a content pipeline from assets you already own. How do you currently repurpose your best ideas? Let me know in the comments.",
+        "hashtags": [
+          "#ContentRepurposing",
+          "#WorkflowTips",
+          "#SocialMediaWorkflow",
+          "#Productivity"
+        ],
+        "source": "",
+        "photo_query": "notebook with outline notes and pen",
+        "created_at": "2026-12-01T05:58:21.097848+06:00",
+        "posted": false,
+        "provider_used": "gemini_lite"
+      },
+      "layout_key": "L1",
+      "chat_id": 8789122019,
+      "message_id": 768,
+      "photo_credit": {
+        "source": "unsplash",
+        "id": "Hx-4TbpsoIw",
+        "photographer": "Justin Morgan",
+        "source_url": "https://unsplash.com/photos/black-pen-on-white-notebook-Hx-4TbpsoIw",
+        "license_note": "Unsplash License - free for commercial use. Attribution required: \"Photo by Justin Morgan on Unsplash\" (unsplash.com/license)."
+      }
+    },
+    "bda5cd9da8": {
+      "entry": {
+        "id": "bda5cd9da8",
+        "mode": "company",
+        "platform": "Facebook - HelloFides",
+        "pillar": "strategy",
+        "hook": "Your social media comments section is a goldmine.",
+        "photocard_text": "Treat every comment as the start of a genuine conversation.",
+        "caption": "Social media is meant to be social, yet many businesses treat their pages like static broadcast billboards. Engaging thoughtfully with the comments you receive signals to the algorithm—and to potential buyers—that an active, caring team is behind the brand. Building community takes time, but the payoff for your business is immense. Let HelloFides manage your community engagement and inbound messages. Drop us a line in our inbox or visit hellofides.com.",
+        "hashtags": [
+          "#CommunityManagement",
+          "#SocialMediaStrategy"
+        ],
+        "source": "",
+        "photo_query": "hands typing on modern laptop",
+        "created_at": "2026-12-01T05:59:01.098016+06:00",
+        "posted": false,
+        "provider_used": "gemini_lite"
+      },
+      "layout_key": "C3",
+      "chat_id": 8789122019,
+      "message_id": 772,
+      "photo_credit": {
+        "source": "unsplash",
+        "id": "mfB1B1s4sMc",
+        "photographer": "Christin Hume",
+        "source_url": "https://unsplash.com/photos/person-sitting-front-of-laptop-mfB1B1s4sMc",
+        "license_note": "Unsplash License - free for commercial use. Attribution required: \"Photo by Christin Hume on Unsplash\" (unsplash.com/license)."
+      }
+    },
+    "02a0dac4e3": {
+      "entry": {
+        "id": "02a0dac4e3",
+        "mode": "personal",
+        "platform": "LinkedIn - Personal",
+        "pillar": "lesson",
+        "hook": "Complex messaging kills high-performing social media campaigns.",
+        "photocard_text": "If your audience has to decode your message, you lose them.",
+        "caption": "One of the most common pitfalls I see is overly clever messaging. Founders often spend hours crafting sophisticated metaphors or industry jargon to explain what their product does. The reality is that social media users are scrolling quickly and will not pause to solve a riddle. If your value proposition is not instantly clear within three seconds, you have lost the viewer. Simplify your headlines, speak in plain English, and lead with the primary benefit you provide. Clarity always wins over cleverness in digital marketing. If your brand voice needs a tune-up, send me a message.",
+        "hashtags": [
+          "#BrandMessaging",
+          "#ClearCommunication",
+          "#MarketingLessons",
+          "#StartupMarketing"
+        ],
+        "source": "",
+        "photo_query": "whiteboard with simple marketing strategy",
+        "created_at": "2026-12-01T05:58:21.097848+06:00",
+        "posted": false,
+        "provider_used": "gemini_lite"
+      },
+      "layout_key": "L3",
+      "chat_id": 8789122019,
+      "message_id": 776,
+      "photo_credit": {
+        "source": "unsplash",
+        "id": "-68PdYVLh3U",
+        "photographer": "ThisisEngineering",
+        "source_url": "https://unsplash.com/photos/man-in-black-shirt-writing-on-white-board--68PdYVLh3U",
+        "license_note": "Unsplash License - free for commercial use. Attribution required: \"Photo by ThisisEngineering on Unsplash\" (unsplash.com/license)."
+      }
+    },
+    "e29c55dd18": {
+      "entry": {
+        "id": "e29c55dd18",
+        "mode": "company",
+        "platform": "Facebook - HelloFides",
+        "pillar": "stats",
+        "hook": "Consumers expect quick responses on social media channels.",
+        "photocard_text": "Most buyers expect a brand response on social within hours.",
+        "caption": "Data from HubSpot's 2024 marketing reports highlights that modern consumers view social media as a primary customer service channel. Slow response times can quietly cost you sales without you ever knowing it. Keeping up with incoming direct messages requires dedicated attention. Let HelloFides handle your inbox management so you never miss an interested buyer. Connect with us in our inbox or learn more at hellofides.com.",
+        "hashtags": [
+          "#CustomerService",
+          "#MarketingStats"
+        ],
+        "source": "HubSpot, 2024",
+        "photo_query": "customer support headset on desk",
+        "created_at": "2026-12-01T05:59:01.098016+06:00",
+        "posted": false,
+        "provider_used": "gemini_lite"
+      },
+      "layout_key": "C2",
+      "chat_id": 8789122019,
+      "message_id": 780,
+      "photo_credit": {
+        "source": "unsplash",
+        "id": "Dkn8-zPIbwo",
+        "photographer": "Julian Hochgesang",
+        "source_url": "https://unsplash.com/photos/black-ip-desk-phone-on-black-wooden-table-Dkn8-zPIbwo",
+        "license_note": "Unsplash License - free for commercial use. Attribution required: \"Photo by Julian Hochgesang on Unsplash\" (unsplash.com/license)."
+      }
     }
   },
   "pending_topics": {},

@@ -1,42 +1,6 @@
 {
   "company": [
     {
-      "id": "bda5cd9da8",
-      "mode": "company",
-      "platform": "Facebook - HelloFides",
-      "pillar": "strategy",
-      "hook": "Your social media comments section is a goldmine.",
-      "photocard_text": "Treat every comment as the start of a genuine conversation.",
-      "caption": "Social media is meant to be social, yet many businesses treat their pages like static broadcast billboards. Engaging thoughtfully with the comments you receive signals to the algorithm—and to potential buyers—that an active, caring team is behind the brand. Building community takes time, but the payoff for your business is immense. Let HelloFides manage your community engagement and inbound messages. Drop us a line in our inbox or visit hellofides.com.",
-      "hashtags": [
-        "#CommunityManagement",
-        "#SocialMediaStrategy"
-      ],
-      "source": "",
-      "photo_query": "hands typing on modern laptop",
-      "created_at": "2026-12-01T05:59:01.098016+06:00",
-      "posted": false,
-      "provider_used": "gemini_lite"
-    },
-    {
-      "id": "e29c55dd18",
-      "mode": "company",
-      "platform": "Facebook - HelloFides",
-      "pillar": "stats",
-      "hook": "Consumers expect quick responses on social media channels.",
-      "photocard_text": "Most buyers expect a brand response on social within hours.",
-      "caption": "Data from HubSpot's 2024 marketing reports highlights that modern consumers view social media as a primary customer service channel. Slow response times can quietly cost you sales without you ever knowing it. Keeping up with incoming direct messages requires dedicated attention. Let HelloFides handle your inbox management so you never miss an interested buyer. Connect with us in our inbox or learn more at hellofides.com.",
-      "hashtags": [
-        "#CustomerService",
-        "#MarketingStats"
-      ],
-      "source": "HubSpot, 2024",
-      "photo_query": "customer support headset on desk",
-      "created_at": "2026-12-01T05:59:01.098016+06:00",
-      "posted": false,
-      "provider_used": "gemini_lite"
-    },
-    {
       "id": "1fec6438ca",
       "mode": "company",
       "platform": "Facebook - HelloFides",
@@ -92,46 +56,6 @@
     }
   ],
   "personal": [
-    {
-      "id": "17be9d0140",
-      "mode": "personal",
-      "platform": "LinkedIn - Personal",
-      "pillar": "howto",
-      "hook": "Repurpose one piece of long content into five.",
-      "photocard_text": "Turn one long-form piece into a week of micro-content.",
-      "caption": "Stop starting from scratch every single time you need to post. Take one foundational asset—like a detailed blog post, an industry newsletter, or a podcast recording—and break it down. Extract a key statistic for an infographic, a controversial opinion for a text post, a practical framework for a carousel, and a quick tip for a short video. This approach ensures your messaging remains consistent across channels while saving hours of creative heavy lifting each week. Work smarter by building a content pipeline from assets you already own. How do you currently repurpose your best ideas? Let me know in the comments.",
-      "hashtags": [
-        "#ContentRepurposing",
-        "#WorkflowTips",
-        "#SocialMediaWorkflow",
-        "#Productivity"
-      ],
-      "source": "",
-      "photo_query": "notebook with outline notes and pen",
-      "created_at": "2026-12-01T05:58:21.097848+06:00",
-      "posted": false,
-      "provider_used": "gemini_lite"
-    },
-    {
-      "id": "02a0dac4e3",
-      "mode": "personal",
-      "platform": "LinkedIn - Personal",
-      "pillar": "lesson",
-      "hook": "Complex messaging kills high-performing social media campaigns.",
-      "photocard_text": "If your audience has to decode your message, you lose them.",
-      "caption": "One of the most common pitfalls I see is overly clever messaging. Founders often spend hours crafting sophisticated metaphors or industry jargon to explain what their product does. The reality is that social media users are scrolling quickly and will not pause to solve a riddle. If your value proposition is not instantly clear within three seconds, you have lost the viewer. Simplify your headlines, speak in plain English, and lead with the primary benefit you provide. Clarity always wins over cleverness in digital marketing. If your brand voice needs a tune-up, send me a message.",
-      "hashtags": [
-        "#BrandMessaging",
-        "#ClearCommunication",
-        "#MarketingLessons",
-        "#StartupMarketing"
-      ],
-      "source": "",
-      "photo_query": "whiteboard with simple marketing strategy",
-      "created_at": "2026-12-01T05:58:21.097848+06:00",
-      "posted": false,
-      "provider_used": "gemini_lite"
-    },
     {
       "id": "3840e09ef2",
       "mode": "personal",
