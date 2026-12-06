@@ -1,8 +1,8 @@
 {
   "last_update_id": 941981151,
   "pillar_index": {
-    "personal": 2,
-    "company": 1
+    "personal": 0,
+    "company": 3
   },
   "pending_posts": {
     "289a845216": {
@@ -5418,6 +5418,130 @@
         "photographer": "Julian Hochgesang",
         "source_url": "https://unsplash.com/photos/black-ip-desk-phone-on-black-wooden-table-Dkn8-zPIbwo",
         "license_note": "Unsplash License - free for commercial use. Attribution required: \"Photo by Julian Hochgesang on Unsplash\" (unsplash.com/license)."
+      }
+    },
+    "3840e09ef2": {
+      "entry": {
+        "id": "3840e09ef2",
+        "mode": "personal",
+        "platform": "LinkedIn - Personal",
+        "pillar": "strategy",
+        "hook": "Community management drives more loyalty than paid ads.",
+        "photocard_text": "Build active community spaces to retain your best customers.",
+        "caption": "Paid acquisition brings people through the front door, but community management keeps them inside. Many brands pour thousands into ads while completely ignoring the people hanging out in their comment sections and direct messages. True brand loyalty is built through consistent, human interaction. Answer questions thoughtfully, acknowledge feedback, and celebrate your community members publicly. When people feel seen and heard by a brand, they become lifelong advocates who sell for you. Shift some of your daily focus from broadcasting messages to building genuine relationships. Need a framework to improve your community engagement? Reach out today.",
+        "hashtags": [
+          "#CommunityBuilding",
+          "#BrandLoyalty",
+          "#SocialMediaStrategy",
+          "#CustomerSuccess"
+        ],
+        "source": "",
+        "photo_query": "hands typing on modern laptop",
+        "created_at": "2026-12-01T05:58:21.097848+06:00",
+        "posted": false,
+        "provider_used": "gemini_lite"
+      },
+      "layout_key": "L1",
+      "chat_id": 8789122019,
+      "message_id": 784,
+      "photo_credit": {
+        "source": "unsplash",
+        "id": "0QvTyp0gH3A",
+        "photographer": "LinkedIn Sales Solutions",
+        "source_url": "https://unsplash.com/photos/person-typing-on-macbook-pro-on-brown-wooden-table-during-daytime-photo-0QvTyp0gH3A",
+        "license_note": "Unsplash License - free for commercial use. Attribution required: \"Photo by LinkedIn Sales Solutions on Unsplash\" (unsplash.com/license)."
+      }
+    },
+    "1fec6438ca": {
+      "entry": {
+        "id": "1fec6438ca",
+        "mode": "company",
+        "platform": "Facebook - HelloFides",
+        "pillar": "howto",
+        "hook": "Audit your pinned posts for maximum business impact.",
+        "photocard_text": "Use your pinned post as a clear introduction to your business.",
+        "caption": "When new visitors land on your Facebook Page, what is the very first thing they see? If it is an outdated announcement from six months ago, you might be losing valuable leads. Pin a post that clearly explains what you offer, who you help, and how to take the next step. Let HelloFides optimize your entire social media presence from top to bottom. Send us a message in our inbox or visit hellofides.com to find out how we can help.",
+        "hashtags": [
+          "#BusinessGrowth",
+          "#SocialMediaTips"
+        ],
+        "source": "",
+        "photo_query": "social media icons on screen",
+        "created_at": "2026-12-01T05:59:01.098016+06:00",
+        "posted": false,
+        "provider_used": "gemini_lite"
+      },
+      "layout_key": "C2",
+      "chat_id": 8789122019,
+      "message_id": 788,
+      "photo_credit": {
+        "source": "unsplash",
+        "id": "mr4JG4SYOF8",
+        "photographer": "Alexander Shatov",
+        "source_url": "https://unsplash.com/photos/figma-logo-with-social-media-icons-mr4JG4SYOF8",
+        "license_note": "Unsplash License - free for commercial use. Attribution required: \"Photo by Alexander Shatov on Unsplash\" (unsplash.com/license)."
+      }
+    },
+    "c185e9a79c": {
+      "entry": {
+        "id": "c185e9a79c",
+        "mode": "personal",
+        "platform": "LinkedIn - Personal",
+        "pillar": "stats",
+        "hook": "Posting frequency matters less than audience relevance.",
+        "photocard_text": "Relevance beats frequency in modern social media algorithms.",
+        "caption": "According to Hootsuite's 2024 Social Trends report, relevance and engagement rate heavily outweigh sheer posting frequency in driving organic reach. Brands that post three times a week with high-relevance, targeted content routinely outperform accounts spamming the feed twice a day with generic updates. Algorithms reward content that keeps users on the platform longer through meaningful interactions. Focus your energy on understanding your niche deeply rather than meeting arbitrary publishing quotas. Quality insights targeted at the right people will always win. Let's discuss how to audit your publishing frequency for better results.",
+        "hashtags": [
+          "#AlgorithmTips",
+          "#SocialMediaTrends",
+          "#ContentMarketing",
+          "#DigitalStrategy"
+        ],
+        "source": "Hootsuite, 2024",
+        "photo_query": "social media dashboard charts on screen",
+        "created_at": "2026-12-01T05:58:21.097848+06:00",
+        "posted": false,
+        "provider_used": "gemini_lite"
+      },
+      "layout_key": "L1",
+      "chat_id": 8789122019,
+      "message_id": 792,
+      "photo_credit": {
+        "source": "unsplash",
+        "id": "cdZBktgs4dw",
+        "photographer": "Behnam Norouzi",
+        "source_url": "https://unsplash.com/photos/a-cell-phone-with-a-graph-on-the-screen-cdZBktgs4dw",
+        "license_note": "Unsplash License - free for commercial use. Attribution required: \"Photo by Behnam Norouzi on Unsplash\" (unsplash.com/license)."
+      }
+    },
+    "669f1a393c": {
+      "entry": {
+        "id": "669f1a393c",
+        "mode": "company",
+        "platform": "Facebook - HelloFides",
+        "pillar": "lesson",
+        "hook": "Clear value beats clever wordplay every single time.",
+        "photocard_text": "If your audience has to guess your offer, they will scroll past.",
+        "caption": "We have learned through countless experiments that clarity outperforms cleverness on social media. When business owners use industry jargon or overly abstract hooks, readers get confused and keep scrolling. State clearly how you solve a problem for your customers, and watch your engagement improve. If you want expert help crafting clear, compelling copy, HelloFides is ready to assist. Drop us a message in our inbox or visit hellofides.com to connect.",
+        "hashtags": [
+          "#ContentMarketing",
+          "#SmallBusiness"
+        ],
+        "source": "",
+        "photo_query": "notebook with pen and glasses",
+        "created_at": "2026-12-01T05:59:01.098016+06:00",
+        "posted": false,
+        "provider_used": "gemini_lite"
+      },
+      "layout_key": "C3",
+      "chat_id": 8789122019,
+      "message_id": 796,
+      "photo_credit": {
+        "source": "unsplash",
+        "id": "dvK_CT1Wg78",
+        "photographer": "Dariusz Sankowski",
+        "source_url": "https://unsplash.com/photos/brown-pencil-on-white-book-beside-black-eyeglasses-dvK_CT1Wg78",
+        "license_note": "Unsplash License - free for commercial use. Attribution required: \"Photo by Dariusz Sankowski on Unsplash\" (unsplash.com/license)."
       }
     }
   },
