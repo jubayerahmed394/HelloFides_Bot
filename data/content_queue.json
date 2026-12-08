@@ -1,42 +1,6 @@
 {
   "company": [
     {
-      "id": "e1d4e1e8da",
-      "mode": "company",
-      "platform": "Facebook - HelloFides",
-      "pillar": "strategy",
-      "hook": "Batch your content creation to protect your valuable time.",
-      "photocard_text": "Create a month of content in one focused afternoon.",
-      "caption": "Scrambling every morning to figure out what to post on your business page is a fast track to burnout. Batch-creating your content ahead of time lets you maintain a cohesive message and frees you up to focus on running your actual business. Stop letting social media control your daily schedule. Let HelloFides plan, write, and schedule everything for you. Send a message to our inbox or visit hellofides.com to explore our monthly management packages.",
-      "hashtags": [
-        "#ProductivityTips",
-        "#SocialMediaManagement"
-      ],
-      "source": "",
-      "photo_query": "creative workspace with color swatches",
-      "created_at": "2026-12-01T05:59:01.098016+06:00",
-      "posted": false,
-      "provider_used": "gemini_lite"
-    },
-    {
-      "id": "27aeda48c6",
-      "mode": "company",
-      "platform": "Facebook - HelloFides",
-      "pillar": "stats",
-      "hook": "Most people follow your business for product announcements.",
-      "photocard_text": "68% of consumers follow brands on social media specifically to stay informed about new products and services.",
-      "caption": "When people hit 'follow' on your business profile, they are usually shopping with their eyes. According to Sprout Social (2023), 68% of consumers follow brands specifically to stay informed about new products or services. If your feed is only memes or vague lifestyle shots, your audience misses what you actually sell. Regular, clear product spotlights keep your offerings top of mind. Need a team to showcase your catalog effectively? Send our Page a message or visit hellofides.com.",
-      "hashtags": [
-        "#SmallBusiness",
-        "#SocialMediaMarketing"
-      ],
-      "source": "Sprout Social, 2023",
-      "photo_query": "boutique retail product display counter",
-      "created_at": "2026-12-07T01:10:30.263015+06:00",
-      "posted": false,
-      "provider_used": "gemini_primary"
-    },
-    {
       "id": "fa2c54b76c",
       "mode": "company",
       "platform": "Facebook - HelloFides",
@@ -200,46 +164,6 @@
     }
   ],
   "personal": [
-    {
-      "id": "97f9616b85",
-      "mode": "personal",
-      "platform": "LinkedIn - Personal",
-      "pillar": "howto",
-      "hook": "Turn your customer support tickets into your strongest social posts.",
-      "photocard_text": "Stop guessing what to post. Your customer support inbox is already a list of your audience's biggest questions.",
-      "caption": "Whenever I audit a brand's content pipeline, the first place I look is their support desk. Recurring questions about sizing, onboarding, shipping, or setup are pure gold. Last month, I had a DTC founder pull ten common customer tickets from Zendesk. We turned every single ticket into an informative carousel post breaking down the solution step-by-step. The result was an immediate lift in saves and shares because the content addressed real friction points rather than theoretical interest. If you run a local business or an online store, ask your front-line team what three questions they answered most this week. Build your next three posts around those exact answers. What is one question your customers always ask you before buying?",
-      "hashtags": [
-        "#ContentStrategy",
-        "#SocialMediaTips",
-        "#CustomerExperience",
-        "#OrganicGrowth"
-      ],
-      "source": "",
-      "photo_query": "hands typing on modern laptop keyboard",
-      "created_at": "2026-12-07T01:07:40.450296+06:00",
-      "posted": false,
-      "provider_used": "gemini_primary"
-    },
-    {
-      "id": "817b626a60",
-      "mode": "personal",
-      "platform": "LinkedIn - Personal",
-      "pillar": "lesson",
-      "hook": "Chasing trend audio diluted a founder's core brand identity.",
-      "photocard_text": "Viral reach means nothing if the people viewing your content have zero interest in what you actually sell.",
-      "caption": "I watched an early-stage B2B founder spend months attempting every trending reel dance and audio meme. Their view counts spiked occasionally, but inbound demo requests flatlined. The problem was simple: the viewers watching lip-sync skits had no buying intent for operational software. When we stripped away the noise and shifted focus toward unpolished, screen-share workflows explaining workflow efficiencies, total views dropped, but inbound leads tripled. Reach without relevance is an expensive distraction. It feels productive because the graph points up, but bank accounts run on customers, not impressions. Build for the people who swipe your card, not the entire feed. If you find yourself chasing every new audio trend, step back and ask: does this actually build commercial trust?",
-      "hashtags": [
-        "#BrandBuilding",
-        "#B2BMarketing",
-        "#SocialMediaManagement",
-        "#FounderJourney"
-      ],
-      "source": "",
-      "photo_query": "notebook coffee pen clean wooden desk",
-      "created_at": "2026-12-07T01:07:40.450296+06:00",
-      "posted": false,
-      "provider_used": "gemini_primary"
-    },
     {
       "id": "16bb9b86cc",
       "mode": "personal",
