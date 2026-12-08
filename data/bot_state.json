@@ -5667,6 +5667,130 @@
         "source_url": "https://unsplash.com/photos/assorted-items-at-the-shop-Aq7paIaerrY",
         "license_note": "Unsplash License - free for commercial use. Attribution required: \"Photo by Christelle BOURGEOIS on Unsplash\" (unsplash.com/license)."
       }
+    },
+    "16bb9b86cc": {
+      "entry": {
+        "id": "16bb9b86cc",
+        "mode": "personal",
+        "platform": "LinkedIn - Personal",
+        "pillar": "strategy",
+        "hook": "Treat your social profile bio like a landing page headline.",
+        "photocard_text": "Your profile bio should answer three things instantly: who you serve, what problem you solve, and what to do next.",
+        "caption": "Most company profiles lose conversions before anyone reads a single post. A visitor arrives, reads a poetic slogan that sounds like a corporate mission statement, and bounces immediately. When I restructure profiles for clients, I treat the bio like high-converting website real estate. The first line identifies the target buyer clearly, whether that is independent fitness studios or growth-stage startups. The second line states the exact problem you resolve or the tangible outcome you provide. The final line provides a single clear action, such as a link to a pricing calculator or a booking calendar. Ambiguity kills interest; clarity earns follows and clicks. Take three minutes today to review your main profile. Does it state your offer clearly, or is it trying to sound clever?",
+        "hashtags": [
+          "#ConversionOptimization",
+          "#SocialMediaStrategy",
+          "#DigitalMarketing",
+          "#SmallBiz"
+        ],
+        "source": "",
+        "photo_query": "smartphone screen showing profile wireframe desk",
+        "created_at": "2026-12-07T01:07:40.450296+06:00",
+        "posted": false,
+        "provider_used": "gemini_primary"
+      },
+      "layout_key": "L1",
+      "chat_id": 8789122019,
+      "message_id": 816,
+      "photo_credit": {
+        "source": "unsplash",
+        "id": "p0Sn8X2htRs",
+        "photographer": "charlesdeluvio",
+        "source_url": "https://unsplash.com/photos/person-holding-iphone-on-table-p0Sn8X2htRs",
+        "license_note": "Unsplash License - free for commercial use. Attribution required: \"Photo by charlesdeluvio on Unsplash\" (unsplash.com/license)."
+      }
+    },
+    "fa2c54b76c": {
+      "entry": {
+        "id": "fa2c54b76c",
+        "mode": "company",
+        "platform": "Facebook - HelloFides",
+        "pillar": "howto",
+        "hook": "Adding alt text makes your images work twice as hard.",
+        "photocard_text": "Boost accessibility and search discovery by writing clear, descriptive alt text for every feed image.",
+        "caption": "Most social platforms let you add custom alt text before publishing. Instead of skipping this setting, take thirty seconds to describe what is visually happening in your image. For example, if you run a local bakery, write 'Freshly baked sourdough loaf cooling on a wooden table.' This makes your content accessible to visually impaired users while helping platform algorithms index your services accurately. If keeping up with daily posting details feels overwhelming, send our Page a message or check out hellofides.com.",
+        "hashtags": [
+          "#SocialMediaTips",
+          "#BusinessGrowth"
+        ],
+        "source": "",
+        "photo_query": "hands typing keyboard coffee desk",
+        "created_at": "2026-12-07T01:10:30.263015+06:00",
+        "posted": false,
+        "provider_used": "gemini_primary"
+      },
+      "layout_key": "C1",
+      "chat_id": 8789122019,
+      "message_id": 820,
+      "photo_credit": {
+        "source": "unsplash",
+        "id": "Uxw-MF_uDGg",
+        "photographer": "Lala Azizli",
+        "source_url": "https://unsplash.com/photos/person-using-macbook-pro-on-white-table-Uxw-MF_uDGg",
+        "license_note": "Unsplash License - free for commercial use. Attribution required: \"Photo by Lala Azizli on Unsplash\" (unsplash.com/license)."
+      }
+    },
+    "6dd271ade0": {
+      "entry": {
+        "id": "6dd271ade0",
+        "mode": "personal",
+        "platform": "LinkedIn - Personal",
+        "pillar": "stats",
+        "hook": "Customer care via social media directly impacts repeat purchases.",
+        "photocard_text": "76% of consumers notice and appreciate when companies prioritize customer service on social channels.",
+        "caption": "Social media is no longer just a megaphone for marketing messages; it is your frontline service desk. According to the Sprout Social Index 2024, 76% of consumers notice and appreciate when companies prioritize customer support on social platforms. When shoppers ask questions in post comments or send direct messages, they expect real human answers, not automated boilerplate text days later. Fast, knowledgeable replies resolve lingering buyer objections right in public view, influencing silent onlookers who are debating whether to purchase. If your current team treats your comment section merely as a distribution channel for promotional graphics, you are leaking qualified sales daily. Set aside dedicated time each morning to resolve inquiries directly in your mentions. How quickly does your brand typically reply to public customer inquiries?",
+        "hashtags": [
+          "#CustomerService",
+          "#SocialMediaROI",
+          "#EcommerceTips",
+          "#SproutSocial"
+        ],
+        "source": "Sprout Social, 2024",
+        "photo_query": "office desk with tablet showing graphs",
+        "created_at": "2026-12-07T01:07:40.450296+06:00",
+        "posted": false,
+        "provider_used": "gemini_primary"
+      },
+      "layout_key": "L2",
+      "chat_id": 8789122019,
+      "message_id": 824,
+      "photo_credit": {
+        "source": "unsplash",
+        "id": "aG1Qw915toE",
+        "photographer": "Kari Shea",
+        "source_url": "https://unsplash.com/photos/black-ipad-on-brown-wooden-table-aG1Qw915toE",
+        "license_note": "Unsplash License - free for commercial use. Attribution required: \"Photo by Kari Shea on Unsplash\" (unsplash.com/license)."
+      }
+    },
+    "e327373ce8": {
+      "entry": {
+        "id": "e327373ce8",
+        "mode": "company",
+        "platform": "Facebook - HelloFides",
+        "pillar": "lesson",
+        "hook": "Our flashiest graphics often get the least engagement.",
+        "photocard_text": "Real workshop snapshots almost always outperform elaborate graphic design templates when building trust.",
+        "caption": "Early on, we spent hours creating sleek, heavily branded design graphics for an artisan leather goods brand. Every font and border was pixel-perfect. Yet simple, unfiltered photos of raw leather on the worktable routinely earned three times the engagement. Audiences crave authenticity over slick corporate templates. Polished designs still have a place, but behind-the-scenes reality builds deeper trust with everyday buyers. If you want a balanced feed strategy that actually converts, reach out via Page inbox or visit hellofides.com.",
+        "hashtags": [
+          "#ContentStrategy",
+          "#MarketingTips"
+        ],
+        "source": "",
+        "photo_query": "artisan workbench leather craft tools",
+        "created_at": "2026-12-07T01:10:30.263015+06:00",
+        "posted": false,
+        "provider_used": "gemini_primary"
+      },
+      "layout_key": "C2",
+      "chat_id": 8789122019,
+      "message_id": 828,
+      "photo_credit": {
+        "source": "unsplash",
+        "id": "i0clSU4T_bU",
+        "photographer": "Paul Calvo",
+        "source_url": "https://unsplash.com/photos/a-cluttered-workbench-with-tools-and-supplies-i0clSU4T_bU",
+        "license_note": "Unsplash License - free for commercial use. Attribution required: \"Photo by Paul Calvo on Unsplash\" (unsplash.com/license)."
+      }
     }
   },
   "pending_topics": {},
