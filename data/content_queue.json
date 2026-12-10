@@ -1,42 +1,6 @@
 {
   "company": [
     {
-      "id": "c2a9ceab98",
-      "mode": "company",
-      "platform": "Facebook - HelloFides",
-      "pillar": "strategy",
-      "hook": "Constant sales pitches exhaust your social media followers.",
-      "photocard_text": "Follow the 80/20 rule: deliver value in eighty percent of posts, pitch your offer in twenty.",
-      "caption": "Think of your brand's social feed like a television network, not a commercial reel. If every post asks your audience to buy, book, or sign up, fatigue sets in fast. We recommend dedicating eighty percent of your content to educating, entertaining, or inspiring your followers. Reserve the remaining twenty percent for direct product promotions and time-sensitive offers. This balance keeps people tuned in rather than scrolling past. If you need help structuring your monthly calendar, message our Page or head over to hellofides.com.",
-      "hashtags": [
-        "#SocialMediaStrategy",
-        "#BrandBuilding"
-      ],
-      "source": "",
-      "photo_query": "notebook planning calendar pen flatlay",
-      "created_at": "2026-12-07T01:10:30.263015+06:00",
-      "posted": false,
-      "provider_used": "gemini_primary"
-    },
-    {
-      "id": "c1495e42d3",
-      "mode": "company",
-      "platform": "Facebook - HelloFides",
-      "pillar": "stats",
-      "hook": "Social media drives direct buying decisions every single day.",
-      "photocard_text": "75% of consumers have purchased a product after discovering it on social media.",
-      "caption": "Social media is no longer just a digital billboard; it is an active shopping corridor. According to HubSpot's Consumer Trends Report (2024), 75% of consumers have purchased a product directly after discovering it on social platforms. When buyers browse platforms in their downtime, clear product imagery and accessible pricing turn casual scrolling into real revenue. If your brand is not visible where customers spend their time, you are leaving sales on the table. Inquire through our Page inbox or explore hellofides.com.",
-      "hashtags": [
-        "#EcommerceMarketing",
-        "#SocialSelling"
-      ],
-      "source": "HubSpot, 2024",
-      "photo_query": "smartphone displaying shopping app screen",
-      "created_at": "2026-12-07T01:10:30.263015+06:00",
-      "posted": false,
-      "provider_used": "gemini_primary"
-    },
-    {
       "id": "f86e0f31ee",
       "mode": "company",
       "platform": "Facebook - HelloFides",
@@ -128,46 +92,6 @@
     }
   ],
   "personal": [
-    {
-      "id": "5ca1cd955b",
-      "mode": "personal",
-      "platform": "LinkedIn - Personal",
-      "pillar": "howto",
-      "hook": "Audit your visual contrast before hitting publish on graphics.",
-      "photocard_text": "If someone cannot read your text overlay in three seconds while walking, your graphic gets skipped.",
-      "caption": "Most social media content is viewed on mobile phones under sunlight while walking, not on bright desktop monitors in dark rooms. When creating text graphics or carousel slides, I stick to a ruthless contrast rule. Use pure dark slate or black text on off-white backgrounds, or solid white text over deep dark backdrops. Avoid thin decorative fonts, pastel-on-pastel combinations, and low-contrast borders. Test your finished slide by shrinking it down on your screen to thumbnail size and stepping back three feet. If you cannot effortlessly read your primary headline within three seconds, scrap the styling and simplify it. Eye strain creates friction, and friction causes an immediate scroll away. Look at your latest image post right now on your phone: is the headline legible at a glance?",
-      "hashtags": [
-        "#GraphicDesignTips",
-        "#ContentCreation",
-        "#VisualDesign",
-        "#SocialMediaWorkflow"
-      ],
-      "source": "",
-      "photo_query": "designer workplace mockup display color swatches",
-      "created_at": "2026-12-07T01:07:40.450296+06:00",
-      "posted": false,
-      "provider_used": "gemini_primary"
-    },
-    {
-      "id": "0427a9184d",
-      "mode": "personal",
-      "platform": "LinkedIn - Personal",
-      "pillar": "lesson",
-      "hook": "Deleting negative comments almost always backfires on growing brands.",
-      "photocard_text": "Handling legitimate customer criticism openly builds far more long-term credibility than wiping your feed completely clean.",
-      "caption": "A boutique apparel brand I advised used to quietly remove any comment criticizing shipping delays or product fit. They thought keeping an immaculate feed maintained an air of prestige. Instead, frustrated buyers moved to third-party review sites, subreddits, and private forums where the brand had zero ability to moderate or reply. We changed that policy completely. We left polite, critical comments up and answered every single one publicly with genuine empathy, specific context, and direct resolution contact info. Other prospective buyers saw that when problems arise, real humans show up to resolve them quickly. Trust isn't built by pretending mistakes never occur; it is earned by demonstrating professional accountability in public. How does your internal team handle public product criticism online?",
-      "hashtags": [
-        "#BrandTrust",
-        "#CustomerCare",
-        "#ReputationManagement",
-        "#FounderLessons"
-      ],
-      "source": "",
-      "photo_query": "minimalist wooden office desk coffee mug",
-      "created_at": "2026-12-07T01:07:40.450296+06:00",
-      "posted": false,
-      "provider_used": "gemini_primary"
-    },
     {
       "id": "4eb50d54a3",
       "mode": "personal",
