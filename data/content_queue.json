@@ -1,42 +1,6 @@
 {
   "company": [
     {
-      "id": "f86e0f31ee",
-      "mode": "company",
-      "platform": "Facebook - HelloFides",
-      "pillar": "howto",
-      "hook": "Turn one positive review into a week of content.",
-      "photocard_text": "Extract quotes from long customer reviews to create standalone quote cards, short tips, and stories.",
-      "caption": "You do not need to invent every social post from scratch. When a customer leaves a glowing five-star review, break it into three distinct assets. First, pull the strongest sentence for a clean quote card. Second, share the specific problem the customer faced and explain how your service solved it. Third, post a quick tip related to that exact issue. Repurposing proven feedback saves hours of brainstorming. For hands-on help turning customer success into engaging content, drop us a line in our inbox or at hellofides.com.",
-      "hashtags": [
-        "#ContentCreation",
-        "#BusinessTips"
-      ],
-      "source": "",
-      "photo_query": "modern office workspace laptop tablet",
-      "created_at": "2026-12-07T01:10:30.263015+06:00",
-      "posted": false,
-      "provider_used": "gemini_primary"
-    },
-    {
-      "id": "2ca64c4a89",
-      "mode": "company",
-      "platform": "Facebook - HelloFides",
-      "pillar": "lesson",
-      "hook": "Viral trends can attract the completely wrong audience.",
-      "photocard_text": "Going viral with an irrelevant trend brings temporary vanity numbers, not long-term paying clients.",
-      "caption": "We once watched a B2B consulting firm jump on an irreverent dance trend just because it was viral. The clip gained thousands of views, but almost zero qualified sales inquiries followed. Worse, existing enterprise clients found the tone confusing. Trends only work when they align naturally with what your company stands for. Reaching five hundred targeted decision-makers is always more valuable than entertaining ten thousand random spectators. If you want a tailored strategy that speaks to your ideal buyers, reach out via our Page inbox or hellofides.com.",
-      "hashtags": [
-        "#MarketingStrategy",
-        "#B2BMarketing"
-      ],
-      "source": "",
-      "photo_query": "clean conference room boardroom table",
-      "created_at": "2026-12-07T01:10:30.263015+06:00",
-      "posted": false,
-      "provider_used": "gemini_primary"
-    },
-    {
       "id": "27dce97140",
       "mode": "company",
       "platform": "Facebook - HelloFides",
@@ -92,46 +56,6 @@
     }
   ],
   "personal": [
-    {
-      "id": "4eb50d54a3",
-      "mode": "personal",
-      "platform": "LinkedIn - Personal",
-      "pillar": "strategy",
-      "hook": "A simple comment sprint beats automated engagement tools.",
-      "photocard_text": "Fifteen minutes spent leaving thoughtful comments on peer accounts yields better relationships than any automated outreach bot.",
-      "caption": "Software automation tools promise effortless networking, but they leave robotic footprints that damage your reputation. Instead of automated replies, I implement a daily fifteen-minute outbound engagement sprint for brands. Every morning between 8:00 AM and 8:30 AM Eastern, visit ten accounts in your immediate ecosystem: non-competing vendors, industry peers, and target client accounts. Skip generic praise like 'Great post' or emojis. Leave a substantive two-sentence comment that adds an alternate perspective, shares a practical observation, or answers an open question. Doing this consistently creates genuine familiarity. When you show up reliably with thoughtful insight, founders and decision-makers click your profile to see who you are. Genuine networking doesn't require complex software, just dedicated consistency. Try this routine for five business days and observe your profile visits.",
-      "hashtags": [
-        "#OrganicGrowth",
-        "#NetworkingStrategy",
-        "#B2BStrategy",
-        "#LinkedInTips"
-      ],
-      "source": "",
-      "photo_query": "person holding smartphone typing hands only",
-      "created_at": "2026-12-07T01:07:40.450296+06:00",
-      "posted": false,
-      "provider_used": "gemini_primary"
-    },
-    {
-      "id": "5b2f95f36a",
-      "mode": "personal",
-      "platform": "LinkedIn - Personal",
-      "pillar": "stats",
-      "hook": "Short-form video yields the highest return on investment today.",
-      "photocard_text": "Short-form video delivers the highest ROI and lead generation across social channels for growing brands.",
-      "caption": "If you are debating where to allocate your production budget this quarter, look closely at format efficiency. According to the HubSpot State of Marketing Report 2024, marketers identified short-form video as the format delivering the single highest return on investment, engagement, and lead generation. This does not mean you need expensive film equipment or elaborate sets. Direct, focused clips filmed on a smartphone—showing behind-the-scenes processes, answering buyer FAQs, or reviewing product mechanics—consistently outperform glossy, over-engineered brand films. Audiences value clarity, authentic demonstrations, and quick takeaways over polished Hollywood lighting. If your editorial calendar is currently heavy on static promotional text, it is time to test short, practical videos. What is the biggest hurdle stopping you from producing short-form video consistently?",
-      "hashtags": [
-        "#VideoMarketing",
-        "#MarketingTrends",
-        "#HubSpotData",
-        "#ContentStrategy"
-      ],
-      "source": "HubSpot, 2024",
-      "photo_query": "tripod with smartphone recording tabletop setup",
-      "created_at": "2026-12-07T01:07:40.450296+06:00",
-      "posted": false,
-      "provider_used": "gemini_primary"
-    },
     {
       "id": "c765a54b9f",
       "mode": "personal",
