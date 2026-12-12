@@ -1,42 +1,6 @@
 {
   "company": [
     {
-      "id": "27dce97140",
-      "mode": "company",
-      "platform": "Facebook - HelloFides",
-      "pillar": "strategy",
-      "hook": "Location tagging connects you directly with neighborhood shoppers.",
-      "photocard_text": "Tag your specific neighborhood or district on every post to attract high-intent local foot traffic.",
-      "caption": "If you operate a brick-and-mortar storefront or offer regional services, every post should announce where you live. Do not just tag your broad city; tag your specific downtown neighborhood, arts district, or retail strip. Local consumers frequently click location tags to discover new dining, fitness classes, or salon services nearby. Geo-tagging helps social algorithms recommend your posts to nearby residents looking for exactly what you provide. Want to improve your brand's neighborhood reach? Connect with our team through our Page inbox or visit hellofides.com.",
-      "hashtags": [
-        "#LocalBusiness",
-        "#DigitalMarketing"
-      ],
-      "source": "",
-      "photo_query": "quaint neighborhood storefront brick sidewalk",
-      "created_at": "2026-12-07T01:10:30.263015+06:00",
-      "posted": false,
-      "provider_used": "gemini_primary"
-    },
-    {
-      "id": "ca62e7ac36",
-      "mode": "company",
-      "platform": "Facebook - HelloFides",
-      "pillar": "stats",
-      "hook": "Facebook remains a daily staple for American consumers.",
-      "photocard_text": "68% of adults in the United States continue to use Facebook regularly across age demographics.",
-      "caption": "Despite frequent predictions about changing habits, Facebook remains an essential platform for business discovery. According to the Pew Research Center (2024), 68% of adults in the United States report using Facebook. From community recommendation groups to local marketplace browsing, active buyers rely on business pages to verify store hours, services, and reliability. If your business profile has been sitting idle, you are missing everyday customer interactions. To get your Facebook presence professionally maintained, send a message to our Page inbox or visit hellofides.com.",
-      "hashtags": [
-        "#FacebookMarketing",
-        "#SmallBiz"
-      ],
-      "source": "Pew Research Center, 2024",
-      "photo_query": "coffee cup desk tablet notepad",
-      "created_at": "2026-12-07T01:10:30.263015+06:00",
-      "posted": false,
-      "provider_used": "gemini_primary"
-    },
-    {
       "id": "78ce09477a",
       "mode": "company",
       "platform": "Facebook - HelloFides",
@@ -53,52 +17,402 @@
       "created_at": "2026-12-07T01:10:30.263015+06:00",
       "posted": false,
       "provider_used": "gemini_primary"
-    }
-  ],
-  "personal": [
+    },
     {
-      "id": "c765a54b9f",
-      "mode": "personal",
-      "platform": "LinkedIn - Personal",
-      "pillar": "howto",
-      "hook": "Structure your case study posts in three clear beats.",
-      "photocard_text": "Case studies work best when structured simply: the friction, the intervention, and the business outcome.",
-      "caption": "Case studies often turn into dry, overly detailed walls of text that lose readers midway through. To keep engagement high and attract qualified inquiries, I structure client breakdowns using three punchy beats. Part one: The Friction. Describe the exact operational bottleneck the company faced in plain terms that your target client will instantly recognize. Part two: The Intervention. Explain the specific strategy or workflow you introduced, omitting vague buzzwords and focusing on concrete action steps. Part three: The Business Outcome. Highlight the operational shift or revenue improvement achieved. This straightforward narrative lets potential clients see their own situation reflected and understand exactly how you help them solve it. Review your last client success story: does it follow a distinct, compelling progression?",
+      "id": "0319d67a2d",
+      "mode": "company",
+      "platform": "Facebook - HelloFides",
+      "pillar": "lesson",
+      "hook": "Showing messy behind-the-scenes moments built trust faster than perfect studio shots.",
+      "photocard_text": "Raw, unpolished photos of your real work build trust faster than generic corporate stock images ever will.",
+      "caption": "When we replaced glossy catalog photos with unedited snapshots of a team packing orders, community engagement shifted dramatically. People do not connect with sterile perfection; they connect with the human effort behind a business. Showing real work, imperfect desk setups, and everyday operations makes your company approachable and credible. If you want social media that reflects your brand's genuine personality without draining your workday, send our team a quick message in our inbox or visit hellofides.com.",
       "hashtags": [
-        "#CaseStudy",
-        "#CopywritingTips",
-        "#SocialMediaManager",
-        "#AgencyLife"
+        "#BrandBuilding",
+        "#SocialMediaManagement",
+        "#SmallBusinessTips"
       ],
       "source": "",
-      "photo_query": "whiteboard with business roadmap sticky notes",
-      "created_at": "2026-12-07T01:07:40.450296+06:00",
+      "photo_query": "hands packing cardboard shipping box",
+      "created_at": "2026-12-12T10:02:03.051555+06:00",
       "posted": false,
       "provider_used": "gemini_primary"
     },
     {
-      "id": "07b0efcdac",
-      "mode": "personal",
-      "platform": "LinkedIn - Personal",
-      "pillar": "lesson",
-      "hook": "Consistent tone across platforms matters more than endless repurposing.",
-      "photocard_text": "Cross-posting identical captions everywhere fails. Adapt your formatting while keeping your core brand voice completely unified.",
-      "caption": "Early on, I thought efficient social management meant pasting the exact same caption across LinkedIn, Instagram, and X simultaneously. It saved time on paper, but engagement collapsed across all three channels. Platform audiences have entirely different reading expectations. Instagram demands visual clarity and conversational storytelling; LinkedIn rewards structured business takeaways; X favors concise, sharp bullet points. What should remain identical across channels is your brand voice, core values, and underlying perspective. Once we started rewriting the presentation to match the destination format while preserving the central thesis, engagement rebounded across the board. Scaling your brand footprint does not mean taking careless shortcuts on formatting. How do you tailor your key announcements when distributing them across different social platforms?",
+      "id": "81c2075d8f",
+      "mode": "company",
+      "platform": "Facebook - HelloFides",
+      "pillar": "strategy",
+      "hook": "Giving followers too many links in your bio kills conversions.",
+      "photocard_text": "Paralyzing your audience with ten different bio links hurts conversions. Point people toward one primary action.",
+      "caption": "Choice overload is very real on mobile screens. When profiles list six buttons, newsletter signups, shop links, and old podcast episodes, visitors freeze and click nothing. We recommend streamlining your profile around a single, timely priority: your primary offer, current launch, or free consultation booking. Clear direction leads directly to action. Need an expert team to refine your social profiles and guide followers toward becoming customers? Send a message to our inbox or check out hellofides.com.",
       "hashtags": [
         "#SocialMediaStrategy",
-        "#ContentRepurposing",
-        "#BrandVoice",
+        "#ConversionRate",
+        "#DigitalMarketing"
+      ],
+      "source": "",
+      "photo_query": "smartphone screen displaying clean profile",
+      "created_at": "2026-12-12T10:02:03.051555+06:00",
+      "posted": false,
+      "provider_used": "gemini_primary"
+    },
+    {
+      "id": "2416a0260b",
+      "mode": "company",
+      "platform": "Facebook - HelloFides",
+      "pillar": "stats",
+      "hook": "Instagram delivers the highest return on investment across social platforms.",
+      "photocard_text": "Instagram currently generates the highest return on investment of any social media channel for brands.",
+      "caption": "According to HubSpot's 2024 State of Marketing report, Instagram currently provides marketers with the highest return on investment of any social platform. With its combination of visual storytelling, direct messaging tools, and integrated shopping features, it bridges brand awareness and direct purchasing better than ever. For founders and business owners, focusing resources where returns are highest is essential. If you want an experienced team managing your channels to capture that ROI, reach out via our inbox or explore hellofides.com.",
+      "hashtags": [
+        "#MarketingStats",
+        "#InstagramStrategy",
+        "#SocialMediaAgency"
+      ],
+      "source": "HubSpot, 2024",
+      "photo_query": "modern smartphone desk coffee notebook",
+      "created_at": "2026-12-12T10:02:03.051555+06:00",
+      "posted": false,
+      "provider_used": "gemini_primary"
+    },
+    {
+      "id": "076a184f3d",
+      "mode": "company",
+      "platform": "Facebook - HelloFides",
+      "pillar": "howto",
+      "hook": "Split images across carousel slides to keep readers swiping through.",
+      "photocard_text": "Splitting graphics across carousel slides creates visual curiosity that drives followers to swipe through your entire post.",
+      "caption": "Want to dramatically boost your carousel completion rates? Cut a single panoramic image or graphic in half across consecutive slides. When a follower sees half an image on slide one, their visual instinct prompts them to swipe left to complete the picture. This technique immediately signals continuity and prevents casual scrollers from drifting away after the opening slide. If you need professional content creation that keeps your prospective customers paying attention, drop us a direct message here or head to hellofides.com.",
+      "hashtags": [
+        "#ContentCreationTips",
+        "#SocialMediaHowTo",
+        "#CarouselDesign"
+      ],
+      "source": "",
+      "photo_query": "designer working on dual monitors",
+      "created_at": "2026-12-12T10:02:03.051555+06:00",
+      "posted": false,
+      "provider_used": "gemini_primary"
+    },
+    {
+      "id": "a095116754",
+      "mode": "company",
+      "platform": "Facebook - HelloFides",
+      "pillar": "lesson",
+      "hook": "Chasing follower count distracted us from what actually drives revenue.",
+      "photocard_text": "A community of two thousand engaged buyers outperforms fifty thousand silent followers every single time.",
+      "caption": "Early on, we watched accounts celebrate massive follower milestones while generating zero business inquiries. The hard lesson: high follower counts often mask an indifferent audience. When we pivoted strategy toward tracking direct messages, profile clicks, and meaningful discussions instead of raw numbers, business revenue followed quickly. You do not need hundreds of thousands of followers to run a thriving business; you need genuine engagement from qualified prospective customers. Reach out to our team in our inbox or learn more at hellofides.com.",
+      "hashtags": [
+        "#BusinessGrowth",
+        "#SocialMediaLessons",
+        "#BrandStrategy"
+      ],
+      "source": "",
+      "photo_query": "analytics dashboard displayed on laptop",
+      "created_at": "2026-12-12T10:02:03.051555+06:00",
+      "posted": false,
+      "provider_used": "gemini_primary"
+    },
+    {
+      "id": "532175456c",
+      "mode": "company",
+      "platform": "Facebook - HelloFides",
+      "pillar": "strategy",
+      "hook": "Pairing your company page with founder storytelling multiplies brand authority.",
+      "photocard_text": "People follow leaders before they follow logos. Blending founder perspective with brand content builds instant authority.",
+      "caption": "Company pages establish corporate stability, but personal executive profiles generate human connection. When founders actively share behind-the-scenes decision-making, company lessons, and industry perspectives, it builds immediate credibility for the parent brand. Prospective clients want to know the leadership philosophy behind the products and services they buy. Creating a coordinated schedule between your personal profile and brand channels produces compounding authority. If you need a dedicated social media agency to craft and execute this strategy, message our inbox or visit hellofides.com.",
+      "hashtags": [
+        "#FounderBranding",
+        "#B2BMarketing",
+        "#SocialMediaManagement"
+      ],
+      "source": "",
+      "photo_query": "professional workspace tablet coffee cup",
+      "created_at": "2026-12-12T10:02:03.051555+06:00",
+      "posted": false,
+      "provider_used": "gemini_primary"
+    },
+    {
+      "id": "f3916f264a",
+      "mode": "company",
+      "platform": "Facebook - HelloFides",
+      "pillar": "stats",
+      "hook": "Eighty-four percent of consumers feel more connected through social media.",
+      "photocard_text": "84% of consumers say social media helps them feel more connected to the brands they support.",
+      "caption": "According to Sprout Social (2023), 84% of consumers report that social media helps them feel genuinely connected to brands. Today, buyers do not simply evaluate product features or pricing sheets; they choose companies they feel aligned with emotionally and culturally. A thoughtful social media presence transforms occasional shoppers into loyal brand advocates who recommend you to peers. Building that consistent relationship takes planning, time, and focus. If you are ready to let an agency handle your social presence, send us a direct message or check hellofides.com.",
+      "hashtags": [
+        "#ConsumerInsights",
+        "#BrandConnection",
+        "#SocialMediaAgency"
+      ],
+      "source": "Sprout Social, 2023",
+      "photo_query": "customer holding phone drinking coffee",
+      "created_at": "2026-12-12T10:02:03.051555+06:00",
+      "posted": false,
+      "provider_used": "gemini_primary"
+    },
+    {
+      "id": "1cfffe8a4f",
+      "mode": "company",
+      "platform": "Facebook - HelloFides",
+      "pillar": "howto",
+      "hook": "Spot competitor content gaps in under fifteen minutes using this audit.",
+      "photocard_text": "Review your competitors' top three posts this month. What critical question did they fail to answer?",
+      "caption": "Finding fresh content ideas is easier when you analyze what competitors leave out. Visit three competitor profiles in your industry and examine their top-performing posts from the past thirty days. Next, scroll directly past the praise in their comments and look for unanswered follower questions, points of confusion, or topics they skipped entirely. Those gaps represent immediate, high-value content topics for your business to address thoroughly. Need a strategic social media partner to handle your research and publishing? Connect with us in our inbox or visit hellofides.com.",
+      "hashtags": [
+        "#ContentStrategy",
+        "#CompetitiveAnalysis",
+        "#MarketingTips"
+      ],
+      "source": "",
+      "photo_query": "notebook with checklist on wooden desk",
+      "created_at": "2026-12-12T10:02:03.051555+06:00",
+      "posted": false,
+      "provider_used": "gemini_primary"
+    },
+    {
+      "id": "9b939c81b6",
+      "mode": "company",
+      "platform": "Facebook - HelloFides",
+      "pillar": "lesson",
+      "hook": "Grid aesthetic puzzles cost us engagement and wasted valuable hours.",
+      "photocard_text": "Designing elaborate profile grid puzzles hurts individual post performance. Treat every single post as standalone value.",
+      "caption": "We once spent hours crafting split-image grid puzzles so a profile looked cohesive when viewed as a whole. The outcome was disappointing: individual tiles appeared disjointed, confusing, and unclickable in followers' everyday feeds. The lesson was immediate. Followers almost exclusively interact with your content inside their main feeds, not on your profile grid. Every piece of content must stand firmly on its own merits and deliver immediate clarity. If you want social media management that balances aesthetics with commercial performance, message our team or visit hellofides.com.",
+      "hashtags": [
+        "#SocialMediaDesign",
+        "#ContentMarketing",
+        "#InstagramMarketing"
+      ],
+      "source": "",
+      "photo_query": "smartphone showing clean grid layout",
+      "created_at": "2026-12-12T10:02:03.051555+06:00",
+      "posted": false,
+      "provider_used": "gemini_primary"
+    },
+    {
+      "id": "61b7271350",
+      "mode": "company",
+      "platform": "Facebook - HelloFides",
+      "pillar": "strategy",
+      "hook": "Great social media campaigns retain existing clients just as well.",
+      "photocard_text": "Social media is not just for customer acquisition. Sharing advanced tips and post-purchase guides reduces customer churn.",
+      "caption": "Most brands dedicate one hundred percent of their social posts toward hunting for new buyers. Yet nurturing existing customers through social channels dramatically boosts retention and lifetime value. Sharing advanced usage tips, maintenance guides, and insider workflows reassures existing clients they made the right purchasing decision while reducing customer service workload. Post-purchase satisfaction directly fuels word-of-mouth referrals. If you want a comprehensive social media strategy that drives acquisition while protecting existing revenue, send a message to our inbox or discover our services at hellofides.com.",
+      "hashtags": [
+        "#CustomerRetention",
+        "#SocialMediaStrategy",
+        "#B2BGrowth"
+      ],
+      "source": "",
+      "photo_query": "team reviewing customer data tablet",
+      "created_at": "2026-12-12T10:02:03.051555+06:00",
+      "posted": false,
+      "provider_used": "gemini_primary"
+    }
+  ],
+  "personal": [
+    {
+      "id": "1f471b2cf5",
+      "mode": "personal",
+      "platform": "LinkedIn - Personal",
+      "pillar": "strategy",
+      "hook": "Stop driving cold social traffic directly to product purchase pages.",
+      "photocard_text": "Cold traffic rarely buys immediately. Send social visitors to an educational asset or low-friction quiz first to build qualified pipeline.",
+      "caption": "Most founders assume social media underperforms because click-to-sale conversion rates sit near zero. In practice, the issue is asking for a credit card on the first touchpoint. Social feeds are distraction-heavy discovery channels, not search engines with immediate buying intent. When we audit traffic flows for growing DTC brands and B2B startups, the fix is straightforward: bridge the gap between initial curiosity and final checkout. Route your organic and paid social visitors to an un-gated comparison guide, a practical calculator, or an interactive self-assessment instead of a standard catalog page. This captures interest, collects qualified opt-ins, and warms prospects before retargeting steps in. Treat social media as the introduction, not the closing handshake. How does your team currently handle traffic after someone clicks a social link?",
+      "hashtags": [
+        "#SocialMediaStrategy",
+        "#B2BMarketing",
+        "#EcommerceGrowth",
+        "#DigitalMarketing"
+      ],
+      "source": "",
+      "photo_query": "analytics dashboard laptop desk setup",
+      "created_at": "2026-12-12T10:00:47.603429+06:00",
+      "posted": false,
+      "provider_used": "gemini_primary"
+    },
+    {
+      "id": "39d0f6c622",
+      "mode": "personal",
+      "platform": "LinkedIn - Personal",
+      "pillar": "stats",
+      "hook": "Consumers expect quick brand replies across social media direct messages.",
+      "photocard_text": "76% of consumers expect a brand response on social media within 24 hours. Speed directly protects pipeline revenue.",
+      "caption": "Customer acquisition does not stop once a user decides to message your profile. In their 2023 Consumer Trends Report, Sprout Social found that 76% of consumers expect a response from a brand on social within 24 hours, yet many accounts leave inquiries sitting unanswered for days. When a potential buyer reaches out via direct message to ask about product sizing, shipping windows, or subscription tiers, delay acts as friction. They do not wait; they open a competitor's profile instead. Fast, accurate social messaging functions as real-time sales enablement and customer retention. At HelloFides, we treat the inbox as an active conversion channel rather than an afterthought. Streamlining response workflows protects your ad spend and strengthens trust. What is your team's target response window for inbound messages?",
+      "hashtags": [
+        "#CustomerExperience",
+        "#SocialMediaStats",
+        "#BrandLoyalty",
+        "#BusinessOperations"
+      ],
+      "source": "Sprout Social, 2023",
+      "photo_query": "smartphone notifications desk workspace",
+      "created_at": "2026-12-12T10:00:47.603429+06:00",
+      "posted": false,
+      "provider_used": "gemini_primary"
+    },
+    {
+      "id": "2ab19b949b",
+      "mode": "personal",
+      "platform": "LinkedIn - Personal",
+      "pillar": "howto",
+      "hook": "Write better hooks by leading with the common expensive mistake.",
+      "photocard_text": "Do not start with advice. Start with the costly error your audience makes every week, then show the clean fix.",
+      "caption": "Most social posts fail in the first two lines because they open with broad declarations or passive summaries. If you want busy professionals to pause mid-scroll, flip your narrative structure. Begin directly with the expensive mistake your target audience makes, quantify why it hurts their bottom line, and only then introduce the practical solution. For instance, rather than posting five tips on inventory control, start by highlighting how poor reorder tracking costs local fitness studios thousands each quarter. This reframes educational content into urgent problem-solving. Readers recognize their own operational blind spots immediately and keep reading to find the resolution. Save your thesis statement for after you have hooked their attention with their actual problem. Try rewriting your next draft using this inverted approach and observe the change in retention.",
+      "hashtags": [
+        "#ContentWriting",
+        "#CopywritingTips",
+        "#SocialMediaMarketing",
         "#MarketingStrategy"
       ],
       "source": "",
-      "photo_query": "laptop beside tablet and coffee cup",
-      "created_at": "2026-12-07T01:07:40.450296+06:00",
+      "photo_query": "notebook pen keyboard morning light",
+      "created_at": "2026-12-12T10:00:47.603429+06:00",
+      "posted": false,
+      "provider_used": "gemini_primary"
+    },
+    {
+      "id": "a6602d1b1c",
+      "mode": "personal",
+      "platform": "LinkedIn - Personal",
+      "pillar": "lesson",
+      "hook": "Over-designing branded templates quietly degraded genuine community interaction.",
+      "photocard_text": "Polished graphics often look like paid advertisements. Clean, clear typography with honest insights regularly outperforms complex agency templates.",
+      "caption": "Early in my career managing organic channels, I believed high production value equaled authority. We spent hours refining custom graphic templates with layered drop shadows, intricate brand elements, and hyper-stylized fonts. When we analyzed months of engagement and share data across multiple accounts, the reality was sobering: audiences scrolled past our polished designs because they mirrored generic display ads. When we stripped out the visual clutter and switched to simple, high-contrast layouts centered on crisp, readable takeaways, save rates climbed and comment threads multiplied. People visit social feeds to discover useful insights from real practitioners, not to admire graphic borders. Visual clarity and legible messaging matter far more than visual perfection. Review your top-performing posts this month and verify whether design complexity is helping or hurting your clarity.",
+      "hashtags": [
+        "#ContentStrategy",
+        "#MarketingLessons",
+        "#GraphicDesign",
+        "#SocialMediaManagement"
+      ],
+      "source": "",
+      "photo_query": "minimalist designer desk workspace",
+      "created_at": "2026-12-12T10:00:47.603429+06:00",
+      "posted": false,
+      "provider_used": "gemini_primary"
+    },
+    {
+      "id": "104fbb3d15",
+      "mode": "personal",
+      "platform": "LinkedIn - Personal",
+      "pillar": "strategy",
+      "hook": "Build distinct distribution roles for each company social profile.",
+      "photocard_text": "Assign clear business jobs to each platform: top-of-funnel reach, middle-funnel community trust, and direct enterprise lead generation.",
+      "caption": "A common mistake among growing companies is publishing identical messaging everywhere without assigning distinct objectives to each profile. Every platform attracts specific mindsets. A real estate agency might use short vertical video to capture top-of-funnel local discovery, while using LinkedIn to cultivate strategic relationships with commercial lenders and developers. At HelloFides, we align channels by business function: one platform handles brand awareness and discoverability, another nurtures community trust through direct engagement, and a third supports executive networking and talent recruiting. When you establish explicit boundaries and purpose for each profile, your team stops burning creative bandwidth on redundant tasks and measures performance against relevant operational goals. Map out each profile's functional role before planning your next quarterly calendar. What primary job does your main business account handle today?",
+      "hashtags": [
+        "#MarketingStrategy",
+        "#BrandBuilding",
+        "#SocialMediaROI",
+        "#ContentOperations"
+      ],
+      "source": "",
+      "photo_query": "whiteboard strategy plan meeting notes",
+      "created_at": "2026-12-12T10:00:47.603429+06:00",
+      "posted": false,
+      "provider_used": "gemini_primary"
+    },
+    {
+      "id": "9c498a1810",
+      "mode": "personal",
+      "platform": "LinkedIn - Personal",
+      "pillar": "stats",
+      "hook": "B2B buyers rely heavily on social content during purchase research.",
+      "photocard_text": "75% of B2B buyers use social media to support purchasing decisions. Your profiles serve as active qualification materials.",
+      "caption": "Many enterprise service providers still dismiss social platforms as purely consumer entertainment. However, research from Gartner in 2022 highlighted that 75% of B2B buyers use social media channels to inform their purchasing decisions. Before booking a sales discovery call, senior stakeholders and procurement leaders review your profile, scan recent leadership commentary, and evaluate whether your agency consistently solves problems relevant to their operational stage. A dormant or superficial profile signals stagnation, whereas an active, insight-led presence validates your capability and shortens the sales cycle. Social content acts as ongoing asynchronous diligence for your pipeline. Ensuring your leadership shares practical, grounded perspectives positions your company as an obvious choice before formal outreach begins. Is your team's current content helping buyers validate your credibility before they speak with sales?",
+      "hashtags": [
+        "#B2BSales",
+        "#B2BMarketing",
+        "#SocialSelling",
+        "#MarketingData"
+      ],
+      "source": "Gartner, 2022",
+      "photo_query": "modern office conference table tablet",
+      "created_at": "2026-12-12T10:00:47.603429+06:00",
+      "posted": false,
+      "provider_used": "gemini_primary"
+    },
+    {
+      "id": "b780e5c309",
+      "mode": "personal",
+      "platform": "LinkedIn - Personal",
+      "pillar": "howto",
+      "hook": "Optimize your profile search discoverability with intentional keyword placement.",
+      "photocard_text": "Search algorithms index profile fields. Place your core service terms inside your display name, headline, and primary bio copy.",
+      "caption": "Native search functionality across social platforms functions increasingly like traditional search engines. If potential customers search for specialized support—like local bookkeeping, boutique PR, or SaaS positioning—your profile needs to show up in top organic suggestions. Start by auditing three high-impact fields: your display name, your primary headline, and the first sentence of your profile bio. Avoid vague, self-invented titles like 'growth wizard' or 'storyteller' that prospects never type into a search bar. Instead, incorporate the precise terms decision-makers use when scouting partners, such as 'SaaS Social Strategy' or 'B2B Content Operations.' Combine clear service keywords with your target audience profile to maximize relevant inbound visibility. Take five minutes this week to search your primary industry phrase and evaluate where your profile ranks in search results.",
+      "hashtags": [
+        "#SocialSEO",
+        "#ProfileOptimization",
+        "#InboundMarketing",
+        "#SocialMediaTips"
+      ],
+      "source": "",
+      "photo_query": "hands typing search bar laptop",
+      "created_at": "2026-12-12T10:00:47.603429+06:00",
+      "posted": false,
+      "provider_used": "gemini_primary"
+    },
+    {
+      "id": "e2370d9181",
+      "mode": "personal",
+      "platform": "LinkedIn - Personal",
+      "pillar": "lesson",
+      "hook": "Focusing solely on follower totals blinded us to audience misalignment.",
+      "photocard_text": "Audience size means nothing without purchase intent. Attracting thousands of off-target followers hurts long-term distribution and conversion rates.",
+      "caption": "Years ago, we managed a campaign that generated rapid audience growth through broad lifestyle commentary and accessible humor. The top-line charts looked impressive, but when the brand launched its specialized paid service, conversions stalled entirely. The hard operational lesson: accumulating general followers who lack commercial intent damages platform distribution algorithms. Algorithms serve future posts to an audience segment that only cares about generic topics, suppressing reach among the buyers who actually sign contracts. We shifted our philosophy toward narrow, highly specific operational content tailored exclusively to decision-makers. Reach numbers moderated, but sales inquiries surged because every reader fit the target customer profile. Qualified attention consistently beats broad popularity. Are you creating content for everyone, or strictly for the people empowered to hire your team?",
+      "hashtags": [
+        "#LeadGeneration",
+        "#MarketingLessons",
+        "#QualityOverQuantity",
+        "#AgencyGrowth"
+      ],
+      "source": "",
+      "photo_query": "coffee cup notebook clean desk",
+      "created_at": "2026-12-12T10:00:47.603429+06:00",
+      "posted": false,
+      "provider_used": "gemini_primary"
+    },
+    {
+      "id": "29d45ea7a2",
+      "mode": "personal",
+      "platform": "LinkedIn - Personal",
+      "pillar": "strategy",
+      "hook": "Transform weekly internal client questions into your primary content assets.",
+      "photocard_text": "Client onboarding hurdles and recurring email inquiries make the most effective social content. Document real friction points daily.",
+      "caption": "Creative burnout usually happens when content managers attempt to invent topics out of thin air every Monday morning. The most compelling, authoritative social content already exists within your daily client communications. Whenever an account manager answers a complex onboarding question, an account executive resolves an objection, or a client asks for clarity during a review call, document that exact scenario. Real problems faced by active clients directly mirror the challenges faced by your prospective buyers. When you publish precise answers to these recurring operational hurdles, you showcase your expertise naturally while eliminating sales friction before prospects even get on a discovery call. Create a dedicated internal Slack channel or shared document where your team logs client inquiries in real time. What common hurdle did a client bring to your attention this week?",
+      "hashtags": [
+        "#ContentIdeas",
+        "#ClientSuccess",
+        "#AgencyOperations",
+        "#ThoughtLeadership"
+      ],
+      "source": "",
+      "photo_query": "writing notes pen notepad desk",
+      "created_at": "2026-12-12T10:00:47.603429+06:00",
+      "posted": false,
+      "provider_used": "gemini_primary"
+    },
+    {
+      "id": "a273f751dc",
+      "mode": "personal",
+      "platform": "LinkedIn - Personal",
+      "pillar": "stats",
+      "hook": "Organic search and discovery behavior is migrating toward social networks.",
+      "photocard_text": "36% of consumers now use social networks as a top channel for brand research. Social profiles are modern storefronts.",
+      "caption": "Consumer search patterns have undergone a structural shift over the last three years. According to Hootsuite's 2024 Social Trends Report, 36% of internet users aged 16 to 64 rely on social networks as a primary research channel when evaluating brands and products. Prospects no longer rely solely on a standard company website to gauge quality; they search social profiles to inspect recent activity, verify customer reviews, evaluate leadership competence, and check response quality in comment sections. If your company channels have sat inactive for months or display broken links, you are quietly leaking qualified discovery traffic. Treating your social presence as an interactive digital storefront ensures you capture buyers during their critical research window. How confident are you in what prospects discover when they audit your company profiles today?",
+      "hashtags": [
+        "#SocialSearch",
+        "#MarketingTrends",
+        "#DigitalDiscovery",
+        "#BrandStrategy"
+      ],
+      "source": "Hootsuite, 2024",
+      "photo_query": "modern office desk smartphone display",
+      "created_at": "2026-12-12T10:00:47.603429+06:00",
       "posted": false,
       "provider_used": "gemini_primary"
     }
   ],
   "last_refill_attempt": {
-    "company": "2026-12-06",
-    "personal": "2026-12-06"
+    "company": "2026-12-12",
+    "personal": "2026-12-12"
   }
 }

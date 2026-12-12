@@ -1,8 +1,8 @@
 {
   "last_update_id": 941981151,
   "pillar_index": {
-    "personal": 0,
-    "company": 3
+    "personal": 2,
+    "company": 1
   },
   "pending_posts": {
     "289a845216": {
@@ -6038,6 +6038,130 @@
         "photographer": "Danielle Cerullo",
         "source_url": "https://unsplash.com/photos/white-and-gray-office-rolling-chairs-bIZJRVBLfOM",
         "license_note": "Unsplash License - free for commercial use. Attribution required: \"Photo by Danielle Cerullo on Unsplash\" (unsplash.com/license)."
+      }
+    },
+    "c765a54b9f": {
+      "entry": {
+        "id": "c765a54b9f",
+        "mode": "personal",
+        "platform": "LinkedIn - Personal",
+        "pillar": "howto",
+        "hook": "Structure your case study posts in three clear beats.",
+        "photocard_text": "Case studies work best when structured simply: the friction, the intervention, and the business outcome.",
+        "caption": "Case studies often turn into dry, overly detailed walls of text that lose readers midway through. To keep engagement high and attract qualified inquiries, I structure client breakdowns using three punchy beats. Part one: The Friction. Describe the exact operational bottleneck the company faced in plain terms that your target client will instantly recognize. Part two: The Intervention. Explain the specific strategy or workflow you introduced, omitting vague buzzwords and focusing on concrete action steps. Part three: The Business Outcome. Highlight the operational shift or revenue improvement achieved. This straightforward narrative lets potential clients see their own situation reflected and understand exactly how you help them solve it. Review your last client success story: does it follow a distinct, compelling progression?",
+        "hashtags": [
+          "#CaseStudy",
+          "#CopywritingTips",
+          "#SocialMediaManager",
+          "#AgencyLife"
+        ],
+        "source": "",
+        "photo_query": "whiteboard with business roadmap sticky notes",
+        "created_at": "2026-12-07T01:07:40.450296+06:00",
+        "posted": false,
+        "provider_used": "gemini_primary"
+      },
+      "layout_key": "L1",
+      "chat_id": 8789122019,
+      "message_id": 864,
+      "photo_credit": {
+        "source": "unsplash",
+        "id": "rW_szGWXqY4",
+        "photographer": "Walls.io",
+        "source_url": "https://unsplash.com/photos/a-white-board-with-sticky-notes-attached-to-it-rW_szGWXqY4",
+        "license_note": "Unsplash License - free for commercial use. Attribution required: \"Photo by Walls.io on Unsplash\" (unsplash.com/license)."
+      }
+    },
+    "27dce97140": {
+      "entry": {
+        "id": "27dce97140",
+        "mode": "company",
+        "platform": "Facebook - HelloFides",
+        "pillar": "strategy",
+        "hook": "Location tagging connects you directly with neighborhood shoppers.",
+        "photocard_text": "Tag your specific neighborhood or district on every post to attract high-intent local foot traffic.",
+        "caption": "If you operate a brick-and-mortar storefront or offer regional services, every post should announce where you live. Do not just tag your broad city; tag your specific downtown neighborhood, arts district, or retail strip. Local consumers frequently click location tags to discover new dining, fitness classes, or salon services nearby. Geo-tagging helps social algorithms recommend your posts to nearby residents looking for exactly what you provide. Want to improve your brand's neighborhood reach? Connect with our team through our Page inbox or visit hellofides.com.",
+        "hashtags": [
+          "#LocalBusiness",
+          "#DigitalMarketing"
+        ],
+        "source": "",
+        "photo_query": "quaint neighborhood storefront brick sidewalk",
+        "created_at": "2026-12-07T01:10:30.263015+06:00",
+        "posted": false,
+        "provider_used": "gemini_primary"
+      },
+      "layout_key": "C1",
+      "chat_id": 8789122019,
+      "message_id": 868,
+      "photo_credit": {
+        "source": "unsplash",
+        "id": "Si9Wusn9Erk",
+        "photographer": "Osarugue Igbinoba",
+        "source_url": "https://unsplash.com/photos/a-brick-building-with-a-sign-on-the-side-of-it-Si9Wusn9Erk",
+        "license_note": "Unsplash License - free for commercial use. Attribution required: \"Photo by Osarugue Igbinoba on Unsplash\" (unsplash.com/license)."
+      }
+    },
+    "07b0efcdac": {
+      "entry": {
+        "id": "07b0efcdac",
+        "mode": "personal",
+        "platform": "LinkedIn - Personal",
+        "pillar": "lesson",
+        "hook": "Consistent tone across platforms matters more than endless repurposing.",
+        "photocard_text": "Cross-posting identical captions everywhere fails. Adapt your formatting while keeping your core brand voice completely unified.",
+        "caption": "Early on, I thought efficient social management meant pasting the exact same caption across LinkedIn, Instagram, and X simultaneously. It saved time on paper, but engagement collapsed across all three channels. Platform audiences have entirely different reading expectations. Instagram demands visual clarity and conversational storytelling; LinkedIn rewards structured business takeaways; X favors concise, sharp bullet points. What should remain identical across channels is your brand voice, core values, and underlying perspective. Once we started rewriting the presentation to match the destination format while preserving the central thesis, engagement rebounded across the board. Scaling your brand footprint does not mean taking careless shortcuts on formatting. How do you tailor your key announcements when distributing them across different social platforms?",
+        "hashtags": [
+          "#SocialMediaStrategy",
+          "#ContentRepurposing",
+          "#BrandVoice",
+          "#MarketingStrategy"
+        ],
+        "source": "",
+        "photo_query": "laptop beside tablet and coffee cup",
+        "created_at": "2026-12-07T01:07:40.450296+06:00",
+        "posted": false,
+        "provider_used": "gemini_primary"
+      },
+      "layout_key": "L2",
+      "chat_id": 8789122019,
+      "message_id": 872,
+      "photo_credit": {
+        "source": "unsplash",
+        "id": "0vq_dGw5hhI",
+        "photographer": "N1CE",
+        "source_url": "https://unsplash.com/photos/tablet-displaying-various-photos-on-a-wooden-surface-0vq_dGw5hhI",
+        "license_note": "Unsplash License - free for commercial use. Attribution required: \"Photo by N1CE on Unsplash\" (unsplash.com/license)."
+      }
+    },
+    "ca62e7ac36": {
+      "entry": {
+        "id": "ca62e7ac36",
+        "mode": "company",
+        "platform": "Facebook - HelloFides",
+        "pillar": "stats",
+        "hook": "Facebook remains a daily staple for American consumers.",
+        "photocard_text": "68% of adults in the United States continue to use Facebook regularly across age demographics.",
+        "caption": "Despite frequent predictions about changing habits, Facebook remains an essential platform for business discovery. According to the Pew Research Center (2024), 68% of adults in the United States report using Facebook. From community recommendation groups to local marketplace browsing, active buyers rely on business pages to verify store hours, services, and reliability. If your business profile has been sitting idle, you are missing everyday customer interactions. To get your Facebook presence professionally maintained, send a message to our Page inbox or visit hellofides.com.",
+        "hashtags": [
+          "#FacebookMarketing",
+          "#SmallBiz"
+        ],
+        "source": "Pew Research Center, 2024",
+        "photo_query": "coffee cup desk tablet notepad",
+        "created_at": "2026-12-07T01:10:30.263015+06:00",
+        "posted": false,
+        "provider_used": "gemini_primary"
+      },
+      "layout_key": "C2",
+      "chat_id": 8789122019,
+      "message_id": 876,
+      "photo_credit": {
+        "source": "unsplash",
+        "id": "7xzFQMJLF7k",
+        "photographer": "Kelly Sikkema",
+        "source_url": "https://unsplash.com/photos/a-cup-of-coffee-sitting-on-top-of-a-wooden-table-7xzFQMJLF7k",
+        "license_note": "Unsplash License - free for commercial use. Attribution required: \"Photo by Kelly Sikkema on Unsplash\" (unsplash.com/license)."
       }
     }
   },
