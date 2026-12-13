@@ -1,43 +1,6 @@
 {
   "company": [
     {
-      "id": "78ce09477a",
-      "mode": "company",
-      "platform": "Facebook - HelloFides",
-      "pillar": "howto",
-      "hook": "Simple questions generate far more comments than open-ended essays.",
-      "photocard_text": "Ask specific, low-effort questions like 'Which color would you choose?' to dramatically boost post comments.",
-      "caption": "If your captions end with vague prompts like 'Thoughts?', followers will usually keep scrolling. Open-ended questions require too much mental effort from someone skimming their feed on a commute. Instead, give them an easy binary or multiple-choice prompt. For example, show two colorways of your product and ask, 'Option A or Option B in the comments?' Lowering the barrier to participate invites quick engagement, which signals platform algorithms to show your post to more people. Looking to spark real engagement? Message our Page or learn more at hellofides.com.",
-      "hashtags": [
-        "#EngagementTips",
-        "#SocialMediaTips"
-      ],
-      "source": "",
-      "photo_query": "ceramic coffee mugs studio backdrop",
-      "created_at": "2026-12-07T01:10:30.263015+06:00",
-      "posted": false,
-      "provider_used": "gemini_primary"
-    },
-    {
-      "id": "0319d67a2d",
-      "mode": "company",
-      "platform": "Facebook - HelloFides",
-      "pillar": "lesson",
-      "hook": "Showing messy behind-the-scenes moments built trust faster than perfect studio shots.",
-      "photocard_text": "Raw, unpolished photos of your real work build trust faster than generic corporate stock images ever will.",
-      "caption": "When we replaced glossy catalog photos with unedited snapshots of a team packing orders, community engagement shifted dramatically. People do not connect with sterile perfection; they connect with the human effort behind a business. Showing real work, imperfect desk setups, and everyday operations makes your company approachable and credible. If you want social media that reflects your brand's genuine personality without draining your workday, send our team a quick message in our inbox or visit hellofides.com.",
-      "hashtags": [
-        "#BrandBuilding",
-        "#SocialMediaManagement",
-        "#SmallBusinessTips"
-      ],
-      "source": "",
-      "photo_query": "hands packing cardboard shipping box",
-      "created_at": "2026-12-12T10:02:03.051555+06:00",
-      "posted": false,
-      "provider_used": "gemini_primary"
-    },
-    {
       "id": "81c2075d8f",
       "mode": "company",
       "platform": "Facebook - HelloFides",
@@ -210,46 +173,6 @@
     }
   ],
   "personal": [
-    {
-      "id": "1f471b2cf5",
-      "mode": "personal",
-      "platform": "LinkedIn - Personal",
-      "pillar": "strategy",
-      "hook": "Stop driving cold social traffic directly to product purchase pages.",
-      "photocard_text": "Cold traffic rarely buys immediately. Send social visitors to an educational asset or low-friction quiz first to build qualified pipeline.",
-      "caption": "Most founders assume social media underperforms because click-to-sale conversion rates sit near zero. In practice, the issue is asking for a credit card on the first touchpoint. Social feeds are distraction-heavy discovery channels, not search engines with immediate buying intent. When we audit traffic flows for growing DTC brands and B2B startups, the fix is straightforward: bridge the gap between initial curiosity and final checkout. Route your organic and paid social visitors to an un-gated comparison guide, a practical calculator, or an interactive self-assessment instead of a standard catalog page. This captures interest, collects qualified opt-ins, and warms prospects before retargeting steps in. Treat social media as the introduction, not the closing handshake. How does your team currently handle traffic after someone clicks a social link?",
-      "hashtags": [
-        "#SocialMediaStrategy",
-        "#B2BMarketing",
-        "#EcommerceGrowth",
-        "#DigitalMarketing"
-      ],
-      "source": "",
-      "photo_query": "analytics dashboard laptop desk setup",
-      "created_at": "2026-12-12T10:00:47.603429+06:00",
-      "posted": false,
-      "provider_used": "gemini_primary"
-    },
-    {
-      "id": "39d0f6c622",
-      "mode": "personal",
-      "platform": "LinkedIn - Personal",
-      "pillar": "stats",
-      "hook": "Consumers expect quick brand replies across social media direct messages.",
-      "photocard_text": "76% of consumers expect a brand response on social media within 24 hours. Speed directly protects pipeline revenue.",
-      "caption": "Customer acquisition does not stop once a user decides to message your profile. In their 2023 Consumer Trends Report, Sprout Social found that 76% of consumers expect a response from a brand on social within 24 hours, yet many accounts leave inquiries sitting unanswered for days. When a potential buyer reaches out via direct message to ask about product sizing, shipping windows, or subscription tiers, delay acts as friction. They do not wait; they open a competitor's profile instead. Fast, accurate social messaging functions as real-time sales enablement and customer retention. At HelloFides, we treat the inbox as an active conversion channel rather than an afterthought. Streamlining response workflows protects your ad spend and strengthens trust. What is your team's target response window for inbound messages?",
-      "hashtags": [
-        "#CustomerExperience",
-        "#SocialMediaStats",
-        "#BrandLoyalty",
-        "#BusinessOperations"
-      ],
-      "source": "Sprout Social, 2023",
-      "photo_query": "smartphone notifications desk workspace",
-      "created_at": "2026-12-12T10:00:47.603429+06:00",
-      "posted": false,
-      "provider_used": "gemini_primary"
-    },
     {
       "id": "2ab19b949b",
       "mode": "personal",
