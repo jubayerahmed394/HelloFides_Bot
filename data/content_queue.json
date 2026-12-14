@@ -1,44 +1,6 @@
 {
   "company": [
     {
-      "id": "81c2075d8f",
-      "mode": "company",
-      "platform": "Facebook - HelloFides",
-      "pillar": "strategy",
-      "hook": "Giving followers too many links in your bio kills conversions.",
-      "photocard_text": "Paralyzing your audience with ten different bio links hurts conversions. Point people toward one primary action.",
-      "caption": "Choice overload is very real on mobile screens. When profiles list six buttons, newsletter signups, shop links, and old podcast episodes, visitors freeze and click nothing. We recommend streamlining your profile around a single, timely priority: your primary offer, current launch, or free consultation booking. Clear direction leads directly to action. Need an expert team to refine your social profiles and guide followers toward becoming customers? Send a message to our inbox or check out hellofides.com.",
-      "hashtags": [
-        "#SocialMediaStrategy",
-        "#ConversionRate",
-        "#DigitalMarketing"
-      ],
-      "source": "",
-      "photo_query": "smartphone screen displaying clean profile",
-      "created_at": "2026-12-12T10:02:03.051555+06:00",
-      "posted": false,
-      "provider_used": "gemini_primary"
-    },
-    {
-      "id": "2416a0260b",
-      "mode": "company",
-      "platform": "Facebook - HelloFides",
-      "pillar": "stats",
-      "hook": "Instagram delivers the highest return on investment across social platforms.",
-      "photocard_text": "Instagram currently generates the highest return on investment of any social media channel for brands.",
-      "caption": "According to HubSpot's 2024 State of Marketing report, Instagram currently provides marketers with the highest return on investment of any social platform. With its combination of visual storytelling, direct messaging tools, and integrated shopping features, it bridges brand awareness and direct purchasing better than ever. For founders and business owners, focusing resources where returns are highest is essential. If you want an experienced team managing your channels to capture that ROI, reach out via our inbox or explore hellofides.com.",
-      "hashtags": [
-        "#MarketingStats",
-        "#InstagramStrategy",
-        "#SocialMediaAgency"
-      ],
-      "source": "HubSpot, 2024",
-      "photo_query": "modern smartphone desk coffee notebook",
-      "created_at": "2026-12-12T10:02:03.051555+06:00",
-      "posted": false,
-      "provider_used": "gemini_primary"
-    },
-    {
       "id": "076a184f3d",
       "mode": "company",
       "platform": "Facebook - HelloFides",
@@ -173,46 +135,6 @@
     }
   ],
   "personal": [
-    {
-      "id": "2ab19b949b",
-      "mode": "personal",
-      "platform": "LinkedIn - Personal",
-      "pillar": "howto",
-      "hook": "Write better hooks by leading with the common expensive mistake.",
-      "photocard_text": "Do not start with advice. Start with the costly error your audience makes every week, then show the clean fix.",
-      "caption": "Most social posts fail in the first two lines because they open with broad declarations or passive summaries. If you want busy professionals to pause mid-scroll, flip your narrative structure. Begin directly with the expensive mistake your target audience makes, quantify why it hurts their bottom line, and only then introduce the practical solution. For instance, rather than posting five tips on inventory control, start by highlighting how poor reorder tracking costs local fitness studios thousands each quarter. This reframes educational content into urgent problem-solving. Readers recognize their own operational blind spots immediately and keep reading to find the resolution. Save your thesis statement for after you have hooked their attention with their actual problem. Try rewriting your next draft using this inverted approach and observe the change in retention.",
-      "hashtags": [
-        "#ContentWriting",
-        "#CopywritingTips",
-        "#SocialMediaMarketing",
-        "#MarketingStrategy"
-      ],
-      "source": "",
-      "photo_query": "notebook pen keyboard morning light",
-      "created_at": "2026-12-12T10:00:47.603429+06:00",
-      "posted": false,
-      "provider_used": "gemini_primary"
-    },
-    {
-      "id": "a6602d1b1c",
-      "mode": "personal",
-      "platform": "LinkedIn - Personal",
-      "pillar": "lesson",
-      "hook": "Over-designing branded templates quietly degraded genuine community interaction.",
-      "photocard_text": "Polished graphics often look like paid advertisements. Clean, clear typography with honest insights regularly outperforms complex agency templates.",
-      "caption": "Early in my career managing organic channels, I believed high production value equaled authority. We spent hours refining custom graphic templates with layered drop shadows, intricate brand elements, and hyper-stylized fonts. When we analyzed months of engagement and share data across multiple accounts, the reality was sobering: audiences scrolled past our polished designs because they mirrored generic display ads. When we stripped out the visual clutter and switched to simple, high-contrast layouts centered on crisp, readable takeaways, save rates climbed and comment threads multiplied. People visit social feeds to discover useful insights from real practitioners, not to admire graphic borders. Visual clarity and legible messaging matter far more than visual perfection. Review your top-performing posts this month and verify whether design complexity is helping or hurting your clarity.",
-      "hashtags": [
-        "#ContentStrategy",
-        "#MarketingLessons",
-        "#GraphicDesign",
-        "#SocialMediaManagement"
-      ],
-      "source": "",
-      "photo_query": "minimalist designer desk workspace",
-      "created_at": "2026-12-12T10:00:47.603429+06:00",
-      "posted": false,
-      "provider_used": "gemini_primary"
-    },
     {
       "id": "104fbb3d15",
       "mode": "personal",
