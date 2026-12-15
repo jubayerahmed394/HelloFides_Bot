@@ -1,44 +1,6 @@
 {
   "company": [
     {
-      "id": "076a184f3d",
-      "mode": "company",
-      "platform": "Facebook - HelloFides",
-      "pillar": "howto",
-      "hook": "Split images across carousel slides to keep readers swiping through.",
-      "photocard_text": "Splitting graphics across carousel slides creates visual curiosity that drives followers to swipe through your entire post.",
-      "caption": "Want to dramatically boost your carousel completion rates? Cut a single panoramic image or graphic in half across consecutive slides. When a follower sees half an image on slide one, their visual instinct prompts them to swipe left to complete the picture. This technique immediately signals continuity and prevents casual scrollers from drifting away after the opening slide. If you need professional content creation that keeps your prospective customers paying attention, drop us a direct message here or head to hellofides.com.",
-      "hashtags": [
-        "#ContentCreationTips",
-        "#SocialMediaHowTo",
-        "#CarouselDesign"
-      ],
-      "source": "",
-      "photo_query": "designer working on dual monitors",
-      "created_at": "2026-12-12T10:02:03.051555+06:00",
-      "posted": false,
-      "provider_used": "gemini_primary"
-    },
-    {
-      "id": "a095116754",
-      "mode": "company",
-      "platform": "Facebook - HelloFides",
-      "pillar": "lesson",
-      "hook": "Chasing follower count distracted us from what actually drives revenue.",
-      "photocard_text": "A community of two thousand engaged buyers outperforms fifty thousand silent followers every single time.",
-      "caption": "Early on, we watched accounts celebrate massive follower milestones while generating zero business inquiries. The hard lesson: high follower counts often mask an indifferent audience. When we pivoted strategy toward tracking direct messages, profile clicks, and meaningful discussions instead of raw numbers, business revenue followed quickly. You do not need hundreds of thousands of followers to run a thriving business; you need genuine engagement from qualified prospective customers. Reach out to our team in our inbox or learn more at hellofides.com.",
-      "hashtags": [
-        "#BusinessGrowth",
-        "#SocialMediaLessons",
-        "#BrandStrategy"
-      ],
-      "source": "",
-      "photo_query": "analytics dashboard displayed on laptop",
-      "created_at": "2026-12-12T10:02:03.051555+06:00",
-      "posted": false,
-      "provider_used": "gemini_primary"
-    },
-    {
       "id": "532175456c",
       "mode": "company",
       "platform": "Facebook - HelloFides",
@@ -135,46 +97,6 @@
     }
   ],
   "personal": [
-    {
-      "id": "104fbb3d15",
-      "mode": "personal",
-      "platform": "LinkedIn - Personal",
-      "pillar": "strategy",
-      "hook": "Build distinct distribution roles for each company social profile.",
-      "photocard_text": "Assign clear business jobs to each platform: top-of-funnel reach, middle-funnel community trust, and direct enterprise lead generation.",
-      "caption": "A common mistake among growing companies is publishing identical messaging everywhere without assigning distinct objectives to each profile. Every platform attracts specific mindsets. A real estate agency might use short vertical video to capture top-of-funnel local discovery, while using LinkedIn to cultivate strategic relationships with commercial lenders and developers. At HelloFides, we align channels by business function: one platform handles brand awareness and discoverability, another nurtures community trust through direct engagement, and a third supports executive networking and talent recruiting. When you establish explicit boundaries and purpose for each profile, your team stops burning creative bandwidth on redundant tasks and measures performance against relevant operational goals. Map out each profile's functional role before planning your next quarterly calendar. What primary job does your main business account handle today?",
-      "hashtags": [
-        "#MarketingStrategy",
-        "#BrandBuilding",
-        "#SocialMediaROI",
-        "#ContentOperations"
-      ],
-      "source": "",
-      "photo_query": "whiteboard strategy plan meeting notes",
-      "created_at": "2026-12-12T10:00:47.603429+06:00",
-      "posted": false,
-      "provider_used": "gemini_primary"
-    },
-    {
-      "id": "9c498a1810",
-      "mode": "personal",
-      "platform": "LinkedIn - Personal",
-      "pillar": "stats",
-      "hook": "B2B buyers rely heavily on social content during purchase research.",
-      "photocard_text": "75% of B2B buyers use social media to support purchasing decisions. Your profiles serve as active qualification materials.",
-      "caption": "Many enterprise service providers still dismiss social platforms as purely consumer entertainment. However, research from Gartner in 2022 highlighted that 75% of B2B buyers use social media channels to inform their purchasing decisions. Before booking a sales discovery call, senior stakeholders and procurement leaders review your profile, scan recent leadership commentary, and evaluate whether your agency consistently solves problems relevant to their operational stage. A dormant or superficial profile signals stagnation, whereas an active, insight-led presence validates your capability and shortens the sales cycle. Social content acts as ongoing asynchronous diligence for your pipeline. Ensuring your leadership shares practical, grounded perspectives positions your company as an obvious choice before formal outreach begins. Is your team's current content helping buyers validate your credibility before they speak with sales?",
-      "hashtags": [
-        "#B2BSales",
-        "#B2BMarketing",
-        "#SocialSelling",
-        "#MarketingData"
-      ],
-      "source": "Gartner, 2022",
-      "photo_query": "modern office conference table tablet",
-      "created_at": "2026-12-12T10:00:47.603429+06:00",
-      "posted": false,
-      "provider_used": "gemini_primary"
-    },
     {
       "id": "b780e5c309",
       "mode": "personal",
