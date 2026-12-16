@@ -6540,6 +6540,132 @@
         "source_url": "https://unsplash.com/photos/laptop-and-phone-displaying-financial-data-_rAKDw1Fd54",
         "license_note": "Unsplash License - free for commercial use. Attribution required: \"Photo by Neil Fernandez on Unsplash\" (unsplash.com/license)."
       }
+    },
+    "b780e5c309": {
+      "entry": {
+        "id": "b780e5c309",
+        "mode": "personal",
+        "platform": "LinkedIn - Personal",
+        "pillar": "howto",
+        "hook": "Optimize your profile search discoverability with intentional keyword placement.",
+        "photocard_text": "Search algorithms index profile fields. Place your core service terms inside your display name, headline, and primary bio copy.",
+        "caption": "Native search functionality across social platforms functions increasingly like traditional search engines. If potential customers search for specialized support—like local bookkeeping, boutique PR, or SaaS positioning—your profile needs to show up in top organic suggestions. Start by auditing three high-impact fields: your display name, your primary headline, and the first sentence of your profile bio. Avoid vague, self-invented titles like 'growth wizard' or 'storyteller' that prospects never type into a search bar. Instead, incorporate the precise terms decision-makers use when scouting partners, such as 'SaaS Social Strategy' or 'B2B Content Operations.' Combine clear service keywords with your target audience profile to maximize relevant inbound visibility. Take five minutes this week to search your primary industry phrase and evaluate where your profile ranks in search results.",
+        "hashtags": [
+          "#SocialSEO",
+          "#ProfileOptimization",
+          "#InboundMarketing",
+          "#SocialMediaTips"
+        ],
+        "source": "",
+        "photo_query": "hands typing search bar laptop",
+        "created_at": "2026-12-12T10:00:47.603429+06:00",
+        "posted": false,
+        "provider_used": "gemini_primary"
+      },
+      "layout_key": "L1",
+      "chat_id": 8789122019,
+      "message_id": 928,
+      "photo_credit": {
+        "source": "pixabay",
+        "id": "2562361",
+        "photographer": "StockSnap",
+        "source_url": "https://pixabay.com/photos/laptop-apple-macbook-computer-2562361/",
+        "license_note": "Pixabay Content License - free for commercial use, no attribution legally required (pixabay.com/service/license-summary)."
+      }
+    },
+    "532175456c": {
+      "entry": {
+        "id": "532175456c",
+        "mode": "company",
+        "platform": "Facebook - HelloFides",
+        "pillar": "strategy",
+        "hook": "Pairing your company page with founder storytelling multiplies brand authority.",
+        "photocard_text": "People follow leaders before they follow logos. Blending founder perspective with brand content builds instant authority.",
+        "caption": "Company pages establish corporate stability, but personal executive profiles generate human connection. When founders actively share behind-the-scenes decision-making, company lessons, and industry perspectives, it builds immediate credibility for the parent brand. Prospective clients want to know the leadership philosophy behind the products and services they buy. Creating a coordinated schedule between your personal profile and brand channels produces compounding authority. If you need a dedicated social media agency to craft and execute this strategy, message our inbox or visit hellofides.com.",
+        "hashtags": [
+          "#FounderBranding",
+          "#B2BMarketing",
+          "#SocialMediaManagement"
+        ],
+        "source": "",
+        "photo_query": "professional workspace tablet coffee cup",
+        "created_at": "2026-12-12T10:02:03.051555+06:00",
+        "posted": false,
+        "provider_used": "gemini_primary"
+      },
+      "layout_key": "C3",
+      "chat_id": 8789122019,
+      "message_id": 932,
+      "photo_credit": {
+        "source": "unsplash",
+        "id": "YbZcQvorzII",
+        "photographer": "Jakub Żerdzicki",
+        "source_url": "https://unsplash.com/photos/a-cell-phone-sitting-on-top-of-a-wooden-table-YbZcQvorzII",
+        "license_note": "Unsplash License - free for commercial use. Attribution required: \"Photo by Jakub Żerdzicki on Unsplash\" (unsplash.com/license)."
+      }
+    },
+    "e2370d9181": {
+      "entry": {
+        "id": "e2370d9181",
+        "mode": "personal",
+        "platform": "LinkedIn - Personal",
+        "pillar": "lesson",
+        "hook": "Focusing solely on follower totals blinded us to audience misalignment.",
+        "photocard_text": "Audience size means nothing without purchase intent. Attracting thousands of off-target followers hurts long-term distribution and conversion rates.",
+        "caption": "Years ago, we managed a campaign that generated rapid audience growth through broad lifestyle commentary and accessible humor. The top-line charts looked impressive, but when the brand launched its specialized paid service, conversions stalled entirely. The hard operational lesson: accumulating general followers who lack commercial intent damages platform distribution algorithms. Algorithms serve future posts to an audience segment that only cares about generic topics, suppressing reach among the buyers who actually sign contracts. We shifted our philosophy toward narrow, highly specific operational content tailored exclusively to decision-makers. Reach numbers moderated, but sales inquiries surged because every reader fit the target customer profile. Qualified attention consistently beats broad popularity. Are you creating content for everyone, or strictly for the people empowered to hire your team?",
+        "hashtags": [
+          "#LeadGeneration",
+          "#MarketingLessons",
+          "#QualityOverQuantity",
+          "#AgencyGrowth"
+        ],
+        "source": "",
+        "photo_query": "coffee cup notebook clean desk",
+        "created_at": "2026-12-12T10:00:47.603429+06:00",
+        "posted": false,
+        "provider_used": "gemini_primary"
+      },
+      "layout_key": "L2",
+      "chat_id": 8789122019,
+      "message_id": 936,
+      "photo_credit": {
+        "source": "unsplash",
+        "id": "pOJHZ0KEw8s",
+        "photographer": "Sayan Majhi",
+        "source_url": "https://unsplash.com/photos/monochrome-office-desk-with-laptop-and-coffee-cup-pOJHZ0KEw8s",
+        "license_note": "Unsplash License - free for commercial use. Attribution required: \"Photo by Sayan Majhi on Unsplash\" (unsplash.com/license)."
+      }
+    },
+    "f3916f264a": {
+      "entry": {
+        "id": "f3916f264a",
+        "mode": "company",
+        "platform": "Facebook - HelloFides",
+        "pillar": "stats",
+        "hook": "Eighty-four percent of consumers feel more connected through social media.",
+        "photocard_text": "84% of consumers say social media helps them feel more connected to the brands they support.",
+        "caption": "According to Sprout Social (2023), 84% of consumers report that social media helps them feel genuinely connected to brands. Today, buyers do not simply evaluate product features or pricing sheets; they choose companies they feel aligned with emotionally and culturally. A thoughtful social media presence transforms occasional shoppers into loyal brand advocates who recommend you to peers. Building that consistent relationship takes planning, time, and focus. If you are ready to let an agency handle your social presence, send us a direct message or check hellofides.com.",
+        "hashtags": [
+          "#ConsumerInsights",
+          "#BrandConnection",
+          "#SocialMediaAgency"
+        ],
+        "source": "Sprout Social, 2023",
+        "photo_query": "customer holding phone drinking coffee",
+        "created_at": "2026-12-12T10:02:03.051555+06:00",
+        "posted": false,
+        "provider_used": "gemini_primary"
+      },
+      "layout_key": "C3",
+      "chat_id": 8789122019,
+      "message_id": 940,
+      "photo_credit": {
+        "source": "unsplash",
+        "id": "z7N4wshboP8",
+        "photographer": "Dylan Ferreira",
+        "source_url": "https://unsplash.com/photos/woman-in-black-long-sleeve-shirt-holding-white-disposable-cup-z7N4wshboP8",
+        "license_note": "Unsplash License - free for commercial use. Attribution required: \"Photo by Dylan Ferreira on Unsplash\" (unsplash.com/license)."
+      }
     }
   },
   "pending_topics": {},
