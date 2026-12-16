@@ -1,44 +1,6 @@
 {
   "company": [
     {
-      "id": "1cfffe8a4f",
-      "mode": "company",
-      "platform": "Facebook - HelloFides",
-      "pillar": "howto",
-      "hook": "Spot competitor content gaps in under fifteen minutes using this audit.",
-      "photocard_text": "Review your competitors' top three posts this month. What critical question did they fail to answer?",
-      "caption": "Finding fresh content ideas is easier when you analyze what competitors leave out. Visit three competitor profiles in your industry and examine their top-performing posts from the past thirty days. Next, scroll directly past the praise in their comments and look for unanswered follower questions, points of confusion, or topics they skipped entirely. Those gaps represent immediate, high-value content topics for your business to address thoroughly. Need a strategic social media partner to handle your research and publishing? Connect with us in our inbox or visit hellofides.com.",
-      "hashtags": [
-        "#ContentStrategy",
-        "#CompetitiveAnalysis",
-        "#MarketingTips"
-      ],
-      "source": "",
-      "photo_query": "notebook with checklist on wooden desk",
-      "created_at": "2026-12-12T10:02:03.051555+06:00",
-      "posted": false,
-      "provider_used": "gemini_primary"
-    },
-    {
-      "id": "9b939c81b6",
-      "mode": "company",
-      "platform": "Facebook - HelloFides",
-      "pillar": "lesson",
-      "hook": "Grid aesthetic puzzles cost us engagement and wasted valuable hours.",
-      "photocard_text": "Designing elaborate profile grid puzzles hurts individual post performance. Treat every single post as standalone value.",
-      "caption": "We once spent hours crafting split-image grid puzzles so a profile looked cohesive when viewed as a whole. The outcome was disappointing: individual tiles appeared disjointed, confusing, and unclickable in followers' everyday feeds. The lesson was immediate. Followers almost exclusively interact with your content inside their main feeds, not on your profile grid. Every piece of content must stand firmly on its own merits and deliver immediate clarity. If you want social media management that balances aesthetics with commercial performance, message our team or visit hellofides.com.",
-      "hashtags": [
-        "#SocialMediaDesign",
-        "#ContentMarketing",
-        "#InstagramMarketing"
-      ],
-      "source": "",
-      "photo_query": "smartphone showing clean grid layout",
-      "created_at": "2026-12-12T10:02:03.051555+06:00",
-      "posted": false,
-      "provider_used": "gemini_primary"
-    },
-    {
       "id": "61b7271350",
       "mode": "company",
       "platform": "Facebook - HelloFides",
@@ -56,52 +18,392 @@
       "created_at": "2026-12-12T10:02:03.051555+06:00",
       "posted": false,
       "provider_used": "gemini_primary"
-    }
-  ],
-  "personal": [
+    },
     {
-      "id": "29d45ea7a2",
-      "mode": "personal",
-      "platform": "LinkedIn - Personal",
-      "pillar": "strategy",
-      "hook": "Transform weekly internal client questions into your primary content assets.",
-      "photocard_text": "Client onboarding hurdles and recurring email inquiries make the most effective social content. Document real friction points daily.",
-      "caption": "Creative burnout usually happens when content managers attempt to invent topics out of thin air every Monday morning. The most compelling, authoritative social content already exists within your daily client communications. Whenever an account manager answers a complex onboarding question, an account executive resolves an objection, or a client asks for clarity during a review call, document that exact scenario. Real problems faced by active clients directly mirror the challenges faced by your prospective buyers. When you publish precise answers to these recurring operational hurdles, you showcase your expertise naturally while eliminating sales friction before prospects even get on a discovery call. Create a dedicated internal Slack channel or shared document where your team logs client inquiries in real time. What common hurdle did a client bring to your attention this week?",
+      "id": "1be3134301",
+      "mode": "company",
+      "platform": "Facebook - HelloFides",
+      "pillar": "stats",
+      "hook": "Customer care via social media directly impacts loyalty.",
+      "photocard_text": "76% of consumers notice and appreciate when brands prioritize customer support on social channels.",
+      "caption": "Managing your social channels isn't just about sharing polished updates; it is your frontline customer service desk. According to Sprout Social's 2023 Index, 76% of consumers value responsive customer support on social media over flashier marketing stunts. When prospective buyers see unanswered questions under your posts, confidence drops fast. Keeping up with comments and direct inquiries turns casual visitors into lifelong advocates. If keeping your notifications inbox at zero feels overwhelming, we can handle it for you. Send our Page a message to chat.",
       "hashtags": [
-        "#ContentIdeas",
-        "#ClientSuccess",
-        "#AgencyOperations",
-        "#ThoughtLeadership"
+        "#CustomerService",
+        "#SocialMediaManagement"
       ],
-      "source": "",
-      "photo_query": "writing notes pen notepad desk",
-      "created_at": "2026-12-12T10:00:47.603429+06:00",
+      "source": "Sprout Social, 2023",
+      "photo_query": "typing on smartphone desk coffee",
+      "created_at": "2026-12-17T02:15:50.544147+06:00",
       "posted": false,
       "provider_used": "gemini_primary"
     },
     {
-      "id": "a273f751dc",
+      "id": "920109733d",
+      "mode": "company",
+      "platform": "Facebook - HelloFides",
+      "pillar": "howto",
+      "hook": "Repurpose one podcast or webinar into five distinct posts.",
+      "photocard_text": "Extract one quote card, one short clip, one key takeaway graphic, and two discussion prompts.",
+      "caption": "You do not need to invent new content from scratch every morning. Take your latest long-form project, such as a podcast episode or product demo, and break it down intentionally. Pull out a single strong quote for an image card, clip a compelling sixty-second video moment, design a carousel summarizing three key takeaways, and write two distinct text questions to prompt comments. Repurposing saves hours while keeping your messaging consistent. Looking for an experienced team to manage your weekly content workflow? Explore how we can help at hellofides.com.",
+      "hashtags": [
+        "#ContentStrategy",
+        "#MarketingTips"
+      ],
+      "source": "",
+      "photo_query": "podcast microphone headphones wooden desk",
+      "created_at": "2026-12-17T02:15:50.544147+06:00",
+      "posted": false,
+      "provider_used": "gemini_primary"
+    },
+    {
+      "id": "09357620d4",
+      "mode": "company",
+      "platform": "Facebook - HelloFides",
+      "pillar": "lesson",
+      "hook": "Scheduling content blindly without daily community monitoring hurt our engagement.",
+      "photocard_text": "Scheduling software saves time, but genuine social growth requires real-time conversations every day.",
+      "caption": "Early on, we relied heavily on scheduling tools to queue up an entire month of content in advance. While that kept our editorial calendar full, we noticed engagement slowly flatlining. The missing ingredient was real-time conversation. Social algorithms reward accounts that actively respond to comments within the first hour of posting and interact with peers in their niche. Automation provides structure, but human connection delivers genuine reach. Want a team that actually engages your audience rather than just scheduling posts? Send us a direct message today.",
+      "hashtags": [
+        "#BusinessGrowth",
+        "#SocialMediaAgency"
+      ],
+      "source": "",
+      "photo_query": "hands holding phone checking notifications",
+      "created_at": "2026-12-17T02:15:50.544147+06:00",
+      "posted": false,
+      "provider_used": "gemini_primary"
+    },
+    {
+      "id": "a2e80b67ba",
+      "mode": "company",
+      "platform": "Facebook - HelloFides",
+      "pillar": "strategy",
+      "hook": "Design your carousel covers specifically for silent phone browsing.",
+      "photocard_text": "High-contrast text hooks capture busy thumbs much faster than subtle lifestyle imagery.",
+      "caption": "Most business owners scroll their feeds during short breaks with the sound turned completely off. If your carousel starts with a vague, artistic photograph, viewers will scroll right past without realizing what you are offering. Treat your opening slide like a magazine headline. Use high-contrast, bold typography that immediately communicates a problem you solve or an idea worth reading. Clear framing earns the swipe; subtle aesthetics rarely do. If you want high-converting creative designed for your brand every month, visit us at hellofides.com.",
+      "hashtags": [
+        "#CreativeStrategy",
+        "#SocialMarketing"
+      ],
+      "source": "",
+      "photo_query": "graphic designer tablet stylus workspace",
+      "created_at": "2026-12-17T02:15:50.544147+06:00",
+      "posted": false,
+      "provider_used": "gemini_primary"
+    },
+    {
+      "id": "4ad22d2555",
+      "mode": "company",
+      "platform": "Facebook - HelloFides",
+      "pillar": "stats",
+      "hook": "Short-form video leads lead generation for modern brands.",
+      "photocard_text": "Short-form video yields the highest return on investment of any social media format.",
+      "caption": "Producing video can feel intimidating for small teams, but the data proves it is worth the effort. HubSpot's 2024 State of Marketing Report shows short-form video delivers the best overall return on investment for social marketers. Bite-sized videos capture attention quickly and show real personality without requiring expensive studio cameras. Even simple smartphone demonstrations can drive significant inquiries when planned with purpose. If producing consistent video content is currently slowing your team down, we are here to assist. Send our Page an inbox message to connect.",
+      "hashtags": [
+        "#VideoMarketing",
+        "#BrandStrategy"
+      ],
+      "source": "HubSpot, 2024",
+      "photo_query": "smartphone on small tripod desk",
+      "created_at": "2026-12-17T02:15:50.544147+06:00",
+      "posted": false,
+      "provider_used": "gemini_primary"
+    },
+    {
+      "id": "93eea02d3e",
+      "mode": "company",
+      "platform": "Facebook - HelloFides",
+      "pillar": "howto",
+      "hook": "Pin your three most informative posts to your profile.",
+      "photocard_text": "Pin one introduction post, one core service breakdown, and one clear testimonial carousel.",
+      "caption": "Treat the top of your social profile like a website landing page. Instead of letting your latest everyday post sit at the top, deliberately pin three strategic resources. Pin an introduction explaining who you serve, a carousel breaking down your core offerings with pricing or steps, and a post featuring client praise. This ensures first-time profile visitors immediately understand what you do and how to hire you without endless scrolling. Need help optimizing your business profiles for real conversion? Reach out to our team at hellofides.com.",
+      "hashtags": [
+        "#SocialMediaTips",
+        "#SmallBusinessTips"
+      ],
+      "source": "",
+      "photo_query": "modern office desktop screen layout",
+      "created_at": "2026-12-17T02:15:50.544147+06:00",
+      "posted": false,
+      "provider_used": "gemini_primary"
+    },
+    {
+      "id": "6c66672c1d",
+      "mode": "company",
+      "platform": "Facebook - HelloFides",
+      "pillar": "lesson",
+      "hook": "Publishing daily mattered far less than maintaining predictable consistency.",
+      "photocard_text": "Three thoughtful, well-crafted weekly posts outperform rushed daily updates every single time.",
+      "caption": "Many business owners assume they must publish new content seven days a week to stay relevant. We learned that spreading your energy too thin leads to generic posts that audiences simply ignore. Shifting focus to three exceptionally well-crafted posts per week builds far more credibility and sustainable momentum. Consistency is about establishing a predictable rhythm your community can count on, not filling up space with fluff. If you want a dependable, professional posting schedule without the burnout, send our Page a message to learn how we work.",
+      "hashtags": [
+        "#ContentPlanning",
+        "#AgencyLife"
+      ],
+      "source": "",
+      "photo_query": "clean weekly planner notebook desk",
+      "created_at": "2026-12-17T02:15:50.544147+06:00",
+      "posted": false,
+      "provider_used": "gemini_primary"
+    },
+    {
+      "id": "de80ee9ac7",
+      "mode": "company",
+      "platform": "Facebook - HelloFides",
+      "pillar": "strategy",
+      "hook": "Use targeted LinkedIn thought leadership to support high-ticket sales.",
+      "photocard_text": "B2B buyers evaluate your leadership team's social presence before signing major contracts.",
+      "caption": "If your company offers high-ticket services or enterprise solutions, your potential clients research your leadership before ever booking a discovery call. A company profile alone is not enough; pairing your business updates with practical industry commentary from your founders builds immediate confidence. Sharing authentic insights into your methodology proves your expertise and shortens lengthy sales cycles significantly. Social media should support your pipeline, not sit in a silo. If you are ready to elevate your executive presence on social channels, discover our tailored services at hellofides.com.",
+      "hashtags": [
+        "#B2BMarketing",
+        "#SocialSelling"
+      ],
+      "source": "",
+      "photo_query": "business notebook fountain pen coffee",
+      "created_at": "2026-12-17T02:15:50.544147+06:00",
+      "posted": false,
+      "provider_used": "gemini_primary"
+    },
+    {
+      "id": "7ee0ff7641",
+      "mode": "company",
+      "platform": "Facebook - HelloFides",
+      "pillar": "stats",
+      "hook": "Consumers actively research local businesses across social platforms.",
+      "photocard_text": "Over half of worldwide internet users research products on social networks before purchasing.",
+      "caption": "Your potential customers are not relying solely on traditional search engines anymore. According to DataReportal's Global Overview Report 2024, approximately 51% of working-age internet users consult social media when researching brands and products they want to buy. Whether you operate a fitness studio, boutique, or consulting firm, a dormant social profile gives the impression your business might be closed. Maintaining an updated, professional feed captures buyers while their purchase intent is highest. If your profiles need active management this quarter, reach out to our Page inbox.",
+      "hashtags": [
+        "#MarketResearch",
+        "#DigitalMarketing"
+      ],
+      "source": "DataReportal, 2024",
+      "photo_query": "hands typing tablet coffee shop",
+      "created_at": "2026-12-17T02:15:50.544147+06:00",
+      "posted": false,
+      "provider_used": "gemini_primary"
+    },
+    {
+      "id": "c3f8610e6b",
+      "mode": "company",
+      "platform": "Facebook - HelloFides",
+      "pillar": "howto",
+      "hook": "Draft your captions using the hook-value-action framework.",
+      "photocard_text": "Hook the reader instantly, share one practical insight, and close with a single call to action.",
+      "caption": "Writing engaging captions does not have to be complicated when you follow a three-part structure. First, open with a sharp hook under twelve words that addresses a specific frustration. Second, provide the core value: three concise bullet points or a single actionable takeaway they can use today. Third, provide one straightforward call to action so readers know exactly what step to take next. Clear structures keep your audience reading until the very end. Looking for a dedicated social media partner to handle your copy? Chat with us at hellofides.com.",
+      "hashtags": [
+        "#CopywritingTips",
+        "#SocialMediaHelp"
+      ],
+      "source": "",
+      "photo_query": "minimalist desk notepad laptop pen",
+      "created_at": "2026-12-17T02:15:50.544147+06:00",
+      "posted": false,
+      "provider_used": "gemini_primary"
+    }
+  ],
+  "personal": [
+    {
+      "id": "6b13820cc1",
+      "mode": "personal",
+      "platform": "LinkedIn - Personal",
+      "pillar": "howto",
+      "hook": "Fix your carousel drop-off rate with one structural change.",
+      "photocard_text": "Carousel slide two should never be an introduction. Make it your first actionable takeaway.",
+      "caption": "Most carousel readers abandon your post between slide one and slide two. The reason is simple: slide one delivers a promise, but slide two delivers background fluff or an unnecessary introduction. Treat slide two as your immediate payoff. If your cover promises three ways a local cafe can reduce food waste, slide two must be the first specific tool or operational shift, not a paragraph explaining why waste is bad. Readers scroll on mobile during micro-breaks between 8 and 10 AM Eastern. They do not have patience for delayed value. When you give them an actionable win on slide two, you build enough momentum to carry them through your remaining points and toward the comments. Review your last three carousels. Did slide two deliver a payoff, or just prologue?",
+      "hashtags": [
+        "#SocialMediaTips",
+        "#ContentMarketing",
+        "#SmallBusinessGrowth",
+        "#LinkedInStrategy"
+      ],
+      "source": "",
+      "photo_query": "hands holding smartphone reviewing document",
+      "created_at": "2026-12-17T02:12:31.546044+06:00",
+      "posted": false,
+      "provider_used": "gemini_primary"
+    },
+    {
+      "id": "77d8d7bb03",
+      "mode": "personal",
+      "platform": "LinkedIn - Personal",
+      "pillar": "lesson",
+      "hook": "We stopped posting daily and reach actually went up.",
+      "photocard_text": "Posting daily creates noise. Posting three high-conviction pieces each week builds authority.",
+      "caption": "When managing content for growing brands, the pressure to publish every weekday is real. A client once insisted on five weekly feed posts across every channel. We complied, but the quality slipped. The team spent all their energy hitting publishing deadlines instead of researching real audience pain points. Engagement dropped, and native platform reach stagnated. We convinced leadership to cut the schedule to three focused posts a week. That shift freed up hours to write stronger hooks, format cleaner graphics, and actually participate in the comments section. Within two months, average impressions per post doubled, and meaningful inbound inquiries increased. Quality creates conversations that an arbitrary daily calendar never could. If your team feels exhausted by daily posting, test reducing your frequency to double down on substance.",
+      "hashtags": [
+        "#MarketingStrategy",
+        "#BrandBuilding",
+        "#ContentStrategy",
+        "#OrganicGrowth"
+      ],
+      "source": "",
+      "photo_query": "minimalist wooden desk workspace coffee",
+      "created_at": "2026-12-17T02:12:31.546044+06:00",
+      "posted": false,
+      "provider_used": "gemini_primary"
+    },
+    {
+      "id": "0ae6ae4dd2",
+      "mode": "personal",
+      "platform": "LinkedIn - Personal",
+      "pillar": "strategy",
+      "hook": "Pair every promotional social post with a zero-click asset.",
+      "photocard_text": "Earn the right to pitch by giving away complete solutions without external links.",
+      "caption": "Social algorithms actively penalize posts that pull users away from their native feeds. If every post your company shares contains an external link to a landing page or booking form, your distribution will dwindle. The solution is the two-to-one zero-click model. For every post asking an audience to leave the platform, publish two posts that deliver the entire insight directly in the graphic or caption. If you run marketing for a B2B SaaS startup, write out the complete troubleshooting framework inside the post itself. When prospects see you solve real problems without demanding their email address or a click, they naturally visit your profile to learn more about your services. Are your social channels currently functioning as helpful resources, or just link directories?",
+      "hashtags": [
+        "#B2BMarketing",
+        "#SocialStrategy",
+        "#DigitalMarketing",
+        "#FounderTips"
+      ],
+      "source": "",
+      "photo_query": "laptop notebook pen desk workspace",
+      "created_at": "2026-12-17T02:12:31.546044+06:00",
+      "posted": false,
+      "provider_used": "gemini_primary"
+    },
+    {
+      "id": "342df1ec31",
       "mode": "personal",
       "platform": "LinkedIn - Personal",
       "pillar": "stats",
-      "hook": "Organic search and discovery behavior is migrating toward social networks.",
-      "photocard_text": "36% of consumers now use social networks as a top channel for brand research. Social profiles are modern storefronts.",
-      "caption": "Consumer search patterns have undergone a structural shift over the last three years. According to Hootsuite's 2024 Social Trends Report, 36% of internet users aged 16 to 64 rely on social networks as a primary research channel when evaluating brands and products. Prospects no longer rely solely on a standard company website to gauge quality; they search social profiles to inspect recent activity, verify customer reviews, evaluate leadership competence, and check response quality in comment sections. If your company channels have sat inactive for months or display broken links, you are quietly leaking qualified discovery traffic. Treating your social presence as an interactive digital storefront ensures you capture buyers during their critical research window. How confident are you in what prospects discover when they audit your company profiles today?",
+      "hook": "Live video keeps viewers engaged significantly longer than recorded clips.",
+      "photocard_text": "Users spend three times longer watching live video compared to pre-recorded video.",
+      "caption": "Sprout Social found in 2023 that users spend three times longer watching live video content than pre-recorded video. That statistic highlights an underutilized opportunity for founders and marketing directors. Highly produced brand reels have their place, but unscripted live broadcasts signal transparency and confidence. A fitness studio founder walking through a new recovery room, or a DTC skincare founder answering ingredient questions live, creates an immediacy that pre-recorded assets cannot match. The unpolished nature of live streams builds trust because audiences know the conversation is happening in real time without heavy editing. You do not need expensive production gear to start. A steady phone stand, clean audio, and a clear topic are enough to test this format. Have you considered hosting a monthly live Q&A for your audience?",
       "hashtags": [
-        "#SocialSearch",
-        "#MarketingTrends",
-        "#DigitalDiscovery",
-        "#BrandStrategy"
+        "#VideoMarketing",
+        "#SproutSocial",
+        "#SocialMediaStats",
+        "#ContentCreation"
       ],
-      "source": "Hootsuite, 2024",
-      "photo_query": "modern office desk smartphone display",
-      "created_at": "2026-12-12T10:00:47.603429+06:00",
+      "source": "Sprout Social, 2023",
+      "photo_query": "smartphone mounted on tripod recording",
+      "created_at": "2026-12-17T02:12:31.546044+06:00",
+      "posted": false,
+      "provider_used": "gemini_primary"
+    },
+    {
+      "id": "fb4f35b952",
+      "mode": "personal",
+      "platform": "LinkedIn - Personal",
+      "pillar": "howto",
+      "hook": "Write video captions for silent mobile scrolling environments.",
+      "photocard_text": "Over eighty percent of feed videos are watched on mute. Design for silence first.",
+      "caption": "A common mistake when producing short-form video for local businesses is relying purely on verbal hooks. Most users browse feeds in public spaces, offices, or transit with the sound completely muted. If your video opens with an uncaptioned talking head, users scroll past within two seconds. To fix this, hardcode legible captions into the top third or center of the frame. Ensure the font size is readable on a six-inch screen, and use high-contrast text boxes behind each phrase so words do not blend into dynamic backgrounds. Furthermore, include a dynamic visual movement in the first frame, such as showing a product in action rather than just a speaker. Test viewing your next draft video entirely on mute before you approve it for publication.",
+      "hashtags": [
+        "#ShortFormVideo",
+        "#SocialMediaManager",
+        "#SmallBizTips",
+        "#VideoStrategy"
+      ],
+      "source": "",
+      "photo_query": "editing video timeline on monitor",
+      "created_at": "2026-12-17T02:12:31.546044+06:00",
+      "posted": false,
+      "provider_used": "gemini_primary"
+    },
+    {
+      "id": "d3a641c51e",
+      "mode": "personal",
+      "platform": "LinkedIn - Personal",
+      "pillar": "lesson",
+      "hook": "Broad targeting killed a real estate brand's conversion rates.",
+      "photocard_text": "When your content speaks to everyone, it resonates with nobody. Specificity drives qualified leads.",
+      "caption": "Early in my career, I worked on a campaign for a boutique real estate brokerage. The team wanted posts that appealed to first-time buyers, luxury investors, and commercial tenants all in the same weekly rotation. The graphics looked polished, but the results were mediocre. Inquiries were rare and poorly qualified. We pivoted the content strategy completely. We dedicated ninety days exclusively to first-time buyers navigating interest rate changes in specific residential neighborhoods. The content addressed precise closing cost anxieties and inspection checklists. Engagement numbers dropped slightly because luxury audiences scrolled by, but direct consultation requests tripled. Qualified prospects finally felt the content was tailored precisely for them. If your social content feels generic, try narrowing your target reader down to a single specific persona this month.",
+      "hashtags": [
+        "#NicheMarketing",
+        "#ClientStrategy",
+        "#RealEstateMarketing",
+        "#BusinessLessons"
+      ],
+      "source": "",
+      "photo_query": "architectural blueprints desk glasses notebook",
+      "created_at": "2026-12-17T02:12:31.546044+06:00",
+      "posted": false,
+      "provider_used": "gemini_primary"
+    },
+    {
+      "id": "5a0acdde20",
+      "mode": "personal",
+      "platform": "LinkedIn - Personal",
+      "pillar": "strategy",
+      "hook": "Adopt an employee advocacy framework before launching paid amplification.",
+      "photocard_text": "Audiences trust individual professionals far more than anonymous corporate brand logos.",
+      "caption": "Before pouring budget into sponsored posts, look at the distribution power inside your own company. Personal profiles routinely earn substantially higher reach and engagement than corporate brand pages. For founders of service firms and startups, the most sustainable growth engine is helping key team members build visible personal presences. Provide your team with weekly talking points, industry talking themes, and approved project case studies. When your lead engineers, product designers, or account managers share their day-to-day work experience, your brand gains authentic third-party credibility. The corporate profile should act as an aggregator, celebrating and resharing internal employee posts rather than trying to originate all thought leadership itself. How often are your company leaders actively posting alongside your main brand handle?",
+      "hashtags": [
+        "#EmployeeAdvocacy",
+        "#ExecutiveBranding",
+        "#B2BGrowth",
+        "#CorporateStrategy"
+      ],
+      "source": "",
+      "photo_query": "modern office conference table meeting",
+      "created_at": "2026-12-17T02:12:31.546044+06:00",
+      "posted": false,
+      "provider_used": "gemini_primary"
+    },
+    {
+      "id": "1160440b82",
+      "mode": "personal",
+      "platform": "LinkedIn - Personal",
+      "pillar": "stats",
+      "hook": "LinkedIn users consider thought leadership critical for vendor evaluation.",
+      "photocard_text": "Over seventy percent of decision-makers say thought leadership directly impacts vendor vetting.",
+      "caption": "The Edelman and LinkedIn Thought Leadership Study in 2024 revealed that seventy-three percent of decision-makers say an organization's thought-leadership content is a more trustworthy basis for assessing its capabilities than marketing materials. In the B2B space, corporate brochures and generic service pages do not close enterprise deals. Decision-makers evaluate your expertise by reading your unvarnished perspectives on industry changes and operational roadblocks. If your social channels only publish company press releases and event announcements, you are missing the primary reason buyers inspect your feeds. Focus on publishing practical frameworks that solve specific problems your buyers face during quarterly planning. Transparent expertise wins contracts long before the formal request for proposal arrives. What original industry perspective can your leadership team share this week?",
+      "hashtags": [
+        "#ThoughtLeadership",
+        "#EdelmanStudy",
+        "#B2BSales",
+        "#ExecutivePresence"
+      ],
+      "source": "Edelman and LinkedIn, 2024",
+      "photo_query": "reading digital tablet business lounge",
+      "created_at": "2026-12-17T02:12:31.546044+06:00",
+      "posted": false,
+      "provider_used": "gemini_primary"
+    },
+    {
+      "id": "5bb288dfec",
+      "mode": "personal",
+      "platform": "LinkedIn - Personal",
+      "pillar": "howto",
+      "hook": "Repurpose a single long-form newsletter into five distinct assets.",
+      "photocard_text": "Do not copy-paste across channels. Extract five unique formats from one core idea.",
+      "caption": "Repurposing does not mean pasting the identical caption across four different apps. Instead, take your weekly long-form newsletter and break down its component parts. First, pull the single most controversial observation and turn it into a text-only hook post for LinkedIn. Second, take the step-by-step breakdown and format it into a ten-slide visual carousel. Third, extract the core statistic and pair it with a single key takeaway graphic. Fourth, record a sixty-second quick explanation video discussing the central problem. Fifth, summarize the conclusions into an open-ended discussion question for your community. This workflow lets you maintain an active presence across multiple channels without writing five completely distinct concepts from scratch. Which piece of long-form writing can your team deconstruct this week?",
+      "hashtags": [
+        "#ContentRepurposing",
+        "#MarketingWorkflow",
+        "#SocialMediaOperations",
+        "#EfficiencyTips"
+      ],
+      "source": "",
+      "photo_query": "whiteboard content planning sticky notes",
+      "created_at": "2026-12-17T02:12:31.546044+06:00",
+      "posted": false,
+      "provider_used": "gemini_primary"
+    },
+    {
+      "id": "ac8dd780c0",
+      "mode": "personal",
+      "platform": "LinkedIn - Personal",
+      "pillar": "lesson",
+      "hook": "Polished studio setups often underperform raw behind-the-scenes footage.",
+      "photocard_text": "High production value can signal an ad. Raw operational footage signals reality.",
+      "caption": "A boutique DTC skincare client invested heavily in professional studio lighting and cinematic product staging for their launch campaign. The videos looked like television commercials, but viewer retention was surprisingly weak. Users identified the clips as sponsored ads within a second and kept scrolling. We ran an experiment. We had the founder grab an ordinary smartphone and film a quick, unedited walk-through of the warehouse packing line, explaining why they selected specific recyclable shipping boxes. That unpolished clip cost zero extra dollars to produce, yet it generated four times the watch time and twice as many site clicks as the studio shoot. Authenticity builds connection faster than perfection. Does your current video calendar showcase your real team at work, or just staged promotional assets?",
+      "hashtags": [
+        "#ContentLessons",
+        "#DTCBrand",
+        "#AuthenticMarketing",
+        "#SocialMediaInsights"
+      ],
+      "source": "",
+      "photo_query": "shipping warehouse packaging boxes shelves",
+      "created_at": "2026-12-17T02:12:31.546044+06:00",
       "posted": false,
       "provider_used": "gemini_primary"
     }
   ],
   "last_refill_attempt": {
-    "company": "2026-12-12",
-    "personal": "2026-12-12"
+    "company": "2026-12-16",
+    "personal": "2026-12-16"
   }
 }

@@ -1,8 +1,8 @@
 {
   "last_update_id": 941981151,
   "pillar_index": {
-    "personal": 2,
-    "company": 1
+    "personal": 0,
+    "company": 3
   },
   "pending_posts": {
     "289a845216": {
@@ -6665,6 +6665,132 @@
         "photographer": "Dylan Ferreira",
         "source_url": "https://unsplash.com/photos/woman-in-black-long-sleeve-shirt-holding-white-disposable-cup-z7N4wshboP8",
         "license_note": "Unsplash License - free for commercial use. Attribution required: \"Photo by Dylan Ferreira on Unsplash\" (unsplash.com/license)."
+      }
+    },
+    "29d45ea7a2": {
+      "entry": {
+        "id": "29d45ea7a2",
+        "mode": "personal",
+        "platform": "LinkedIn - Personal",
+        "pillar": "strategy",
+        "hook": "Transform weekly internal client questions into your primary content assets.",
+        "photocard_text": "Client onboarding hurdles and recurring email inquiries make the most effective social content. Document real friction points daily.",
+        "caption": "Creative burnout usually happens when content managers attempt to invent topics out of thin air every Monday morning. The most compelling, authoritative social content already exists within your daily client communications. Whenever an account manager answers a complex onboarding question, an account executive resolves an objection, or a client asks for clarity during a review call, document that exact scenario. Real problems faced by active clients directly mirror the challenges faced by your prospective buyers. When you publish precise answers to these recurring operational hurdles, you showcase your expertise naturally while eliminating sales friction before prospects even get on a discovery call. Create a dedicated internal Slack channel or shared document where your team logs client inquiries in real time. What common hurdle did a client bring to your attention this week?",
+        "hashtags": [
+          "#ContentIdeas",
+          "#ClientSuccess",
+          "#AgencyOperations",
+          "#ThoughtLeadership"
+        ],
+        "source": "",
+        "photo_query": "writing notes pen notepad desk",
+        "created_at": "2026-12-12T10:00:47.603429+06:00",
+        "posted": false,
+        "provider_used": "gemini_primary"
+      },
+      "layout_key": "L2",
+      "chat_id": 8789122019,
+      "message_id": 944,
+      "photo_credit": {
+        "source": "unsplash",
+        "id": "50comlI_39U",
+        "photographer": "Jakub Żerdzicki",
+        "source_url": "https://unsplash.com/photos/someone-is-writing-in-a-notebook-with-checkboxes-50comlI_39U",
+        "license_note": "Unsplash License - free for commercial use. Attribution required: \"Photo by Jakub Żerdzicki on Unsplash\" (unsplash.com/license)."
+      }
+    },
+    "1cfffe8a4f": {
+      "entry": {
+        "id": "1cfffe8a4f",
+        "mode": "company",
+        "platform": "Facebook - HelloFides",
+        "pillar": "howto",
+        "hook": "Spot competitor content gaps in under fifteen minutes using this audit.",
+        "photocard_text": "Review your competitors' top three posts this month. What critical question did they fail to answer?",
+        "caption": "Finding fresh content ideas is easier when you analyze what competitors leave out. Visit three competitor profiles in your industry and examine their top-performing posts from the past thirty days. Next, scroll directly past the praise in their comments and look for unanswered follower questions, points of confusion, or topics they skipped entirely. Those gaps represent immediate, high-value content topics for your business to address thoroughly. Need a strategic social media partner to handle your research and publishing? Connect with us in our inbox or visit hellofides.com.",
+        "hashtags": [
+          "#ContentStrategy",
+          "#CompetitiveAnalysis",
+          "#MarketingTips"
+        ],
+        "source": "",
+        "photo_query": "notebook with checklist on wooden desk",
+        "created_at": "2026-12-12T10:02:03.051555+06:00",
+        "posted": false,
+        "provider_used": "gemini_primary"
+      },
+      "layout_key": "C2",
+      "chat_id": 8789122019,
+      "message_id": 948,
+      "photo_credit": {
+        "source": "unsplash",
+        "id": "6e7F96dBlAA",
+        "photographer": "Gabriel Cox",
+        "source_url": "https://unsplash.com/photos/an-open-notebook-with-a-pen-on-a-wooden-desk-6e7F96dBlAA",
+        "license_note": "Unsplash License - free for commercial use. Attribution required: \"Photo by Gabriel Cox on Unsplash\" (unsplash.com/license)."
+      }
+    },
+    "a273f751dc": {
+      "entry": {
+        "id": "a273f751dc",
+        "mode": "personal",
+        "platform": "LinkedIn - Personal",
+        "pillar": "stats",
+        "hook": "Organic search and discovery behavior is migrating toward social networks.",
+        "photocard_text": "36% of consumers now use social networks as a top channel for brand research. Social profiles are modern storefronts.",
+        "caption": "Consumer search patterns have undergone a structural shift over the last three years. According to Hootsuite's 2024 Social Trends Report, 36% of internet users aged 16 to 64 rely on social networks as a primary research channel when evaluating brands and products. Prospects no longer rely solely on a standard company website to gauge quality; they search social profiles to inspect recent activity, verify customer reviews, evaluate leadership competence, and check response quality in comment sections. If your company channels have sat inactive for months or display broken links, you are quietly leaking qualified discovery traffic. Treating your social presence as an interactive digital storefront ensures you capture buyers during their critical research window. How confident are you in what prospects discover when they audit your company profiles today?",
+        "hashtags": [
+          "#SocialSearch",
+          "#MarketingTrends",
+          "#DigitalDiscovery",
+          "#BrandStrategy"
+        ],
+        "source": "Hootsuite, 2024",
+        "photo_query": "modern office desk smartphone display",
+        "created_at": "2026-12-12T10:00:47.603429+06:00",
+        "posted": false,
+        "provider_used": "gemini_primary"
+      },
+      "layout_key": "L1",
+      "chat_id": 8789122019,
+      "message_id": 952,
+      "photo_credit": {
+        "source": "unsplash",
+        "id": "58Xgl3BVQ4s",
+        "photographer": "Kellen Riggin",
+        "source_url": "https://unsplash.com/photos/smartphone-and-smartwatches-on-charging-station-58Xgl3BVQ4s",
+        "license_note": "Unsplash License - free for commercial use. Attribution required: \"Photo by Kellen Riggin on Unsplash\" (unsplash.com/license)."
+      }
+    },
+    "9b939c81b6": {
+      "entry": {
+        "id": "9b939c81b6",
+        "mode": "company",
+        "platform": "Facebook - HelloFides",
+        "pillar": "lesson",
+        "hook": "Grid aesthetic puzzles cost us engagement and wasted valuable hours.",
+        "photocard_text": "Designing elaborate profile grid puzzles hurts individual post performance. Treat every single post as standalone value.",
+        "caption": "We once spent hours crafting split-image grid puzzles so a profile looked cohesive when viewed as a whole. The outcome was disappointing: individual tiles appeared disjointed, confusing, and unclickable in followers' everyday feeds. The lesson was immediate. Followers almost exclusively interact with your content inside their main feeds, not on your profile grid. Every piece of content must stand firmly on its own merits and deliver immediate clarity. If you want social media management that balances aesthetics with commercial performance, message our team or visit hellofides.com.",
+        "hashtags": [
+          "#SocialMediaDesign",
+          "#ContentMarketing",
+          "#InstagramMarketing"
+        ],
+        "source": "",
+        "photo_query": "smartphone showing clean grid layout",
+        "created_at": "2026-12-12T10:02:03.051555+06:00",
+        "posted": false,
+        "provider_used": "gemini_primary"
+      },
+      "layout_key": "C2",
+      "chat_id": 8789122019,
+      "message_id": 956,
+      "photo_credit": {
+        "source": "unsplash",
+        "id": "A6qNzfJXRGQ",
+        "photographer": "Thom Bradley",
+        "source_url": "https://unsplash.com/photos/smartphone-with-app-icons-on-wood-A6qNzfJXRGQ",
+        "license_note": "Unsplash License - free for commercial use. Attribution required: \"Photo by Thom Bradley on Unsplash\" (unsplash.com/license)."
       }
     }
   },
