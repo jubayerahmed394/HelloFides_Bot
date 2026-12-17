@@ -1,43 +1,6 @@
 {
   "company": [
     {
-      "id": "61b7271350",
-      "mode": "company",
-      "platform": "Facebook - HelloFides",
-      "pillar": "strategy",
-      "hook": "Great social media campaigns retain existing clients just as well.",
-      "photocard_text": "Social media is not just for customer acquisition. Sharing advanced tips and post-purchase guides reduces customer churn.",
-      "caption": "Most brands dedicate one hundred percent of their social posts toward hunting for new buyers. Yet nurturing existing customers through social channels dramatically boosts retention and lifetime value. Sharing advanced usage tips, maintenance guides, and insider workflows reassures existing clients they made the right purchasing decision while reducing customer service workload. Post-purchase satisfaction directly fuels word-of-mouth referrals. If you want a comprehensive social media strategy that drives acquisition while protecting existing revenue, send a message to our inbox or discover our services at hellofides.com.",
-      "hashtags": [
-        "#CustomerRetention",
-        "#SocialMediaStrategy",
-        "#B2BGrowth"
-      ],
-      "source": "",
-      "photo_query": "team reviewing customer data tablet",
-      "created_at": "2026-12-12T10:02:03.051555+06:00",
-      "posted": false,
-      "provider_used": "gemini_primary"
-    },
-    {
-      "id": "1be3134301",
-      "mode": "company",
-      "platform": "Facebook - HelloFides",
-      "pillar": "stats",
-      "hook": "Customer care via social media directly impacts loyalty.",
-      "photocard_text": "76% of consumers notice and appreciate when brands prioritize customer support on social channels.",
-      "caption": "Managing your social channels isn't just about sharing polished updates; it is your frontline customer service desk. According to Sprout Social's 2023 Index, 76% of consumers value responsive customer support on social media over flashier marketing stunts. When prospective buyers see unanswered questions under your posts, confidence drops fast. Keeping up with comments and direct inquiries turns casual visitors into lifelong advocates. If keeping your notifications inbox at zero feels overwhelming, we can handle it for you. Send our Page a message to chat.",
-      "hashtags": [
-        "#CustomerService",
-        "#SocialMediaManagement"
-      ],
-      "source": "Sprout Social, 2023",
-      "photo_query": "typing on smartphone desk coffee",
-      "created_at": "2026-12-17T02:15:50.544147+06:00",
-      "posted": false,
-      "provider_used": "gemini_primary"
-    },
-    {
       "id": "920109733d",
       "mode": "company",
       "platform": "Facebook - HelloFides",
@@ -201,46 +164,6 @@
     }
   ],
   "personal": [
-    {
-      "id": "6b13820cc1",
-      "mode": "personal",
-      "platform": "LinkedIn - Personal",
-      "pillar": "howto",
-      "hook": "Fix your carousel drop-off rate with one structural change.",
-      "photocard_text": "Carousel slide two should never be an introduction. Make it your first actionable takeaway.",
-      "caption": "Most carousel readers abandon your post between slide one and slide two. The reason is simple: slide one delivers a promise, but slide two delivers background fluff or an unnecessary introduction. Treat slide two as your immediate payoff. If your cover promises three ways a local cafe can reduce food waste, slide two must be the first specific tool or operational shift, not a paragraph explaining why waste is bad. Readers scroll on mobile during micro-breaks between 8 and 10 AM Eastern. They do not have patience for delayed value. When you give them an actionable win on slide two, you build enough momentum to carry them through your remaining points and toward the comments. Review your last three carousels. Did slide two deliver a payoff, or just prologue?",
-      "hashtags": [
-        "#SocialMediaTips",
-        "#ContentMarketing",
-        "#SmallBusinessGrowth",
-        "#LinkedInStrategy"
-      ],
-      "source": "",
-      "photo_query": "hands holding smartphone reviewing document",
-      "created_at": "2026-12-17T02:12:31.546044+06:00",
-      "posted": false,
-      "provider_used": "gemini_primary"
-    },
-    {
-      "id": "77d8d7bb03",
-      "mode": "personal",
-      "platform": "LinkedIn - Personal",
-      "pillar": "lesson",
-      "hook": "We stopped posting daily and reach actually went up.",
-      "photocard_text": "Posting daily creates noise. Posting three high-conviction pieces each week builds authority.",
-      "caption": "When managing content for growing brands, the pressure to publish every weekday is real. A client once insisted on five weekly feed posts across every channel. We complied, but the quality slipped. The team spent all their energy hitting publishing deadlines instead of researching real audience pain points. Engagement dropped, and native platform reach stagnated. We convinced leadership to cut the schedule to three focused posts a week. That shift freed up hours to write stronger hooks, format cleaner graphics, and actually participate in the comments section. Within two months, average impressions per post doubled, and meaningful inbound inquiries increased. Quality creates conversations that an arbitrary daily calendar never could. If your team feels exhausted by daily posting, test reducing your frequency to double down on substance.",
-      "hashtags": [
-        "#MarketingStrategy",
-        "#BrandBuilding",
-        "#ContentStrategy",
-        "#OrganicGrowth"
-      ],
-      "source": "",
-      "photo_query": "minimalist wooden desk workspace coffee",
-      "created_at": "2026-12-17T02:12:31.546044+06:00",
-      "posted": false,
-      "provider_used": "gemini_primary"
-    },
     {
       "id": "0ae6ae4dd2",
       "mode": "personal",
