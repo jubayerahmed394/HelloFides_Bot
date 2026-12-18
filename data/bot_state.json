@@ -6917,6 +6917,130 @@
         "source_url": "https://unsplash.com/photos/a-close-up-of-a-person-holding-a-cell-phone-2H87PcPP-RQ",
         "license_note": "Unsplash License - free for commercial use. Attribution required: \"Photo by Joseph Sharp on Unsplash\" (unsplash.com/license)."
       }
+    },
+    "0ae6ae4dd2": {
+      "entry": {
+        "id": "0ae6ae4dd2",
+        "mode": "personal",
+        "platform": "LinkedIn - Personal",
+        "pillar": "strategy",
+        "hook": "Pair every promotional social post with a zero-click asset.",
+        "photocard_text": "Earn the right to pitch by giving away complete solutions without external links.",
+        "caption": "Social algorithms actively penalize posts that pull users away from their native feeds. If every post your company shares contains an external link to a landing page or booking form, your distribution will dwindle. The solution is the two-to-one zero-click model. For every post asking an audience to leave the platform, publish two posts that deliver the entire insight directly in the graphic or caption. If you run marketing for a B2B SaaS startup, write out the complete troubleshooting framework inside the post itself. When prospects see you solve real problems without demanding their email address or a click, they naturally visit your profile to learn more about your services. Are your social channels currently functioning as helpful resources, or just link directories?",
+        "hashtags": [
+          "#B2BMarketing",
+          "#SocialStrategy",
+          "#DigitalMarketing",
+          "#FounderTips"
+        ],
+        "source": "",
+        "photo_query": "laptop notebook pen desk workspace",
+        "created_at": "2026-12-17T02:12:31.546044+06:00",
+        "posted": false,
+        "provider_used": "gemini_primary"
+      },
+      "layout_key": "L3",
+      "chat_id": 8789122019,
+      "message_id": 976,
+      "photo_credit": {
+        "source": "unsplash",
+        "id": "9pemXvf5vxs",
+        "photographer": "Covene",
+        "source_url": "https://unsplash.com/photos/macbook-pro-on-white-table-9pemXvf5vxs",
+        "license_note": "Unsplash License - free for commercial use. Attribution required: \"Photo by Covene on Unsplash\" (unsplash.com/license)."
+      }
+    },
+    "920109733d": {
+      "entry": {
+        "id": "920109733d",
+        "mode": "company",
+        "platform": "Facebook - HelloFides",
+        "pillar": "howto",
+        "hook": "Repurpose one podcast or webinar into five distinct posts.",
+        "photocard_text": "Extract one quote card, one short clip, one key takeaway graphic, and two discussion prompts.",
+        "caption": "You do not need to invent new content from scratch every morning. Take your latest long-form project, such as a podcast episode or product demo, and break it down intentionally. Pull out a single strong quote for an image card, clip a compelling sixty-second video moment, design a carousel summarizing three key takeaways, and write two distinct text questions to prompt comments. Repurposing saves hours while keeping your messaging consistent. Looking for an experienced team to manage your weekly content workflow? Explore how we can help at hellofides.com.",
+        "hashtags": [
+          "#ContentStrategy",
+          "#MarketingTips"
+        ],
+        "source": "",
+        "photo_query": "podcast microphone headphones wooden desk",
+        "created_at": "2026-12-17T02:15:50.544147+06:00",
+        "posted": false,
+        "provider_used": "gemini_primary"
+      },
+      "layout_key": "C3",
+      "chat_id": 8789122019,
+      "message_id": 980,
+      "photo_credit": {
+        "source": "unsplash",
+        "id": "SYjC6a-blpY",
+        "photographer": "Fumiaki Hayashi",
+        "source_url": "https://unsplash.com/photos/vintage-desk-with-lamp-and-ornate-object-SYjC6a-blpY",
+        "license_note": "Unsplash License - free for commercial use. Attribution required: \"Photo by Fumiaki Hayashi on Unsplash\" (unsplash.com/license)."
+      }
+    },
+    "342df1ec31": {
+      "entry": {
+        "id": "342df1ec31",
+        "mode": "personal",
+        "platform": "LinkedIn - Personal",
+        "pillar": "stats",
+        "hook": "Live video keeps viewers engaged significantly longer than recorded clips.",
+        "photocard_text": "Users spend three times longer watching live video compared to pre-recorded video.",
+        "caption": "Sprout Social found in 2023 that users spend three times longer watching live video content than pre-recorded video. That statistic highlights an underutilized opportunity for founders and marketing directors. Highly produced brand reels have their place, but unscripted live broadcasts signal transparency and confidence. A fitness studio founder walking through a new recovery room, or a DTC skincare founder answering ingredient questions live, creates an immediacy that pre-recorded assets cannot match. The unpolished nature of live streams builds trust because audiences know the conversation is happening in real time without heavy editing. You do not need expensive production gear to start. A steady phone stand, clean audio, and a clear topic are enough to test this format. Have you considered hosting a monthly live Q&A for your audience?",
+        "hashtags": [
+          "#VideoMarketing",
+          "#SproutSocial",
+          "#SocialMediaStats",
+          "#ContentCreation"
+        ],
+        "source": "Sprout Social, 2023",
+        "photo_query": "smartphone mounted on tripod recording",
+        "created_at": "2026-12-17T02:12:31.546044+06:00",
+        "posted": false,
+        "provider_used": "gemini_primary"
+      },
+      "layout_key": "L3",
+      "chat_id": 8789122019,
+      "message_id": 984,
+      "photo_credit": {
+        "source": "unsplash",
+        "id": "oOkcpXAMEOc",
+        "photographer": "Yianni Mathioudakis",
+        "source_url": "https://unsplash.com/photos/a-cell-phone-sitting-on-top-of-a-tripod-oOkcpXAMEOc",
+        "license_note": "Unsplash License - free for commercial use. Attribution required: \"Photo by Yianni Mathioudakis on Unsplash\" (unsplash.com/license)."
+      }
+    },
+    "09357620d4": {
+      "entry": {
+        "id": "09357620d4",
+        "mode": "company",
+        "platform": "Facebook - HelloFides",
+        "pillar": "lesson",
+        "hook": "Scheduling content blindly without daily community monitoring hurt our engagement.",
+        "photocard_text": "Scheduling software saves time, but genuine social growth requires real-time conversations every day.",
+        "caption": "Early on, we relied heavily on scheduling tools to queue up an entire month of content in advance. While that kept our editorial calendar full, we noticed engagement slowly flatlining. The missing ingredient was real-time conversation. Social algorithms reward accounts that actively respond to comments within the first hour of posting and interact with peers in their niche. Automation provides structure, but human connection delivers genuine reach. Want a team that actually engages your audience rather than just scheduling posts? Send us a direct message today.",
+        "hashtags": [
+          "#BusinessGrowth",
+          "#SocialMediaAgency"
+        ],
+        "source": "",
+        "photo_query": "hands holding phone checking notifications",
+        "created_at": "2026-12-17T02:15:50.544147+06:00",
+        "posted": false,
+        "provider_used": "gemini_primary"
+      },
+      "layout_key": "C2",
+      "chat_id": 8789122019,
+      "message_id": 988,
+      "photo_credit": {
+        "source": "unsplash",
+        "id": "pb_lF8VWaPU",
+        "photographer": "Gilles Lambert",
+        "source_url": "https://unsplash.com/photos/silhouette-photo-of-person-holding-smartphone-pb_lF8VWaPU",
+        "license_note": "Unsplash License - free for commercial use. Attribution required: \"Photo by Gilles Lambert on Unsplash\" (unsplash.com/license)."
+      }
     }
   },
   "pending_topics": {},
