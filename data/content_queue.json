@@ -1,42 +1,6 @@
 {
   "company": [
     {
-      "id": "a2e80b67ba",
-      "mode": "company",
-      "platform": "Facebook - HelloFides",
-      "pillar": "strategy",
-      "hook": "Design your carousel covers specifically for silent phone browsing.",
-      "photocard_text": "High-contrast text hooks capture busy thumbs much faster than subtle lifestyle imagery.",
-      "caption": "Most business owners scroll their feeds during short breaks with the sound turned completely off. If your carousel starts with a vague, artistic photograph, viewers will scroll right past without realizing what you are offering. Treat your opening slide like a magazine headline. Use high-contrast, bold typography that immediately communicates a problem you solve or an idea worth reading. Clear framing earns the swipe; subtle aesthetics rarely do. If you want high-converting creative designed for your brand every month, visit us at hellofides.com.",
-      "hashtags": [
-        "#CreativeStrategy",
-        "#SocialMarketing"
-      ],
-      "source": "",
-      "photo_query": "graphic designer tablet stylus workspace",
-      "created_at": "2026-12-17T02:15:50.544147+06:00",
-      "posted": false,
-      "provider_used": "gemini_primary"
-    },
-    {
-      "id": "4ad22d2555",
-      "mode": "company",
-      "platform": "Facebook - HelloFides",
-      "pillar": "stats",
-      "hook": "Short-form video leads lead generation for modern brands.",
-      "photocard_text": "Short-form video yields the highest return on investment of any social media format.",
-      "caption": "Producing video can feel intimidating for small teams, but the data proves it is worth the effort. HubSpot's 2024 State of Marketing Report shows short-form video delivers the best overall return on investment for social marketers. Bite-sized videos capture attention quickly and show real personality without requiring expensive studio cameras. Even simple smartphone demonstrations can drive significant inquiries when planned with purpose. If producing consistent video content is currently slowing your team down, we are here to assist. Send our Page an inbox message to connect.",
-      "hashtags": [
-        "#VideoMarketing",
-        "#BrandStrategy"
-      ],
-      "source": "HubSpot, 2024",
-      "photo_query": "smartphone on small tripod desk",
-      "created_at": "2026-12-17T02:15:50.544147+06:00",
-      "posted": false,
-      "provider_used": "gemini_primary"
-    },
-    {
       "id": "93eea02d3e",
       "mode": "company",
       "platform": "Facebook - HelloFides",
@@ -128,46 +92,6 @@
     }
   ],
   "personal": [
-    {
-      "id": "fb4f35b952",
-      "mode": "personal",
-      "platform": "LinkedIn - Personal",
-      "pillar": "howto",
-      "hook": "Write video captions for silent mobile scrolling environments.",
-      "photocard_text": "Over eighty percent of feed videos are watched on mute. Design for silence first.",
-      "caption": "A common mistake when producing short-form video for local businesses is relying purely on verbal hooks. Most users browse feeds in public spaces, offices, or transit with the sound completely muted. If your video opens with an uncaptioned talking head, users scroll past within two seconds. To fix this, hardcode legible captions into the top third or center of the frame. Ensure the font size is readable on a six-inch screen, and use high-contrast text boxes behind each phrase so words do not blend into dynamic backgrounds. Furthermore, include a dynamic visual movement in the first frame, such as showing a product in action rather than just a speaker. Test viewing your next draft video entirely on mute before you approve it for publication.",
-      "hashtags": [
-        "#ShortFormVideo",
-        "#SocialMediaManager",
-        "#SmallBizTips",
-        "#VideoStrategy"
-      ],
-      "source": "",
-      "photo_query": "editing video timeline on monitor",
-      "created_at": "2026-12-17T02:12:31.546044+06:00",
-      "posted": false,
-      "provider_used": "gemini_primary"
-    },
-    {
-      "id": "d3a641c51e",
-      "mode": "personal",
-      "platform": "LinkedIn - Personal",
-      "pillar": "lesson",
-      "hook": "Broad targeting killed a real estate brand's conversion rates.",
-      "photocard_text": "When your content speaks to everyone, it resonates with nobody. Specificity drives qualified leads.",
-      "caption": "Early in my career, I worked on a campaign for a boutique real estate brokerage. The team wanted posts that appealed to first-time buyers, luxury investors, and commercial tenants all in the same weekly rotation. The graphics looked polished, but the results were mediocre. Inquiries were rare and poorly qualified. We pivoted the content strategy completely. We dedicated ninety days exclusively to first-time buyers navigating interest rate changes in specific residential neighborhoods. The content addressed precise closing cost anxieties and inspection checklists. Engagement numbers dropped slightly because luxury audiences scrolled by, but direct consultation requests tripled. Qualified prospects finally felt the content was tailored precisely for them. If your social content feels generic, try narrowing your target reader down to a single specific persona this month.",
-      "hashtags": [
-        "#NicheMarketing",
-        "#ClientStrategy",
-        "#RealEstateMarketing",
-        "#BusinessLessons"
-      ],
-      "source": "",
-      "photo_query": "architectural blueprints desk glasses notebook",
-      "created_at": "2026-12-17T02:12:31.546044+06:00",
-      "posted": false,
-      "provider_used": "gemini_primary"
-    },
     {
       "id": "5a0acdde20",
       "mode": "personal",
