@@ -1,42 +1,6 @@
 {
   "company": [
     {
-      "id": "93eea02d3e",
-      "mode": "company",
-      "platform": "Facebook - HelloFides",
-      "pillar": "howto",
-      "hook": "Pin your three most informative posts to your profile.",
-      "photocard_text": "Pin one introduction post, one core service breakdown, and one clear testimonial carousel.",
-      "caption": "Treat the top of your social profile like a website landing page. Instead of letting your latest everyday post sit at the top, deliberately pin three strategic resources. Pin an introduction explaining who you serve, a carousel breaking down your core offerings with pricing or steps, and a post featuring client praise. This ensures first-time profile visitors immediately understand what you do and how to hire you without endless scrolling. Need help optimizing your business profiles for real conversion? Reach out to our team at hellofides.com.",
-      "hashtags": [
-        "#SocialMediaTips",
-        "#SmallBusinessTips"
-      ],
-      "source": "",
-      "photo_query": "modern office desktop screen layout",
-      "created_at": "2026-12-17T02:15:50.544147+06:00",
-      "posted": false,
-      "provider_used": "gemini_primary"
-    },
-    {
-      "id": "6c66672c1d",
-      "mode": "company",
-      "platform": "Facebook - HelloFides",
-      "pillar": "lesson",
-      "hook": "Publishing daily mattered far less than maintaining predictable consistency.",
-      "photocard_text": "Three thoughtful, well-crafted weekly posts outperform rushed daily updates every single time.",
-      "caption": "Many business owners assume they must publish new content seven days a week to stay relevant. We learned that spreading your energy too thin leads to generic posts that audiences simply ignore. Shifting focus to three exceptionally well-crafted posts per week builds far more credibility and sustainable momentum. Consistency is about establishing a predictable rhythm your community can count on, not filling up space with fluff. If you want a dependable, professional posting schedule without the burnout, send our Page a message to learn how we work.",
-      "hashtags": [
-        "#ContentPlanning",
-        "#AgencyLife"
-      ],
-      "source": "",
-      "photo_query": "clean weekly planner notebook desk",
-      "created_at": "2026-12-17T02:15:50.544147+06:00",
-      "posted": false,
-      "provider_used": "gemini_primary"
-    },
-    {
       "id": "de80ee9ac7",
       "mode": "company",
       "platform": "Facebook - HelloFides",
@@ -92,46 +56,6 @@
     }
   ],
   "personal": [
-    {
-      "id": "5a0acdde20",
-      "mode": "personal",
-      "platform": "LinkedIn - Personal",
-      "pillar": "strategy",
-      "hook": "Adopt an employee advocacy framework before launching paid amplification.",
-      "photocard_text": "Audiences trust individual professionals far more than anonymous corporate brand logos.",
-      "caption": "Before pouring budget into sponsored posts, look at the distribution power inside your own company. Personal profiles routinely earn substantially higher reach and engagement than corporate brand pages. For founders of service firms and startups, the most sustainable growth engine is helping key team members build visible personal presences. Provide your team with weekly talking points, industry talking themes, and approved project case studies. When your lead engineers, product designers, or account managers share their day-to-day work experience, your brand gains authentic third-party credibility. The corporate profile should act as an aggregator, celebrating and resharing internal employee posts rather than trying to originate all thought leadership itself. How often are your company leaders actively posting alongside your main brand handle?",
-      "hashtags": [
-        "#EmployeeAdvocacy",
-        "#ExecutiveBranding",
-        "#B2BGrowth",
-        "#CorporateStrategy"
-      ],
-      "source": "",
-      "photo_query": "modern office conference table meeting",
-      "created_at": "2026-12-17T02:12:31.546044+06:00",
-      "posted": false,
-      "provider_used": "gemini_primary"
-    },
-    {
-      "id": "1160440b82",
-      "mode": "personal",
-      "platform": "LinkedIn - Personal",
-      "pillar": "stats",
-      "hook": "LinkedIn users consider thought leadership critical for vendor evaluation.",
-      "photocard_text": "Over seventy percent of decision-makers say thought leadership directly impacts vendor vetting.",
-      "caption": "The Edelman and LinkedIn Thought Leadership Study in 2024 revealed that seventy-three percent of decision-makers say an organization's thought-leadership content is a more trustworthy basis for assessing its capabilities than marketing materials. In the B2B space, corporate brochures and generic service pages do not close enterprise deals. Decision-makers evaluate your expertise by reading your unvarnished perspectives on industry changes and operational roadblocks. If your social channels only publish company press releases and event announcements, you are missing the primary reason buyers inspect your feeds. Focus on publishing practical frameworks that solve specific problems your buyers face during quarterly planning. Transparent expertise wins contracts long before the formal request for proposal arrives. What original industry perspective can your leadership team share this week?",
-      "hashtags": [
-        "#ThoughtLeadership",
-        "#EdelmanStudy",
-        "#B2BSales",
-        "#ExecutivePresence"
-      ],
-      "source": "Edelman and LinkedIn, 2024",
-      "photo_query": "reading digital tablet business lounge",
-      "created_at": "2026-12-17T02:12:31.546044+06:00",
-      "posted": false,
-      "provider_used": "gemini_primary"
-    },
     {
       "id": "5bb288dfec",
       "mode": "personal",
