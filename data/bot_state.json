@@ -1,8 +1,8 @@
 {
   "last_update_id": 941981151,
   "pillar_index": {
-    "personal": 0,
-    "company": 3
+    "personal": 2,
+    "company": 1
   },
   "pending_posts": {
     "289a845216": {
@@ -7288,6 +7288,130 @@
         "photographer": "Annie Spratt",
         "source_url": "https://unsplash.com/photos/gray-notebook-on-wood-Y-8VPGLW86A",
         "license_note": "Unsplash License - free for commercial use. Attribution required: \"Photo by Annie Spratt on Unsplash\" (unsplash.com/license)."
+      }
+    },
+    "5bb288dfec": {
+      "entry": {
+        "id": "5bb288dfec",
+        "mode": "personal",
+        "platform": "LinkedIn - Personal",
+        "pillar": "howto",
+        "hook": "Repurpose a single long-form newsletter into five distinct assets.",
+        "photocard_text": "Do not copy-paste across channels. Extract five unique formats from one core idea.",
+        "caption": "Repurposing does not mean pasting the identical caption across four different apps. Instead, take your weekly long-form newsletter and break down its component parts. First, pull the single most controversial observation and turn it into a text-only hook post for LinkedIn. Second, take the step-by-step breakdown and format it into a ten-slide visual carousel. Third, extract the core statistic and pair it with a single key takeaway graphic. Fourth, record a sixty-second quick explanation video discussing the central problem. Fifth, summarize the conclusions into an open-ended discussion question for your community. This workflow lets you maintain an active presence across multiple channels without writing five completely distinct concepts from scratch. Which piece of long-form writing can your team deconstruct this week?",
+        "hashtags": [
+          "#ContentRepurposing",
+          "#MarketingWorkflow",
+          "#SocialMediaOperations",
+          "#EfficiencyTips"
+        ],
+        "source": "",
+        "photo_query": "whiteboard content planning sticky notes",
+        "created_at": "2026-12-17T02:12:31.546044+06:00",
+        "posted": false,
+        "provider_used": "gemini_primary"
+      },
+      "layout_key": "L1",
+      "chat_id": 8789122019,
+      "message_id": 1024,
+      "photo_credit": {
+        "source": "unsplash",
+        "id": "zIgmSQdTIpA",
+        "photographer": "Nathan Dumlao",
+        "source_url": "https://unsplash.com/photos/yellow-sticky-notes-on-white-wall-zIgmSQdTIpA",
+        "license_note": "Unsplash License - free for commercial use. Attribution required: \"Photo by Nathan Dumlao on Unsplash\" (unsplash.com/license)."
+      }
+    },
+    "de80ee9ac7": {
+      "entry": {
+        "id": "de80ee9ac7",
+        "mode": "company",
+        "platform": "Facebook - HelloFides",
+        "pillar": "strategy",
+        "hook": "Use targeted LinkedIn thought leadership to support high-ticket sales.",
+        "photocard_text": "B2B buyers evaluate your leadership team's social presence before signing major contracts.",
+        "caption": "If your company offers high-ticket services or enterprise solutions, your potential clients research your leadership before ever booking a discovery call. A company profile alone is not enough; pairing your business updates with practical industry commentary from your founders builds immediate confidence. Sharing authentic insights into your methodology proves your expertise and shortens lengthy sales cycles significantly. Social media should support your pipeline, not sit in a silo. If you are ready to elevate your executive presence on social channels, discover our tailored services at hellofides.com.",
+        "hashtags": [
+          "#B2BMarketing",
+          "#SocialSelling"
+        ],
+        "source": "",
+        "photo_query": "business notebook fountain pen coffee",
+        "created_at": "2026-12-17T02:15:50.544147+06:00",
+        "posted": false,
+        "provider_used": "gemini_primary"
+      },
+      "layout_key": "C3",
+      "chat_id": 8789122019,
+      "message_id": 1028,
+      "photo_credit": {
+        "source": "unsplash",
+        "id": "hD9nj1vvVgk",
+        "photographer": "dlxmedia.hu",
+        "source_url": "https://unsplash.com/photos/a-pen-and-a-cup-of-coffee-on-a-table-hD9nj1vvVgk",
+        "license_note": "Unsplash License - free for commercial use. Attribution required: \"Photo by dlxmedia.hu on Unsplash\" (unsplash.com/license)."
+      }
+    },
+    "ac8dd780c0": {
+      "entry": {
+        "id": "ac8dd780c0",
+        "mode": "personal",
+        "platform": "LinkedIn - Personal",
+        "pillar": "lesson",
+        "hook": "Polished studio setups often underperform raw behind-the-scenes footage.",
+        "photocard_text": "High production value can signal an ad. Raw operational footage signals reality.",
+        "caption": "A boutique DTC skincare client invested heavily in professional studio lighting and cinematic product staging for their launch campaign. The videos looked like television commercials, but viewer retention was surprisingly weak. Users identified the clips as sponsored ads within a second and kept scrolling. We ran an experiment. We had the founder grab an ordinary smartphone and film a quick, unedited walk-through of the warehouse packing line, explaining why they selected specific recyclable shipping boxes. That unpolished clip cost zero extra dollars to produce, yet it generated four times the watch time and twice as many site clicks as the studio shoot. Authenticity builds connection faster than perfection. Does your current video calendar showcase your real team at work, or just staged promotional assets?",
+        "hashtags": [
+          "#ContentLessons",
+          "#DTCBrand",
+          "#AuthenticMarketing",
+          "#SocialMediaInsights"
+        ],
+        "source": "",
+        "photo_query": "shipping warehouse packaging boxes shelves",
+        "created_at": "2026-12-17T02:12:31.546044+06:00",
+        "posted": false,
+        "provider_used": "gemini_primary"
+      },
+      "layout_key": "L3",
+      "chat_id": 8789122019,
+      "message_id": 1032,
+      "photo_credit": {
+        "source": "unsplash",
+        "id": "RI_VrbUngcA",
+        "photographer": "Tim Mossholder",
+        "source_url": "https://unsplash.com/photos/pile-of-cardboard-boxes-stacked-in-a-storage-area-RI_VrbUngcA",
+        "license_note": "Unsplash License - free for commercial use. Attribution required: \"Photo by Tim Mossholder on Unsplash\" (unsplash.com/license)."
+      }
+    },
+    "7ee0ff7641": {
+      "entry": {
+        "id": "7ee0ff7641",
+        "mode": "company",
+        "platform": "Facebook - HelloFides",
+        "pillar": "stats",
+        "hook": "Consumers actively research local businesses across social platforms.",
+        "photocard_text": "Over half of worldwide internet users research products on social networks before purchasing.",
+        "caption": "Your potential customers are not relying solely on traditional search engines anymore. According to DataReportal's Global Overview Report 2024, approximately 51% of working-age internet users consult social media when researching brands and products they want to buy. Whether you operate a fitness studio, boutique, or consulting firm, a dormant social profile gives the impression your business might be closed. Maintaining an updated, professional feed captures buyers while their purchase intent is highest. If your profiles need active management this quarter, reach out to our Page inbox.",
+        "hashtags": [
+          "#MarketResearch",
+          "#DigitalMarketing"
+        ],
+        "source": "DataReportal, 2024",
+        "photo_query": "hands typing tablet coffee shop",
+        "created_at": "2026-12-17T02:15:50.544147+06:00",
+        "posted": false,
+        "provider_used": "gemini_primary"
+      },
+      "layout_key": "C3",
+      "chat_id": 8789122019,
+      "message_id": 1036,
+      "photo_credit": {
+        "source": "pixabay",
+        "id": "1850613",
+        "photographer": "Pexels",
+        "source_url": "https://pixabay.com/photos/notebook-typing-coffee-computer-1850613/",
+        "license_note": "Pixabay Content License - free for commercial use, no attribution legally required (pixabay.com/service/license-summary)."
       }
     }
   },
