@@ -7413,6 +7413,130 @@
         "source_url": "https://pixabay.com/photos/notebook-typing-coffee-computer-1850613/",
         "license_note": "Pixabay Content License - free for commercial use, no attribution legally required (pixabay.com/service/license-summary)."
       }
+    },
+    "34a28abe93": {
+      "entry": {
+        "id": "34a28abe93",
+        "mode": "personal",
+        "platform": "LinkedIn - Personal",
+        "pillar": "strategy",
+        "hook": "Stop forcing every platform to share the exact same content.",
+        "photocard_text": "Tailor content distribution to fit how users behave on each specific platform.",
+        "caption": "Reusing the identical video across LinkedIn, Instagram, and TikTok guarantees failure. Each platform runs on entirely different user expectations, reading speeds, and engagement mechanics. LinkedIn rewards structured professional insights and nuanced debate. Instagram relies on highly visual storytelling and quick aesthetic consumption. TikTok prioritizes raw, fast-paced educational entertainment from the very first frame. At HelloFides, we treat every channel as its own distinct ecosystem rather than an echo chamber. When you adapt your core message to match the natural flow of the app, engagement follows organically. Stop treating distribution as a simple copy-paste chore. Build unique formats designed specifically for where your audience spends their time. Let's discuss how to audit your multi-platform distribution strategy this week.",
+        "hashtags": [
+          "#ContentStrategy",
+          "#SocialMediaMarketing",
+          "#DigitalMarketing",
+          "#MarketingTips"
+        ],
+        "source": "",
+        "photo_query": "smartphone apps digital marketing strategy",
+        "created_at": "2026-12-22T02:07:51.763809+06:00",
+        "posted": false,
+        "provider_used": "gemini_lite"
+      },
+      "layout_key": "L3",
+      "chat_id": 8789122019,
+      "message_id": 1040,
+      "photo_credit": {
+        "source": "unsplash",
+        "id": "Nf5fSqHm-iY",
+        "photographer": "abillion",
+        "source_url": "https://unsplash.com/photos/hand-holding-smartphone-with-food-app-Nf5fSqHm-iY",
+        "license_note": "Unsplash License - free for commercial use. Attribution required: \"Photo by abillion on Unsplash\" (unsplash.com/license)."
+      }
+    },
+    "c3f8610e6b": {
+      "entry": {
+        "id": "c3f8610e6b",
+        "mode": "company",
+        "platform": "Facebook - HelloFides",
+        "pillar": "howto",
+        "hook": "Draft your captions using the hook-value-action framework.",
+        "photocard_text": "Hook the reader instantly, share one practical insight, and close with a single call to action.",
+        "caption": "Writing engaging captions does not have to be complicated when you follow a three-part structure. First, open with a sharp hook under twelve words that addresses a specific frustration. Second, provide the core value: three concise bullet points or a single actionable takeaway they can use today. Third, provide one straightforward call to action so readers know exactly what step to take next. Clear structures keep your audience reading until the very end. Looking for a dedicated social media partner to handle your copy? Chat with us at hellofides.com.",
+        "hashtags": [
+          "#CopywritingTips",
+          "#SocialMediaHelp"
+        ],
+        "source": "",
+        "photo_query": "minimalist desk notepad laptop pen",
+        "created_at": "2026-12-17T02:15:50.544147+06:00",
+        "posted": false,
+        "provider_used": "gemini_primary"
+      },
+      "layout_key": "C2",
+      "chat_id": 8789122019,
+      "message_id": 1044,
+      "photo_credit": {
+        "source": "unsplash",
+        "id": "1ixT36dfuSQ",
+        "photographer": "Diana Polekhina",
+        "source_url": "https://unsplash.com/photos/white-notebook-with-pen-on-top-1ixT36dfuSQ",
+        "license_note": "Unsplash License - free for commercial use. Attribution required: \"Photo by Diana Polekhina on Unsplash\" (unsplash.com/license)."
+      }
+    },
+    "7e8fac03d5": {
+      "entry": {
+        "id": "7e8fac03d5",
+        "mode": "personal",
+        "platform": "LinkedIn - Personal",
+        "pillar": "stats",
+        "hook": "Buyers complete major research before ever contacting your sales team.",
+        "photocard_text": "B2B buyers consume extensive social content before ever speaking to a sales rep.",
+        "caption": "Modern buyers prefer doing independent homework over sitting through traditional sales presentations. According to the 2024 Edelman-LinkedIn B2B Thought Leadership Report, seventy-five percent of B2B decision-makers use thought leadership content to vet potential vendors and evaluate capabilities. If your brand presence consists only of sporadic promotional pushes, you are invisible during the crucial evaluation phase. Your social channels need to function as a public library of your expertise, addressing complex industry challenges directly. Founders and executives must publish content that demonstrates deep domain knowledge well before a prospect fills out a contact form. Trust is built through consistent, valuable insights published long before a direct conversation happens. Reach out to discuss how we can elevate your thought leadership presence.",
+        "hashtags": [
+          "#B2BMarketing",
+          "#ThoughtLeadership",
+          "#ContentMarketing",
+          "#LinkedInStrategy"
+        ],
+        "source": "Edelman-LinkedIn, 2024",
+        "photo_query": "laptop coffee cup workspace desk",
+        "created_at": "2026-12-22T02:07:51.763809+06:00",
+        "posted": false,
+        "provider_used": "gemini_lite"
+      },
+      "layout_key": "L1",
+      "chat_id": 8789122019,
+      "message_id": 1048,
+      "photo_credit": {
+        "source": "unsplash",
+        "id": "y0AMIAIGuOo",
+        "photographer": "Luis de Leon",
+        "source_url": "https://unsplash.com/photos/a-bowl-of-cereal-next-to-a-laptop-computer-y0AMIAIGuOo",
+        "license_note": "Unsplash License - free for commercial use. Attribution required: \"Photo by Luis de Leon on Unsplash\" (unsplash.com/license)."
+      }
+    },
+    "c81ce4e366": {
+      "entry": {
+        "id": "c81ce4e366",
+        "mode": "company",
+        "platform": "Facebook - HelloFides",
+        "pillar": "lesson",
+        "hook": "Stop replying to every comment with just an emoji.",
+        "photocard_text": "Meaningful replies build community loyalty faster than generic emojis.",
+        "caption": "Early on, we noticed that dropping a single heart or thumbs-up on comments did very little for audience connection. When we shifted to asking follow-up questions and sparking real conversations, our engagement metrics and brand loyalty climbed. Social media is a two-way street, not a broadcast channel. If you are struggling to nurture your growing community while running your business, we can help take the daily engagement off your plate. Send us a message or visit hellofides.com to chat.",
+        "hashtags": [
+          "#CommunityEngagement",
+          "#SocialMediaManagement"
+        ],
+        "source": "",
+        "photo_query": "person typing smartphone coffee shop",
+        "created_at": "2026-12-22T02:08:21.680544+06:00",
+        "posted": false,
+        "provider_used": "gemini_lite"
+      },
+      "layout_key": "C3",
+      "chat_id": 8789122019,
+      "message_id": 1052,
+      "photo_credit": {
+        "source": "unsplash",
+        "id": "t8OuU12Wt7o",
+        "photographer": "Marco Palumbo",
+        "source_url": "https://unsplash.com/photos/person-using-a-smartphone-with-a-cup-of-coffee-t8OuU12Wt7o",
+        "license_note": "Unsplash License - free for commercial use. Attribution required: \"Photo by Marco Palumbo on Unsplash\" (unsplash.com/license)."
+      }
     }
   },
   "pending_topics": {},
