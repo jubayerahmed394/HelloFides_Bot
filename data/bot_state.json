@@ -7537,6 +7537,130 @@
         "source_url": "https://unsplash.com/photos/person-using-a-smartphone-with-a-cup-of-coffee-t8OuU12Wt7o",
         "license_note": "Unsplash License - free for commercial use. Attribution required: \"Photo by Marco Palumbo on Unsplash\" (unsplash.com/license)."
       }
+    },
+    "682e1a6225": {
+      "entry": {
+        "id": "682e1a6225",
+        "mode": "personal",
+        "platform": "LinkedIn - Personal",
+        "pillar": "howto",
+        "hook": "Structure your long-form articles into high-performing carousels.",
+        "photocard_text": "Turn long-form insights into swipeable carousels to capture scrolling attention.",
+        "caption": "Distilling a dense industry report or newsletter into a clean, swipeable carousel takes discipline. Start by extracting your single strongest insight for the cover slide. Ensure slide two states the core problem your readers face daily. Dedicate the middle slides to actionable steps, keeping sentences short and scannable. Use contrasting text weights to guide the reader's eye naturally through the sequence. On the final slide, add a clear, low-friction call to action that encourages saving or sharing the post. At HelloFides, we find this format consistently outperforms standard text blocks because it actively rewards user interaction. Take your best-performing article from this month and rebuild it as a five-slide carousel today. Send me a message if you want a review of your latest design layout.",
+        "hashtags": [
+          "#SocialMediaTips",
+          "#ContentCreation",
+          "#DesignThinking",
+          "#GrowthMarketing"
+        ],
+        "source": "",
+        "photo_query": "minimalist desk notepad pen layout",
+        "created_at": "2026-12-22T02:07:51.763809+06:00",
+        "posted": false,
+        "provider_used": "gemini_lite"
+      },
+      "layout_key": "L3",
+      "chat_id": 8789122019,
+      "message_id": 1056,
+      "photo_credit": {
+        "source": "unsplash",
+        "id": "vdaJJbls3xE",
+        "photographer": "Marissa Grootes",
+        "source_url": "https://unsplash.com/photos/empty-spiral-notebook-near-keyboard-and-pen-vdaJJbls3xE",
+        "license_note": "Unsplash License - free for commercial use. Attribution required: \"Photo by Marissa Grootes on Unsplash\" (unsplash.com/license)."
+      }
+    },
+    "f27247b2f4": {
+      "entry": {
+        "id": "f27247b2f4",
+        "mode": "company",
+        "platform": "Facebook - HelloFides",
+        "pillar": "strategy",
+        "hook": "Align your content pillars with actual buying stages.",
+        "photocard_text": "Map your social content to awareness, consideration, and conversion.",
+        "caption": "A random mix of posts rarely moves the needle for growing brands. To turn casual scrollers into paying customers, your social media strategy must intentionally guide them through the buyer's journey. Educational content attracts cold traffic, social proof builds trust for consideration, and clear offers drive conversions. If your current posting schedule feels scattered and lacks direction, our team at HelloFides can build a custom strategy for you. Reach out to our inbox or check out hellofides.com to get started.",
+        "hashtags": [
+          "#SocialMediaStrategy",
+          "#SmallBusinessMarketing"
+        ],
+        "source": "",
+        "photo_query": "marketing strategy whiteboard sticky notes",
+        "created_at": "2026-12-22T02:08:21.680544+06:00",
+        "posted": false,
+        "provider_used": "gemini_lite"
+      },
+      "layout_key": "C1",
+      "chat_id": 8789122019,
+      "message_id": 1060,
+      "photo_credit": {
+        "source": "unsplash",
+        "id": "BoAbPMRKLS0",
+        "photographer": "Kelly Sikkema",
+        "source_url": "https://unsplash.com/photos/blue-sharpie-beside-yellow-sticky-notes-BoAbPMRKLS0",
+        "license_note": "Unsplash License - free for commercial use. Attribution required: \"Photo by Kelly Sikkema on Unsplash\" (unsplash.com/license)."
+      }
+    },
+    "b61f41f014": {
+      "entry": {
+        "id": "b61f41f014",
+        "mode": "personal",
+        "platform": "LinkedIn - Personal",
+        "pillar": "lesson",
+        "hook": "Generic brand voice guidelines destroy authentic connection on social media.",
+        "photocard_text": "Drop corporate speak and talk to your audience like a real person.",
+        "caption": "Reading corporate mission statements on social media instantly turns users away. Brands often spend weeks crafting rigid style guides filled with hollow adjectives, forgetting that humans connect with other humans. When everything sounds like it was written by an automated compliance committee, nobody remembers your message twenty minutes later. The most resilient brands embrace a conversational, direct tone that mirrors real customer service interactions. Speak plainly about industry pain points without hiding behind corporate jargon or overly polished buzzwords. Authenticity is not a tactic you plug in; it is a fundamental shift in how you communicate value. Review your brand's recent posts and remove every instance of generic corporate speak. Send a message to explore how we refine brand voice.",
+        "hashtags": [
+          "#BrandStrategy",
+          "#ContentWriting",
+          "#MarketingLeadership",
+          "#BusinessGrowth"
+        ],
+        "source": "",
+        "photo_query": "keyboard notebook wooden desk flatlay",
+        "created_at": "2026-12-22T02:07:51.763809+06:00",
+        "posted": false,
+        "provider_used": "gemini_lite"
+      },
+      "layout_key": "L2",
+      "chat_id": 8789122019,
+      "message_id": 1064,
+      "photo_credit": {
+        "source": "unsplash",
+        "id": "91fyuCdgtsM",
+        "photographer": "Fiona Murray-deGraaff",
+        "source_url": "https://unsplash.com/photos/a-notepad-sitting-on-top-of-a-laptop-computer-next-to-a-keyboard-91fyuCdgtsM",
+        "license_note": "Unsplash License - free for commercial use. Attribution required: \"Photo by Fiona Murray-deGraaff on Unsplash\" (unsplash.com/license)."
+      }
+    },
+    "567b5cc1c8": {
+      "entry": {
+        "id": "567b5cc1c8",
+        "mode": "company",
+        "platform": "Facebook - HelloFides",
+        "pillar": "stats",
+        "hook": "Social media is now a primary search engine.",
+        "photocard_text": "Over 40 percent of young consumers use social networks for search.",
+        "caption": "According to a 2023 Sprout Social report, nearly half of consumers turn to social platforms instead of traditional search engines to discover local businesses and brands. This means your grid acts as a storefront and needs to clearly answer what you do and who you serve within seconds. Ensuring your profiles are optimized for discovery is essential for modern growth. Let HelloFides handle your complete social management so you never miss an inbound lead. Send us a message or visit hellofides.com.",
+        "hashtags": [
+          "#SocialSearch",
+          "#BrandDiscovery"
+        ],
+        "source": "Sprout Social, 2023",
+        "photo_query": "smartphone screen showing social search",
+        "created_at": "2026-12-22T02:08:21.680544+06:00",
+        "posted": false,
+        "provider_used": "gemini_lite"
+      },
+      "layout_key": "C2",
+      "chat_id": 8789122019,
+      "message_id": 1068,
+      "photo_credit": {
+        "source": "unsplash",
+        "id": "Tk9m_HP4rgQ",
+        "photographer": "Adem AY",
+        "source_url": "https://unsplash.com/photos/social-media-app-icons-on-smartphone-Tk9m_HP4rgQ",
+        "license_note": "Unsplash License - free for commercial use. Attribution required: \"Photo by Adem AY on Unsplash\" (unsplash.com/license)."
+      }
     }
   },
   "pending_topics": {},
