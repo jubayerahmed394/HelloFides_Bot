@@ -1,42 +1,6 @@
 {
   "company": [
     {
-      "id": "678833ee86",
-      "mode": "company",
-      "platform": "Facebook - HelloFides",
-      "pillar": "howto",
-      "hook": "Write stronger captions using this simple three-part formula.",
-      "photocard_text": "Hook the reader, deliver core value, and end with clear action.",
-      "caption": "Writing high-performing captions does not require overthinking. Start with a compelling hook that stops the scroll in the first three seconds, provide genuine educational or entertaining value in the body, and finish with a direct call to action. Consistency in structure helps your audience know what to expect and encourages deeper interaction. If you are short on time to write compelling copy every single day, HelloFides is here to help. Slide into our inbox or visit hellofides.com to learn more.",
-      "hashtags": [
-        "#ContentCreation",
-        "#SocialMediaTips"
-      ],
-      "source": "",
-      "photo_query": "minimalist desk setup open laptop",
-      "created_at": "2026-12-22T02:08:21.680544+06:00",
-      "posted": false,
-      "provider_used": "gemini_lite"
-    },
-    {
-      "id": "5d92545696",
-      "mode": "company",
-      "platform": "Facebook - HelloFides",
-      "pillar": "lesson",
-      "hook": "Launching without a clear promotion plan hurts reach.",
-      "photocard_text": "Teasing your new offer early builds anticipation and steady momentum.",
-      "caption": "We learned through trial and error that dropping a new product or service announcement on day one without prior buildup leads to low visibility. Algorithms favor content that builds organic curiosity over time. By teasing upcoming launches with behind-the-scenes glimpses and countdowns, you warm up your audience before the big reveal. Let HelloFides plan and execute your next product launch campaign seamlessly. Drop us a message or head over to hellofides.com to connect.",
-      "hashtags": [
-        "#BusinessGrowth",
-        "#MarketingLessons"
-      ],
-      "source": "",
-      "photo_query": "creative planning calendar notebook flatlay",
-      "created_at": "2026-12-22T02:08:21.680544+06:00",
-      "posted": false,
-      "provider_used": "gemini_lite"
-    },
-    {
       "id": "8de77c4bde",
       "mode": "company",
       "platform": "Facebook - HelloFides",
@@ -128,46 +92,6 @@
     }
   ],
   "personal": [
-    {
-      "id": "fb13d88516",
-      "mode": "personal",
-      "platform": "LinkedIn - Personal",
-      "pillar": "strategy",
-      "hook": "Build community first, then introduce your paid offerings.",
-      "photocard_text": "Prioritize genuine audience engagement before pushing direct product sales.",
-      "caption": "Jumping straight into aggressive sales pitches on social media repels potential buyers. People use social channels to connect, learn, and be entertained, not to browse endless digital storefronts. At HelloFides, we advise brands to focus heavily on providing upfront educational value and fostering active discussions. When you consistently solve minor problems for your audience for free, they naturally trust you to solve major problems for a fee. Treat your social feeds like a neighborhood gathering where you share insights before selling tickets. Once an audience recognizes your authority and appreciates your consistency, conversion rates improve dramatically. Shift your content calendar away from constant promotion toward genuine audience utility this week. Drop a comment below if your current strategy needs a reset.",
-      "hashtags": [
-        "#MarketingStrategy",
-        "#CommunityBuilding",
-        "#StartupGrowth",
-        "#DigitalBusiness"
-      ],
-      "source": "",
-      "photo_query": "smartphone coffee cup modern desk",
-      "created_at": "2026-12-22T02:07:51.763809+06:00",
-      "posted": false,
-      "provider_used": "gemini_lite"
-    },
-    {
-      "id": "07e61a1729",
-      "mode": "personal",
-      "platform": "LinkedIn - Personal",
-      "pillar": "stats",
-      "hook": "Short-form video dominates overall consumer attention spans today.",
-      "photocard_text": "Short-form video remains the top format for consumer engagement and reach.",
-      "caption": "Ignoring short-form video means missing out on the primary driver of online discovery. According to the HubSpot 2024 Social Media Marketing Report, short-form video commands the highest return on investment and audience engagement among all digital content formats. Consumers prefer watching a concise thirty-second breakdown over reading lengthy paragraphs explaining a product feature. This does not mean you need a Hollywood production crew to see results. Raw, unscripted footage shot on a smartphone often outperforms expensive studio productions because it feels native to the platform. Integrate quick educational videos into your weekly calendar to capture this shifting attention. Let us help you plan a simple, high-impact video workflow for your brand.",
-      "hashtags": [
-        "#VideoMarketing",
-        "#SocialMediaTrends",
-        "#MarketingData",
-        "#DTCBrands"
-      ],
-      "source": "HubSpot, 2024",
-      "photo_query": "smartphone recording video ring light",
-      "created_at": "2026-12-22T02:07:51.763809+06:00",
-      "posted": false,
-      "provider_used": "gemini_lite"
-    },
     {
       "id": "5954982bd5",
       "mode": "personal",
