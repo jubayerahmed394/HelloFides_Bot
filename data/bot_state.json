@@ -7785,6 +7785,130 @@
         "source_url": "https://unsplash.com/photos/pink-highlighter-NObT7cuEm2k",
         "license_note": "Unsplash License - free for commercial use. Attribution required: \"Photo by Estée Janssens on Unsplash\" (unsplash.com/license)."
       }
+    },
+    "5954982bd5": {
+      "entry": {
+        "id": "5954982bd5",
+        "mode": "personal",
+        "platform": "LinkedIn - Personal",
+        "pillar": "howto",
+        "hook": "Repurpose one strong piece of content into five assets.",
+        "photocard_text": "Turn a single long-form piece into five distinct multi-platform assets.",
+        "caption": "Creating fresh social content daily leads straight to burnout for small teams. The secret to sustainable publishing is smart repurposing, not endless creation from scratch. Start with one comprehensive piece, such as a detailed newsletter or a client case study. Extract the primary thesis statement to build a short-form text post for LinkedIn. Pull three distinct quotes and design them into minimalist quote cards for Instagram. Take the most controversial or interesting argument and expand it into a step-by-step carousel. Finally, record a quick talking-head video summarizing the main takeaway for your Reels or TikTok channel. Suddenly, a single hour of writing powers your entire week across multiple platforms. Tell me your favorite method for repurposing content in the comments.",
+        "hashtags": [
+          "#ContentMarketing",
+          "#ProductivityTips",
+          "#WorkflowOptimization",
+          "#SmallBusiness"
+        ],
+        "source": "",
+        "photo_query": "organized desk planners and pens",
+        "created_at": "2026-12-22T02:07:51.763809+06:00",
+        "posted": false,
+        "provider_used": "gemini_lite"
+      },
+      "layout_key": "L3",
+      "chat_id": 8789122019,
+      "message_id": 1088,
+      "photo_credit": {
+        "source": "unsplash",
+        "id": "flRm0z3MEoA",
+        "photographer": "Marissa Grootes",
+        "source_url": "https://unsplash.com/photos/person-holding-notepad-and-pen-flat-lay-photography-flRm0z3MEoA",
+        "license_note": "Unsplash License - free for commercial use. Attribution required: \"Photo by Marissa Grootes on Unsplash\" (unsplash.com/license)."
+      }
+    },
+    "8de77c4bde": {
+      "entry": {
+        "id": "8de77c4bde",
+        "mode": "company",
+        "platform": "Facebook - HelloFides",
+        "pillar": "strategy",
+        "hook": "Stop recycling the exact same post across every platform.",
+        "photocard_text": "Tailor your content format to match each platform native culture.",
+        "caption": "Cross-posting identical content across LinkedIn, Instagram, and Facebook rarely yields strong results because each platform serves a different user mindset. A casual photo that thrives on Instagram might need a professional, insight-driven caption on LinkedIn. Adapting your messaging makes your brand feel native and respectful of your audience's time. If managing multiple platform nuances feels overwhelming, HelloFides can manage your entire multichannel presence. Send us a message or visit hellofides.com today.",
+        "hashtags": [
+          "#SocialMediaStrategy",
+          "#BrandPresence"
+        ],
+        "source": "",
+        "photo_query": "multiple devices digital marketing workspace",
+        "created_at": "2026-12-22T02:08:21.680544+06:00",
+        "posted": false,
+        "provider_used": "gemini_lite"
+      },
+      "layout_key": "C2",
+      "chat_id": 8789122019,
+      "message_id": 1092,
+      "photo_credit": {
+        "source": "unsplash",
+        "id": "S1oOKnm9dTA",
+        "photographer": "Swello",
+        "source_url": "https://unsplash.com/photos/person-using-smartphone-and-laptop-workspace-S1oOKnm9dTA",
+        "license_note": "Unsplash License - free for commercial use. Attribution required: \"Photo by Swello on Unsplash\" (unsplash.com/license)."
+      }
+    },
+    "d668cf51b9": {
+      "entry": {
+        "id": "d668cf51b9",
+        "mode": "personal",
+        "platform": "LinkedIn - Personal",
+        "pillar": "lesson",
+        "hook": "Chasing vanity follower metrics damages your actual conversion rates.",
+        "photocard_text": "Focus on niche audience relevance rather than massive follower counts.",
+        "caption": "A large follower count means nothing if your audience has zero purchasing intent. Many growing brands fall into the trap of chasing viral reach, publishing broad content that appeals to everyone while resonating with no one. When your audience is bloated with uninterested users, your engagement rates plummet and platform algorithms stop distributing your posts. Building a profitable social presence requires attracting a tight-knit community of potential buyers who care about your specific niche. Ten engaged prospective customers are infinitely more valuable than ten thousand casual scrollers. Measure your social success by inbound inquiries, lead quality, and community interaction rather than follower milestones. Audit your audience alignment today and refocus your messaging on your ideal buyer. Reach out if you need help defining your target audience.",
+        "hashtags": [
+          "#MarketingMetrics",
+          "#BrandBuilding",
+          "#BusinessStrategy",
+          "#GrowthHacking"
+        ],
+        "source": "",
+        "photo_query": "analytics dashboard laptop screen desk",
+        "created_at": "2026-12-22T02:07:51.763809+06:00",
+        "posted": false,
+        "provider_used": "gemini_lite"
+      },
+      "layout_key": "L3",
+      "chat_id": 8789122019,
+      "message_id": 1096,
+      "photo_credit": {
+        "source": "unsplash",
+        "id": "U4-I4oH4xlg",
+        "photographer": "Jakub Żerdzicki",
+        "source_url": "https://unsplash.com/photos/a-person-writing-on-a-piece-of-paper-next-to-a-computer-monitor-U4-I4oH4xlg",
+        "license_note": "Unsplash License - free for commercial use. Attribution required: \"Photo by Jakub Żerdzicki on Unsplash\" (unsplash.com/license)."
+      }
+    },
+    "49ea1f491e": {
+      "entry": {
+        "id": "49ea1f491e",
+        "mode": "company",
+        "platform": "Facebook - HelloFides",
+        "pillar": "stats",
+        "hook": "Video content dominates consumer attention online today.",
+        "photocard_text": "Video remains the top format for engagement across major networks.",
+        "caption": "Hootsuite's 2024 Digital Trends report highlights that short-form video continues to drive the highest engagement rates and algorithmic reach for businesses of all sizes. Incorporating dynamic motion into your feed is no longer optional if you want to capture new eyes. However, producing consistent video takes serious time and specialized resources. Partner with HelloFides to keep your video pipeline full without the burnout. Reach out to our inbox or visit hellofides.com to chat.",
+        "hashtags": [
+          "#VideoMarketing",
+          "#DigitalTrends"
+        ],
+        "source": "Hootsuite, 2024",
+        "photo_query": "editing video timeline on laptop",
+        "created_at": "2026-12-22T02:08:21.680544+06:00",
+        "posted": false,
+        "provider_used": "gemini_lite"
+      },
+      "layout_key": "C1",
+      "chat_id": 8789122019,
+      "message_id": 1100,
+      "photo_credit": {
+        "source": "unsplash",
+        "id": "YmShwj8MN7s",
+        "photographer": "Jakob Owens",
+        "source_url": "https://unsplash.com/photos/black-apple-imac-besides-white-apple-magic-mouse-and-keyboard-YmShwj8MN7s",
+        "license_note": "Unsplash License - free for commercial use. Attribution required: \"Photo by Jakob Owens on Unsplash\" (unsplash.com/license)."
+      }
     }
   },
   "pending_topics": {},
