@@ -1,8 +1,8 @@
 {
   "last_update_id": 941981151,
   "pillar_index": {
-    "personal": 2,
-    "company": 1
+    "personal": 0,
+    "company": 3
   },
   "pending_posts": {
     "289a845216": {
@@ -7909,12 +7909,136 @@
         "source_url": "https://unsplash.com/photos/black-apple-imac-besides-white-apple-magic-mouse-and-keyboard-YmShwj8MN7s",
         "license_note": "Unsplash License - free for commercial use. Attribution required: \"Photo by Jakob Owens on Unsplash\" (unsplash.com/license)."
       }
+    },
+    "c3a619530a": {
+      "entry": {
+        "id": "c3a619530a",
+        "mode": "personal",
+        "platform": "LinkedIn - Personal",
+        "pillar": "strategy",
+        "hook": "Turn your daily customer support questions into content topics.",
+        "photocard_text": "Use frequent customer questions to guide your weekly content strategy.",
+        "caption": "Your best social media content strategy is already hiding inside your customer support inbox. Whenever a customer asks a recurring question about your pricing, implementation, or product use cases, you have found your next post topic. At HelloFides, we build content calendars directly from real customer objections and inquiries gathered by sales and support teams. When you answer common questions publicly, you remove friction for prospective buyers who are quietly evaluating your brand. This approach ensures your content remains practical, grounded in reality, and immediately useful to your target market. Stop guessing what to post and start documenting the exact answers your team repeats every single day. Let's discuss how to map your support inquiries into high-converting posts.",
+        "hashtags": [
+          "#CustomerSuccess",
+          "#ContentStrategy",
+          "#InboundMarketing",
+          "#SmallBusinessTips"
+        ],
+        "source": "",
+        "photo_query": "notebook open pen wooden table",
+        "created_at": "2026-12-22T02:07:51.763809+06:00",
+        "posted": false,
+        "provider_used": "gemini_lite"
+      },
+      "layout_key": "L3",
+      "chat_id": 8789122019,
+      "message_id": 1104,
+      "photo_credit": {
+        "source": "unsplash",
+        "id": "iiaUVel-cJE",
+        "photographer": "Kelly Sikkema",
+        "source_url": "https://unsplash.com/photos/white-spiral-notebook-beside-orange-pen-iiaUVel-cJE",
+        "license_note": "Unsplash License - free for commercial use. Attribution required: \"Photo by Kelly Sikkema on Unsplash\" (unsplash.com/license)."
+      }
+    },
+    "9b8245ea82": {
+      "entry": {
+        "id": "9b8245ea82",
+        "mode": "company",
+        "platform": "Facebook - HelloFides",
+        "pillar": "howto",
+        "hook": "Audit your competitor profiles in under fifteen minutes.",
+        "photocard_text": "Find content gaps by reviewing top competitor top-performing posts.",
+        "caption": "Uncovering fresh content ideas is easier when you analyze what is already working in your industry. Spend fifteen minutes reviewing your top three competitors' profiles, filtering by their most-liked or saved posts. Look for questions their followers ask in the comments that remain unanswered, then turn those topics into your next series of posts. If you prefer to hand off competitor research and content planning entirely, HelloFides can step in. Message our page or visit hellofides.com to get started.",
+        "hashtags": [
+          "#CompetitorAnalysis",
+          "#ContentStrategy"
+        ],
+        "source": "",
+        "photo_query": "laptop screen analytics graphs workspace",
+        "created_at": "2026-12-22T02:08:21.680544+06:00",
+        "posted": false,
+        "provider_used": "gemini_lite"
+      },
+      "layout_key": "C2",
+      "chat_id": 8789122019,
+      "message_id": 1108,
+      "photo_credit": {
+        "source": "unsplash",
+        "id": "-nJ9k6iU6_g",
+        "photographer": "Jakub Żerdzicki",
+        "source_url": "https://unsplash.com/photos/a-laptop-computer-sitting-on-top-of-a-desk--nJ9k6iU6_g",
+        "license_note": "Unsplash License - free for commercial use. Attribution required: \"Photo by Jakub Żerdzicki on Unsplash\" (unsplash.com/license)."
+      }
+    },
+    "2697ddd2e7": {
+      "entry": {
+        "id": "2697ddd2e7",
+        "mode": "personal",
+        "platform": "LinkedIn - Personal",
+        "pillar": "stats",
+        "hook": "Social networks are rapidly replacing traditional search engine queries.",
+        "photocard_text": "Consumers increasingly use social platforms as their primary search engines.",
+        "caption": "Search behavior is undergoing a massive shift away from traditional web browsers toward social apps. According to a 2023 Sprout Social Index report, a significant portion of consumers now turn to social media platforms first when researching local businesses, products, and brands. Users want authentic, peer-driven reviews and video demonstrations rather than static web pages filled with search engine optimization jargon. If your brand profiles lack clear keywords in your bios and captions, you are invisible to this growing segment of searchers. Optimize your social profiles like you would optimize a website landing page. Ensure your name, bio, and pinned posts clearly state what you do and who you serve. Send a message to review your profile search optimization.",
+        "hashtags": [
+          "#SocialSearch",
+          "#SEO",
+          "#DigitalStrategy",
+          "#MarketingTrends"
+        ],
+        "source": "Sprout Social, 2023",
+        "photo_query": "modern laptop keyboard desk workspace",
+        "created_at": "2026-12-22T02:07:51.763809+06:00",
+        "posted": false,
+        "provider_used": "gemini_lite"
+      },
+      "layout_key": "L3",
+      "chat_id": 8789122019,
+      "message_id": 1112,
+      "photo_credit": {
+        "source": "unsplash",
+        "id": "JpaUn_w5D0o",
+        "photographer": "Jakub Żerdzicki",
+        "source_url": "https://unsplash.com/photos/open-laptop-with-blank-screen-on-a-desk-JpaUn_w5D0o",
+        "license_note": "Unsplash License - free for commercial use. Attribution required: \"Photo by Jakub Żerdzicki on Unsplash\" (unsplash.com/license)."
+      }
+    },
+    "a488466be1": {
+      "entry": {
+        "id": "a488466be1",
+        "mode": "company",
+        "platform": "Facebook - HelloFides",
+        "pillar": "lesson",
+        "hook": "Relying on vanity metrics can misguide your marketing budget.",
+        "photocard_text": "Prioritize conversion metrics over follower counts for real business growth.",
+        "caption": "We found out early on that chasing high follower counts and viral views does not automatically translate to a healthier bottom line. Focusing instead on community trust, website clicks, and direct inquiries changed everything for our pipeline. Quality audience members who convert matter far more than passive scrollers. If you want social media that actually drives measurable business results, HelloFides can help. Send us a message or visit hellofides.com to explore our services.",
+        "hashtags": [
+          "#BusinessMetrics",
+          "#MarketingROI"
+        ],
+        "source": "",
+        "photo_query": "calculator financial reports desk overhead",
+        "created_at": "2026-12-22T02:08:21.680544+06:00",
+        "posted": false,
+        "provider_used": "gemini_lite"
+      },
+      "layout_key": "C1",
+      "chat_id": 8789122019,
+      "message_id": 1116,
+      "photo_credit": {
+        "source": "pixabay",
+        "id": "1044173",
+        "photographer": "stevepb",
+        "source_url": "https://pixabay.com/photos/calculator-calculation-insurance-1044173/",
+        "license_note": "Pixabay Content License - free for commercial use, no attribution legally required (pixabay.com/service/license-summary)."
+      }
     }
   },
   "pending_topics": {},
   "bank_index": {
-    "personal": 4,
-    "company": 10
+    "personal": 14,
+    "company": 5
   },
   "last_failure_notice_date": null
 }
