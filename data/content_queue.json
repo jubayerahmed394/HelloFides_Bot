@@ -1,42 +1,6 @@
 {
   "company": [
     {
-      "id": "fad742a1b8",
-      "mode": "company",
-      "platform": "Facebook - HelloFides",
-      "pillar": "strategy",
-      "hook": "Batch your content creation to protect your valuable time.",
-      "photocard_text": "Dedicate specific days to creation so you stay consistent effortlessly.",
-      "caption": "Trying to dream up daily social media posts on the fly leads to creative fatigue and inconsistent publishing. Implementing a batch-creation strategy allows you to produce a month of content in just a few focused hours. This leaves your mind clear to run your core business operations. If you want to completely eliminate the weekly content scramble, HelloFides offers end-to-end social media management for growing brands. Reach out to our inbox or visit hellofides.com to learn more.",
-      "hashtags": [
-        "#ProductivityTips",
-        "#ContentPlanning"
-      ],
-      "source": "",
-      "photo_query": "organized desk notebook coffee mug",
-      "created_at": "2026-12-22T02:08:21.680544+06:00",
-      "posted": false,
-      "provider_used": "gemini_lite"
-    },
-    {
-      "id": "e9aff48b7e",
-      "mode": "company",
-      "platform": "Facebook - HelloFides",
-      "pillar": "strategy",
-      "hook": "Your best customers already told you what to post.",
-      "photocard_text": "The questions your customers ask most in person or by message are your next ten post ideas. You don't need to guess.",
-      "caption": "A lot of businesses struggle with what to post, when the actual answer is usually sitting in their own messages and in-person conversations. The questions customers ask most often - about pricing, process, how something works, how long something takes - are exactly the content ideas worth turning into posts, because if one customer asked, others are wondering the same thing and never asked at all. We often start new client work by simply asking the team: what do customers ask you the most? That one question usually produces a month's worth of content ideas without needing to invent anything, because it's already proven to be something real people want to know. If you're stuck on what to post next, check your own inbox and your own counter conversations first.",
-      "hashtags": [
-        "#ContentIdeas",
-        "#SmallBusiness"
-      ],
-      "source": "",
-      "photo_query": "shop owner talking customer counter",
-      "created_at": "2026-12-26T22:49:03.995617+06:00",
-      "posted": false,
-      "provider_used": "local_bank"
-    },
-    {
       "id": "528573b105",
       "mode": "company",
       "platform": "Facebook - HelloFides",
@@ -200,46 +164,6 @@
     }
   ],
   "personal": [
-    {
-      "id": "875e588356",
-      "mode": "personal",
-      "platform": "LinkedIn - Personal",
-      "pillar": "howto",
-      "hook": "A simple way to tell if your hook actually works.",
-      "photocard_text": "Read only your first line out loud. If it doesn't make you want the next sentence, rewrite it before anything else.",
-      "caption": "Every post lives or dies in its first line, and most people write that line last, almost as an afterthought, after they've already written the body. I do the opposite now, and I tell every client to do the same: write the hook first, read it out loud by itself, and ask honestly whether it would make you stop scrolling if you saw it from a stranger's page. If the answer is no, don't touch the rest of the post yet - fix the hook first, because no amount of good content underneath a weak opening line will get read. A good hook usually does one of a few things: it names a specific, relatable problem, it makes a claim worth questioning, or it promises something concrete and useful in plain language. What it should never do is open with throat-clearing like \"in today's digital age\" or a generic greeting, because that's exactly where attention drops off fastest. Spend eighty percent of your editing time on the first line and the rest of the post gets dramatically easier to finish well.",
-      "hashtags": [
-        "#CopywritingTips",
-        "#ContentCreation",
-        "#SocialMediaTips",
-        "#HelloFides"
-      ],
-      "source": "",
-      "photo_query": "person typing laptop notebook desk",
-      "created_at": "2026-12-26T22:48:20.022471+06:00",
-      "posted": false,
-      "provider_used": "local_bank"
-    },
-    {
-      "id": "339136b492",
-      "mode": "personal",
-      "platform": "LinkedIn - Personal",
-      "pillar": "howto",
-      "hook": "The simplest fix for a page that feels inconsistent.",
-      "photocard_text": "Write down your 3 non-negotiables before your next post: tone, colors, and the one thing you never say. Check every post against them.",
-      "caption": "A lot of \"our page doesn't feel like us\" problems aren't creative problems, they're documentation problems - nobody ever wrote down what \"us\" actually means in concrete terms. The fastest fix I use with clients is a one-page brand check: three or four non-negotiables, written in plain language, that every single post has to pass before it goes out. That might be a tone rule (\"friendly, never salesy\"), a visual rule (\"always use our two brand colors, never stock photo people\"), and a content rule (\"we never post without a clear takeaway for the reader\"). It sounds almost too simple to matter, but having it written down turns a vague feeling of inconsistency into a two-minute checklist anyone on the team can run before hitting publish, including a social media manager who joined last month and never sat through the original branding conversation. If your page feels off but you can't say exactly why, that's usually the sign the rules only exist in someone's head instead of on paper.",
-      "hashtags": [
-        "#BrandConsistency",
-        "#SocialMediaTips",
-        "#SmallBusinessMarketing",
-        "#HelloFides"
-      ],
-      "source": "",
-      "photo_query": "brand guideline notebook color swatches desk",
-      "created_at": "2026-12-26T22:48:20.022471+06:00",
-      "posted": false,
-      "provider_used": "local_bank"
-    },
     {
       "id": "7057f3f07c",
       "mode": "personal",
