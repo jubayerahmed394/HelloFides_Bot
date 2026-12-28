@@ -1,42 +1,6 @@
 {
   "company": [
     {
-      "id": "528573b105",
-      "mode": "company",
-      "platform": "Facebook - HelloFides",
-      "pillar": "howto",
-      "hook": "A quick way to make your product photos look better for free.",
-      "photocard_text": "Shoot near a window in natural light and use a plain background. Lighting and clutter matter more than the camera.",
-      "caption": "Good product photos don't require expensive equipment, they mostly require good light and a clean background, both of which cost nothing. Shooting near a window during daylight hours, rather than relying on indoor lighting, usually produces a noticeably sharper, more natural-looking photo on almost any phone camera. Clearing visible clutter out of the background matters just as much, because a busy background competes with the product for attention instead of letting it stand out. These two small habits - good natural light, plain background - fix the majority of amateur-looking product photos we see, long before anyone needs to think about buying new equipment. Try it with your next product photo and compare it to your usual setup. We're glad to share a few more quick tips if you'd like.",
-      "hashtags": [
-        "#MarketingTips",
-        "#SmallBusiness"
-      ],
-      "source": "",
-      "photo_query": "product photography window light setup",
-      "created_at": "2026-12-26T22:49:03.995617+06:00",
-      "posted": false,
-      "provider_used": "local_bank"
-    },
-    {
-      "id": "93c9431475",
-      "mode": "company",
-      "platform": "Facebook - HelloFides",
-      "pillar": "howto",
-      "hook": "How to respond to a message faster without hiring anyone.",
-      "photocard_text": "Save your 5 most common replies as templates. A quick personal edit beats typing the same answer from scratch every time.",
-      "caption": "Response time matters a lot to potential customers deciding between a few options, but typing a fresh, thoughtful reply to the same common question for the tenth time that week is a drain nobody enjoys. A simple fix is saving templates for the five or six questions that come up most - pricing, hours, availability, how to book - written once, carefully, and then personalized with a quick edit each time they're used instead of retyped from scratch. It keeps replies fast without making them feel robotic, as long as the personal touch at the start or end stays genuine. This alone can meaningfully cut response time without adding any extra staff or tools. If you'd like help drafting your first set of templates, we're happy to assist.",
-      "hashtags": [
-        "#CustomerService",
-        "#SmallBusiness"
-      ],
-      "source": "",
-      "photo_query": "phone messaging app reply screen",
-      "created_at": "2026-12-26T22:49:03.995617+06:00",
-      "posted": false,
-      "provider_used": "local_bank"
-    },
-    {
       "id": "df95f0a36d",
       "mode": "company",
       "platform": "Facebook - HelloFides",
@@ -164,46 +128,6 @@
     }
   ],
   "personal": [
-    {
-      "id": "7057f3f07c",
-      "mode": "personal",
-      "platform": "LinkedIn - Personal",
-      "pillar": "lesson",
-      "hook": "A client once asked me to post more. I said no.",
-      "photocard_text": "More posts isn't always the right answer. Sometimes the honest advice is to slow down and fix the message first.",
-      "caption": "Early on I would have said yes to almost anything a client asked for, because saying no felt like risking the relationship. One client wanted to double posting frequency to \"fix\" flat engagement. I looked at the numbers first and the problem wasn't frequency, it was that the posts weren't saying anything a follower actually cared about - doubling a weak message just means twice as much of it gets ignored. I said so directly, laid out what I was seeing, and proposed we fix the message before touching the schedule. It was an uncomfortable conversation to start, but it was the right one, and it's a pattern I now watch for constantly: when a client asks for more volume, the real question is always whether the existing content earns more attention first. Agencies that just say yes to every request aren't being helpful, they're avoiding a harder conversation. The lesson I keep relearning is that giving honest, sometimes unwelcome advice early is what actually earns trust, not agreeing with everything a client suggests.",
-      "hashtags": [
-        "#LessonsLearned",
-        "#SocialMediaManagement",
-        "#ClientRelationships",
-        "#HelloFides"
-      ],
-      "source": "",
-      "photo_query": "two people discussing notes meeting table",
-      "created_at": "2026-12-26T22:48:20.022471+06:00",
-      "posted": false,
-      "provider_used": "local_bank"
-    },
-    {
-      "id": "8eead90aea",
-      "mode": "personal",
-      "platform": "LinkedIn - Personal",
-      "pillar": "lesson",
-      "hook": "I used to chase every new platform. I stopped.",
-      "photocard_text": "Being everywhere with a weak presence loses to being consistently good on two platforms that actually fit your audience.",
-      "caption": "There was a stretch where I felt pressure to have a presence on every platform the moment it started trending, because it felt irresponsible not to, like I was leaving growth on the table. What actually happened was predictable: thin, inconsistent content spread across too many places, none of it good enough to build real momentum anywhere. The turning point was picking two platforms where the actual audience for a given business already spends time, committing to doing those two well, and deliberately ignoring the rest for now. Engagement and inquiries both improved once the effort stopped being spread so thin. The lesson wasn't \"never try new platforms,\" it was that presence without depth doesn't build trust with anyone, it just produces more surface area to look inconsistent on. Now, before adding any new platform for a client, I ask whether we can genuinely sustain a second strong channel, not whether the platform is popular. Depth beats breadth almost every time in social media.",
-      "hashtags": [
-        "#SocialMediaManagement",
-        "#MarketingLessons",
-        "#SmallBusinessMarketing",
-        "#HelloFides"
-      ],
-      "source": "",
-      "photo_query": "multiple phone app icons screen",
-      "created_at": "2026-12-26T22:48:20.022471+06:00",
-      "posted": false,
-      "provider_used": "local_bank"
-    },
     {
       "id": "3f3a593de9",
       "mode": "personal",
