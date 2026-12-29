@@ -8281,6 +8281,130 @@
         "source_url": "https://unsplash.com/photos/a-close-up-of-a-cell-phone-with-a-keyboard-qbwGUYHiYnI",
         "license_note": "Unsplash License - free for commercial use. Attribution required: \"Photo by Samuel Angor on Unsplash\" (unsplash.com/license)."
       }
+    },
+    "3f3a593de9": {
+      "entry": {
+        "id": "3f3a593de9",
+        "mode": "personal",
+        "platform": "LinkedIn - Personal",
+        "pillar": "lesson",
+        "hook": "The post I almost didn't publish got the best response.",
+        "photocard_text": "The polished, safe post I was proud of got ignored. The honest, slightly messy one about a real mistake got shared.",
+        "caption": "I had a post ready that was polished, on-brand, and said exactly nothing risky - the kind of post that's easy to approve and easy to scroll past. At the last minute I swapped it for something rougher: a short, honest note about a mistake made early in managing a client's page and what changed afterward. I almost didn't post it because it felt less \"professional\" than the planned content. It ended up getting far more genuine engagement than almost anything else that month, because it read like a person talking instead of a brand performing. The lesson stuck with me: audiences can tell the difference between content that's trying to look impressive and content that's actually trying to be useful or honest, and they respond to the second kind even when it's less polished. I still plan posts carefully, but I leave room now for the slightly riskier, more human version of an idea instead of always defaulting to the safest draft.",
+        "hashtags": [
+          "#MarketingLessons",
+          "#Authenticity",
+          "#SocialMediaManagement",
+          "#HelloFides"
+        ],
+        "source": "",
+        "photo_query": "handwritten notes crossed out draft paper",
+        "created_at": "2026-12-26T22:48:20.022471+06:00",
+        "posted": false,
+        "provider_used": "local_bank"
+      },
+      "layout_key": "L1",
+      "chat_id": 8789122019,
+      "message_id": 1152,
+      "photo_credit": {
+        "source": "unsplash",
+        "id": "QF-ILRbBfSM",
+        "photographer": "Ethan Rougon",
+        "source_url": "https://unsplash.com/photos/black-pen-on-white-graphing-paper-QF-ILRbBfSM",
+        "license_note": "Unsplash License - free for commercial use. Attribution required: \"Photo by Ethan Rougon on Unsplash\" (unsplash.com/license)."
+      }
+    },
+    "df95f0a36d": {
+      "entry": {
+        "id": "df95f0a36d",
+        "mode": "company",
+        "platform": "Facebook - HelloFides",
+        "pillar": "lesson",
+        "hook": "We once over-explained a simple offer and it backfired.",
+        "photocard_text": "A long, detailed offer post got fewer messages than a short, plain one the next week. Simplicity won by a clear margin.",
+        "caption": "For one client we wrote a detailed offer post explaining every term and option, assuming more information would make people more comfortable acting. It got noticeably fewer messages than a much shorter, plainer post the following week that stated the key benefit and the next step in two sentences. Too much detail upfront can read as complicated rather than thorough, and complicated is exactly what stops someone from messaging in the moment. Now we keep the offer post simple and save details for the conversation that follows, where an interested person is happy to ask. If your offers get read but not acted on, length might be why.",
+        "hashtags": [
+          "#MarketingLessons",
+          "#SmallBusiness"
+        ],
+        "source": "",
+        "photo_query": "simple offer sign shop window",
+        "created_at": "2026-12-26T22:49:03.995617+06:00",
+        "posted": false,
+        "provider_used": "local_bank"
+      },
+      "layout_key": "C3",
+      "chat_id": 8789122019,
+      "message_id": 1156,
+      "photo_credit": {
+        "source": "unsplash",
+        "id": "tvJOR05xJ0o",
+        "photographer": "Pietro De Grandi",
+        "source_url": "https://unsplash.com/photos/brown-wooden-porch-swing-outside-establishment-tvJOR05xJ0o",
+        "license_note": "Unsplash License - free for commercial use. Attribution required: \"Photo by Pietro De Grandi on Unsplash\" (unsplash.com/license)."
+      }
+    },
+    "4f8fcbac14": {
+      "entry": {
+        "id": "4f8fcbac14",
+        "mode": "personal",
+        "platform": "LinkedIn - Personal",
+        "pillar": "strategy",
+        "hook": "Stop writing captions before you know who they're for.",
+        "photocard_text": "One paragraph on your actual audience - their worry, their habit, their platform - will sharpen every caption you write after it.",
+        "caption": "Caption writing gets dramatically easier the moment you stop trying to write for \"everyone who might see this\" and start writing for one specific kind of person. I ask every client to write a short, plain paragraph describing that one person: what they're worried about, what platform habit they already have, what would make them trust a business like this one. It's not a formal persona document, just a page's worth of honesty about who actually buys from them. Once that exists, caption writing stops being a guessing game, because every line can be checked against a real question: would this specific person care about this sentence. Posts written this way tend to read more direct and less generic, because they're not trying to please a vague audience of nobody in particular. If your captions feel bland even though you're working hard on them, the issue usually isn't your writing skill, it's that you're writing toward an audience you haven't actually defined yet.",
+        "hashtags": [
+          "#SocialMediaStrategy",
+          "#TargetAudience",
+          "#ContentMarketing",
+          "#HelloFides"
+        ],
+        "source": "",
+        "photo_query": "customer persona notes whiteboard sketch",
+        "created_at": "2026-12-26T22:48:20.022471+06:00",
+        "posted": false,
+        "provider_used": "local_bank"
+      },
+      "layout_key": "L3",
+      "chat_id": 8789122019,
+      "message_id": 1160,
+      "photo_credit": {
+        "source": "unsplash",
+        "id": "EQ_VS-4Gskk",
+        "photographer": "Walls.io",
+        "source_url": "https://unsplash.com/photos/a-woman-writing-on-a-white-board-with-marker-EQ_VS-4Gskk",
+        "license_note": "Unsplash License - free for commercial use. Attribution required: \"Photo by Walls.io on Unsplash\" (unsplash.com/license)."
+      }
+    },
+    "47031a1a2e": {
+      "entry": {
+        "id": "47031a1a2e",
+        "mode": "company",
+        "platform": "Facebook - HelloFides",
+        "pillar": "lesson",
+        "hook": "A quiet month taught us to look past the obvious reason.",
+        "photocard_text": "The content was fine. The real cause of a slow month turned out to be posting times nobody had checked in a year.",
+        "caption": "One client had a noticeably quiet month and the first instinct was to blame the content itself. Before rewriting anything, we checked posting times against when the audience was actually online, which hadn't been reviewed in close to a year, and found a mismatch that had likely been working against every post that whole time. Adjusting the schedule alone, with no change to the content, visibly improved results the following weeks. The lesson was to check the boring, structural things - timing, frequency, settings - before assuming the content is the problem. We check this for every client regularly now, not only when something looks wrong.",
+        "hashtags": [
+          "#SocialMediaManagement",
+          "#SmallBusiness"
+        ],
+        "source": "",
+        "photo_query": "clock schedule calendar office desk",
+        "created_at": "2026-12-26T22:49:03.995617+06:00",
+        "posted": false,
+        "provider_used": "local_bank"
+      },
+      "layout_key": "C2",
+      "chat_id": 8789122019,
+      "message_id": 1164,
+      "photo_credit": {
+        "source": "unsplash",
+        "id": "IuXRooGHx9U",
+        "photographer": "Markus Spiske",
+        "source_url": "https://unsplash.com/photos/black-laptop-computer-showing-95907-IuXRooGHx9U",
+        "license_note": "Unsplash License - free for commercial use. Attribution required: \"Photo by Markus Spiske on Unsplash\" (unsplash.com/license)."
+      }
     }
   },
   "pending_topics": {},
