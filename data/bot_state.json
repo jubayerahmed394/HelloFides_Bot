@@ -1,8 +1,8 @@
 {
   "last_update_id": 941981151,
   "pillar_index": {
-    "personal": 0,
-    "company": 3
+    "personal": 2,
+    "company": 1
   },
   "pending_posts": {
     "289a845216": {
@@ -8528,6 +8528,130 @@
         "photographer": "Swello",
         "source_url": "https://unsplash.com/photos/laptop-with-calendar-on-table-SIpDDwK9wiY",
         "license_note": "Unsplash License - free for commercial use. Attribution required: \"Photo by Swello on Unsplash\" (unsplash.com/license)."
+      }
+    },
+    "79a5c2e84c": {
+      "entry": {
+        "id": "79a5c2e84c",
+        "mode": "personal",
+        "platform": "LinkedIn - Personal",
+        "pillar": "howto",
+        "hook": "A quick way to find out why a post underperformed.",
+        "photocard_text": "Check the first three seconds of watch time or the hook line before blaming the topic. The idea usually isn't the problem.",
+        "caption": "When a post underperforms, the instinct is often to blame the topic - \"I guess people don't care about this\" - and move on to something else entirely. Before accepting that, I always check the entry point first: for video, the first three seconds of retention; for a static post, whether the hook line actually earns a second of attention. More often than I expected starting out, the topic was fine and the entry point was the actual problem - a slow opening shot, a vague first sentence, a caption that buried the interesting part two lines down. Fixing the entry point and trying a close variation of the same topic again frequently performs much better than the original attempt did. Topics deserve more than one try before you write them off, as long as each retry actually changes the opening instead of repeating the same weak entry point with different words around it.",
+        "hashtags": [
+          "#SocialMediaTips",
+          "#ContentPerformance",
+          "#MarketingTips",
+          "#HelloFides"
+        ],
+        "source": "",
+        "photo_query": "analytics chart phone screen hand",
+        "created_at": "2026-12-26T22:48:20.022471+06:00",
+        "posted": false,
+        "provider_used": "local_bank"
+      },
+      "layout_key": "L3",
+      "chat_id": 8789122019,
+      "message_id": 1184,
+      "photo_credit": {
+        "source": "unsplash",
+        "id": "-2vcy9sRr0U",
+        "photographer": "Robert Penaloza",
+        "source_url": "https://unsplash.com/photos/hand-holding-phone-with-compass-app-in-desert--2vcy9sRr0U",
+        "license_note": "Unsplash License - free for commercial use. Attribution required: \"Photo by Robert Penaloza on Unsplash\" (unsplash.com/license)."
+      }
+    },
+    "e92ee838de": {
+      "entry": {
+        "id": "e92ee838de",
+        "mode": "company",
+        "platform": "Facebook - HelloFides",
+        "pillar": "strategy",
+        "hook": "Followers are not the same thing as customers.",
+        "photocard_text": "A smaller, engaged audience that trusts the Page is worth more than a larger one that scrolls past every post.",
+        "caption": "It's easy to treat follower count as the main scoreboard, but a large, passive following that never engages or buys isn't actually doing much for a business. A smaller audience that reads the captions, asks questions in the comments, and remembers the Page when they need the service is far more valuable, even if the number looks less impressive. We'd rather help a Page build that kind of trust than chase follower counts that don't translate into real interest. If your numbers look fine but inquiries don't match, that gap is usually worth investigating. Reach out and we'll take a look together.",
+        "hashtags": [
+          "#DigitalMarketing",
+          "#SmallBusiness"
+        ],
+        "source": "",
+        "photo_query": "people looking at phone cafe table",
+        "created_at": "2026-12-26T22:49:03.995617+06:00",
+        "posted": false,
+        "provider_used": "local_bank"
+      },
+      "layout_key": "C1",
+      "chat_id": 8789122019,
+      "message_id": 1188,
+      "photo_credit": {
+        "source": "unsplash",
+        "id": "QDRV-m12_9U",
+        "photographer": "Maxim Tolchinskiy",
+        "source_url": "https://unsplash.com/photos/people-wrapped-in-blanket-on-patio-QDRV-m12_9U",
+        "license_note": "Unsplash License - free for commercial use. Attribution required: \"Photo by Maxim Tolchinskiy on Unsplash\" (unsplash.com/license)."
+      }
+    },
+    "4d7af78fa8": {
+      "entry": {
+        "id": "4d7af78fa8",
+        "mode": "personal",
+        "platform": "LinkedIn - Personal",
+        "pillar": "lesson",
+        "hook": "I once ignored a quiet platform. That was a mistake.",
+        "photocard_text": "The platform with the smallest audience was where the most qualified leads were actually asking questions. Size isn't the same as relevance.",
+        "caption": "Early in managing a mix of accounts for one client, I put most of the effort into the platform with the biggest follower count and treated a smaller, quieter platform as an afterthought - occasional reposts, nothing original. It turned out that quieter platform, despite the much smaller audience, was where the most specific, purchase-ready questions were actually being asked in comments and messages, because the people there were further along in deciding to buy, not just browsing. I had been measuring importance by audience size instead of by audience intent, and it cost real inquiries for longer than it should have. Once I started treating that smaller platform as a priority instead of an afterthought - original content, faster replies - the inquiry volume from it noticeably picked up. The lesson was straightforward in hindsight: a smaller, more intentional audience can matter more than a bigger, more passive one, and it's worth checking where your real conversations are happening, not just where your biggest number lives.",
+        "hashtags": [
+          "#LessonsLearned",
+          "#SocialMediaStrategy",
+          "#MarketingLessons",
+          "#HelloFides"
+        ],
+        "source": "",
+        "photo_query": "small business owner desk laptop hands",
+        "created_at": "2026-12-26T22:48:20.022471+06:00",
+        "posted": false,
+        "provider_used": "local_bank"
+      },
+      "layout_key": "L2",
+      "chat_id": 8789122019,
+      "message_id": 1192,
+      "photo_credit": {
+        "source": "unsplash",
+        "id": "0QvTyp0gH3A",
+        "photographer": "LinkedIn Sales Solutions",
+        "source_url": "https://unsplash.com/photos/person-typing-on-macbook-pro-on-brown-wooden-table-during-daytime-photo-0QvTyp0gH3A",
+        "license_note": "Unsplash License - free for commercial use. Attribution required: \"Photo by LinkedIn Sales Solutions on Unsplash\" (unsplash.com/license)."
+      }
+    },
+    "b3111d5a7f": {
+      "entry": {
+        "id": "b3111d5a7f",
+        "mode": "company",
+        "platform": "Facebook - HelloFides",
+        "pillar": "howto",
+        "hook": "A simple way to make your offers feel less pushy.",
+        "photocard_text": "Explain the problem the offer solves before mentioning the discount. People respond to the problem, not the percentage off.",
+        "caption": "Offers that lead straight with a discount percentage often get scrolled past, because the audience hasn't been reminded yet why they'd want the thing being discounted in the first place. A small change that consistently works better: open by naming the specific problem or moment the offer solves, then introduce the discount as the easy next step once that problem feels real to the reader. It reads less like a generic sale blast and more like a helpful nudge at the right moment. The offer itself doesn't need to change, just the order you present it in. If your promotions aren't converting the way you'd expect, this is one of the first things worth testing. Message us if you want a hand rewriting your next one.",
+        "hashtags": [
+          "#MarketingTips",
+          "#SmallBusiness"
+        ],
+        "source": "",
+        "photo_query": "price tag discount sign shop display",
+        "created_at": "2026-12-26T22:49:03.995617+06:00",
+        "posted": false,
+        "provider_used": "local_bank"
+      },
+      "layout_key": "C2",
+      "chat_id": 8789122019,
+      "message_id": 1196,
+      "photo_credit": {
+        "source": "unsplash",
+        "id": "Wt33T42JNCM",
+        "photographer": "Tamanna Rumee",
+        "source_url": "https://unsplash.com/photos/text-Wt33T42JNCM",
+        "license_note": "Unsplash License - free for commercial use. Attribution required: \"Photo by Tamanna Rumee on Unsplash\" (unsplash.com/license)."
       }
     }
   },

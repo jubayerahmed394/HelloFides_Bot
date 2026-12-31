@@ -1,42 +1,6 @@
 {
   "company": [
     {
-      "id": "e92ee838de",
-      "mode": "company",
-      "platform": "Facebook - HelloFides",
-      "pillar": "strategy",
-      "hook": "Followers are not the same thing as customers.",
-      "photocard_text": "A smaller, engaged audience that trusts the Page is worth more than a larger one that scrolls past every post.",
-      "caption": "It's easy to treat follower count as the main scoreboard, but a large, passive following that never engages or buys isn't actually doing much for a business. A smaller audience that reads the captions, asks questions in the comments, and remembers the Page when they need the service is far more valuable, even if the number looks less impressive. We'd rather help a Page build that kind of trust than chase follower counts that don't translate into real interest. If your numbers look fine but inquiries don't match, that gap is usually worth investigating. Reach out and we'll take a look together.",
-      "hashtags": [
-        "#DigitalMarketing",
-        "#SmallBusiness"
-      ],
-      "source": "",
-      "photo_query": "people looking at phone cafe table",
-      "created_at": "2026-12-26T22:49:03.995617+06:00",
-      "posted": false,
-      "provider_used": "local_bank"
-    },
-    {
-      "id": "b3111d5a7f",
-      "mode": "company",
-      "platform": "Facebook - HelloFides",
-      "pillar": "howto",
-      "hook": "A simple way to make your offers feel less pushy.",
-      "photocard_text": "Explain the problem the offer solves before mentioning the discount. People respond to the problem, not the percentage off.",
-      "caption": "Offers that lead straight with a discount percentage often get scrolled past, because the audience hasn't been reminded yet why they'd want the thing being discounted in the first place. A small change that consistently works better: open by naming the specific problem or moment the offer solves, then introduce the discount as the easy next step once that problem feels real to the reader. It reads less like a generic sale blast and more like a helpful nudge at the right moment. The offer itself doesn't need to change, just the order you present it in. If your promotions aren't converting the way you'd expect, this is one of the first things worth testing. Message us if you want a hand rewriting your next one.",
-      "hashtags": [
-        "#MarketingTips",
-        "#SmallBusiness"
-      ],
-      "source": "",
-      "photo_query": "price tag discount sign shop display",
-      "created_at": "2026-12-26T22:49:03.995617+06:00",
-      "posted": false,
-      "provider_used": "local_bank"
-    },
-    {
       "id": "f1ef4cbd7c",
       "mode": "company",
       "platform": "Facebook - HelloFides",
@@ -53,52 +17,392 @@
       "created_at": "2026-12-26T22:49:03.995617+06:00",
       "posted": false,
       "provider_used": "local_bank"
+    },
+    {
+      "id": "31588b139f",
+      "mode": "company",
+      "platform": "Facebook - HelloFides",
+      "pillar": "lesson",
+      "hook": "Jumping on every trend diluted our client's core brand identity.",
+      "photocard_text": "Trends drive short-term views. Consistent brand positioning builds long-term customers. Focus on content that actually reflects what your business sells.",
+      "caption": "Early on, we watched a boutique fitness studio jump on every viral audio clip. Reach spiked, but trial memberships plummeted. New visitors were confused about what the studio actually offered. When we pivoted back to showcasing real workouts, instructor tips, and member transformations, inquiries rebounded quickly. Viral reach means nothing if it attracts people who will never buy from you. If you need a grounded team to manage your brand's social presence intentionally, send us a message or visit hellofides.com.",
+      "hashtags": [
+        "#SocialMediaStrategy",
+        "#SmallBusinessTips"
+      ],
+      "source": "",
+      "photo_query": "minimalist fitness studio interior sunlight",
+      "created_at": "2027-01-01T00:32:39.386080+06:00",
+      "posted": false,
+      "provider_used": "gemini_primary"
+    },
+    {
+      "id": "a356b2ca8d",
+      "mode": "company",
+      "platform": "Facebook - HelloFides",
+      "pillar": "strategy",
+      "hook": "Turn your support tickets into your highest-converting social content.",
+      "photocard_text": "Answer the top five objections your buyers have before they even think to ask them in your DMs.",
+      "caption": "Your customer service inbox is a goldmine for social content. When prospects hesitate, it is usually over shipping times, sizing, or onboarding steps. Instead of waiting for them to bounce, address those exact questions directly in your feed. A local service business or DTC brand can use short carousels to break down pricing structures, guarantees, and process walkthroughs. This removes friction before people reach out. At HelloFides, we build strategic content calendars that turn hesitation into sales. Ready to streamline your social pipeline? Visit hellofides.com today.",
+      "hashtags": [
+        "#ContentMarketing",
+        "#BusinessGrowth"
+      ],
+      "source": "",
+      "photo_query": "hands typing on modern laptop keyboard",
+      "created_at": "2027-01-01T00:32:39.386080+06:00",
+      "posted": false,
+      "provider_used": "gemini_primary"
+    },
+    {
+      "id": "c6926ad4f9",
+      "mode": "company",
+      "platform": "Facebook - HelloFides",
+      "pillar": "stats",
+      "hook": "Most followers want product updates, not endless comedy sketches.",
+      "photocard_text": "68% of consumers follow brands on social media primarily to learn about new products and services.",
+      "caption": "It is tempting to think your social media needs to entertain everyone all the time. But according to the Sprout Social Index (2023), 68% of consumers follow brand profiles specifically to discover new products or services. While humor has its place, clarity sells. Your followers want to see how your offerings solve their problems, what features launched recently, and how to place an order. If your social profiles lack clear commercial intent, you are leaving revenue behind. HelloFides manages full-funnel content that sells. Reach out through our inbox to start.",
+      "hashtags": [
+        "#SocialMediaStats",
+        "#MarketingStrategy"
+      ],
+      "source": "Sprout Social Index, 2023",
+      "photo_query": "clean workspace desk notebook tablet coffee",
+      "created_at": "2027-01-01T00:32:39.386080+06:00",
+      "posted": false,
+      "provider_used": "gemini_primary"
+    },
+    {
+      "id": "c4aa5725e4",
+      "mode": "company",
+      "platform": "Facebook - HelloFides",
+      "pillar": "howto",
+      "hook": "Fix your profile bio with this three-line structure.",
+      "photocard_text": "Line 1: Who you help and what problem you solve. Line 2: Proof or specialty. Line 3: One clear call to action.",
+      "caption": "Your social bio functions like the headline on your homepage. When visitors land on your profile, you have seconds to explain why they should stay. Keep it to three straightforward lines. First, state clearly who you serve and the specific outcome you deliver. Second, include social proof or a unique differentiator, like years in business or an industry certification. Third, direct them to a single destination, like a consultation link or newsletter. If you want HelloFides to revamp your social profiles and strategy completely, drop us a direct message today.",
+      "hashtags": [
+        "#SmallBusinessMarketing",
+        "#ProfileOptimization"
+      ],
+      "source": "",
+      "photo_query": "smartphone displaying social profile on desk",
+      "created_at": "2027-01-01T00:32:39.386080+06:00",
+      "posted": false,
+      "provider_used": "gemini_primary"
+    },
+    {
+      "id": "711af48dd4",
+      "mode": "company",
+      "platform": "Facebook - HelloFides",
+      "pillar": "lesson",
+      "hook": "Asking your audience for three things means getting zero.",
+      "photocard_text": "One post, one objective. When you ask people to comment, share, click a link, and subscribe, they do none of them.",
+      "caption": "We once worked with a SaaS startup that wanted every post to do everything. Each caption asked readers to save the post, tag a coworker, visit their website, and book a demo. The result was near-zero interaction. People felt overwhelmed by choices and simply scrolled away. When we streamlined the strategy to give each post exactly one specific objective, engagement and click-through rates climbed steadily. Keep your ask simple and singular. Looking for a team that creates clear, conversion-focused social campaigns? Message our Page or visit hellofides.com.",
+      "hashtags": [
+        "#DigitalMarketing",
+        "#SocialMediaAgency"
+      ],
+      "source": "",
+      "photo_query": "open notebook with pen beside laptop",
+      "created_at": "2027-01-01T00:32:39.386080+06:00",
+      "posted": false,
+      "provider_used": "gemini_primary"
+    },
+    {
+      "id": "d3e58d6ecf",
+      "mode": "company",
+      "platform": "Facebook - HelloFides",
+      "pillar": "strategy",
+      "hook": "Location tags do more than show where you are.",
+      "photocard_text": "Tagging local neighborhoods, partners, and event spots puts your business directly in front of buyers searching nearby.",
+      "caption": "If you run a local brick-and-mortar storefront or service business, your social strategy must include intentional geographic signals. Do not just tag your own physical address on every update. Tag neighboring landmarks, local supplier districts, and community hubs where your ideal customers spend their weekends. Tagging specific neighborhoods helps local algorithms connect your content with regional searchers. It also shows you are an active part of the surrounding business community. Need a hands-on agency to handle your local social growth? Reach out to HelloFides in our inbox.",
+      "hashtags": [
+        "#LocalBusiness",
+        "#SocialMediaTips"
+      ],
+      "source": "",
+      "photo_query": "coffee shop storefront exterior sunny morning",
+      "created_at": "2027-01-01T00:32:39.386080+06:00",
+      "posted": false,
+      "provider_used": "gemini_primary"
+    },
+    {
+      "id": "278222a2c7",
+      "mode": "company",
+      "platform": "Facebook - HelloFides",
+      "pillar": "stats",
+      "hook": "Customer retention starts inside your social comment section.",
+      "photocard_text": "76% of social media marketers report that social media customer service directly increases customer retention.",
+      "caption": "Social media is no longer just a digital billboard; it is your frontline customer support channel. According to HubSpot (2024), 76% of marketers report that social media customer care directly improves customer retention. When buyers ask questions about fulfillment, returns, or technical details, a fast and helpful response builds lasting loyalty. Ignoring comments or delaying responses can quickly cost you repeat buyers. At HelloFides, we manage both creative publishing and proactive engagement so your brand stays responsive. Visit hellofides.com or message us to learn more.",
+      "hashtags": [
+        "#CustomerRetention",
+        "#SocialMediaManagement"
+      ],
+      "source": "HubSpot, 2024",
+      "photo_query": "person typing message on smartphone screen",
+      "created_at": "2027-01-01T00:32:39.386080+06:00",
+      "posted": false,
+      "provider_used": "gemini_primary"
+    },
+    {
+      "id": "8fc96c0afc",
+      "mode": "company",
+      "platform": "Facebook - HelloFides",
+      "pillar": "howto",
+      "hook": "Turn a single customer review into three distinct posts.",
+      "photocard_text": "One review creates: 1. A short quote graphic. 2. A behind-the-scenes problem-solution story. 3. A breakdown of the exact service delivered.",
+      "caption": "You do not need dozens of new reviews each week to build strong social proof. Take one positive review and repurpose it three different ways across your calendar. First, create a clean quote graphic highlighting the client's biggest win. Second, write a story post detailing the specific challenge that client faced before working with you. Third, share a carousel breaking down the exact service or package they purchased. If you need an agency partner to turn client feedback into compelling social content, send HelloFides a message today.",
+      "hashtags": [
+        "#SocialProof",
+        "#ContentCreation"
+      ],
+      "source": "",
+      "photo_query": "flatlay notebook coffee glasses desk aesthetic",
+      "created_at": "2027-01-01T00:32:39.386080+06:00",
+      "posted": false,
+      "provider_used": "gemini_primary"
+    },
+    {
+      "id": "d7aa1652f4",
+      "mode": "company",
+      "platform": "Facebook - HelloFides",
+      "pillar": "lesson",
+      "hook": "Highly polished design templates were actually depressing our engagement.",
+      "photocard_text": "Over-designed templates often look like sponsored advertisements. Authentic, candid imagery builds higher trust and drives genuine interactions.",
+      "caption": "When a real estate firm brought us in, their feed looked like a glossy luxury magazine. Every image was heavily branded with complex borders, gradient shapes, and heavy typography. Engagement was virtually nonexistent. Why? Users automatically tuned out the posts because they looked like corporate sponsored ads. We replaced those rigid templates with candid walkthrough photos, raw team moments, and clean text slides. Inquiries grew because the brand finally felt approachable. If your social content needs an honest audit and management overhaul, visit hellofides.com or message us directly.",
+      "hashtags": [
+        "#BrandStrategy",
+        "#SocialMediaTips"
+      ],
+      "source": "",
+      "photo_query": "bright modern office desk architectural sketches",
+      "created_at": "2027-01-01T00:32:39.386080+06:00",
+      "posted": false,
+      "provider_used": "gemini_primary"
+    },
+    {
+      "id": "797923a2e8",
+      "mode": "company",
+      "platform": "Facebook - HelloFides",
+      "pillar": "strategy",
+      "hook": "Predictable posting schedules train your audience when to engage.",
+      "photocard_text": "Sporadic posting confuses algorithms and audiences alike. A consistent rhythm creates expectations and builds dependable community engagement.",
+      "caption": "Inconsistency hurts your reach more than imperfect design. When founders post four times in two days and then disappear for three weeks, algorithms struggle to categorize their accounts, and followers disengage. A predictable schedule—for instance, three high-value posts every week shared on weekday mornings, around 8-10 AM Eastern—trains your community to expect and anticipate your content. Routine builds credibility. At HelloFides, we manage complete publishing schedules so your business stays visible every single week. Want consistent social growth? Send a direct message to our Page inbox today.",
+      "hashtags": [
+        "#SocialMediaManagement",
+        "#ConsistencyIsKey"
+      ],
+      "source": "",
+      "photo_query": "planner notebook tablet on wooden desk",
+      "created_at": "2027-01-01T00:32:39.386080+06:00",
+      "posted": false,
+      "provider_used": "gemini_primary"
     }
   ],
   "personal": [
     {
-      "id": "79a5c2e84c",
+      "id": "a58e9c97f8",
+      "mode": "personal",
+      "platform": "LinkedIn - Personal",
+      "pillar": "strategy",
+      "hook": "Your distribution plan matters more than your publishing frequency.",
+      "photocard_text": "Posting five days a week means nothing if you have zero distribution plan for what happens after you hit publish.",
+      "caption": "Most small business owners treat posting like checking a box. You write a post, schedule it for 9 AM Eastern, and move on to your next task. But publishing is only twenty percent of the job. The real leverage comes from distribution. When we build strategies at HelloFides, we map out where a single asset travels after launch. Does it get linked in your weekly email newsletter? Does your sales team use it as a touchpoint for prospects? Do you pitch the core concept into industry Slack communities? If your content only lives in a single social feed, you are working five times harder than necessary for minimal return. Build a distribution checklist before you add another post to your calendar. How do you repurpose your top posts?",
+      "hashtags": [
+        "#SocialMediaStrategy",
+        "#ContentMarketing",
+        "#B2BMarketing",
+        "#SmallBusinessTips"
+      ],
+      "source": "",
+      "photo_query": "hands typing on modern workspace laptop",
+      "created_at": "2027-01-01T00:31:51.070548+06:00",
+      "posted": false,
+      "provider_used": "gemini_primary"
+    },
+    {
+      "id": "bf966c39bb",
+      "mode": "personal",
+      "platform": "LinkedIn - Personal",
+      "pillar": "stats",
+      "hook": "Customer care on social drives direct revenue.",
+      "photocard_text": "76% of consumers notice and appreciate when companies prioritize customer support on social channels.",
+      "caption": "Social media is no longer just an awareness billboard. It is your front-line customer service desk. According to the Sprout Social Index 2023, 76 percent of consumers notice and appreciate when companies prioritize customer support on social platforms. When someone leaves a comment asking about sizing for your DTC apparel brand, or a founder asks about software integrations on LinkedIn, an immediate, helpful response does more than solve a problem. It signals competence to every lurker reading the thread. Slow responses cost you real pipeline. At HelloFides, we treat community management as an extension of sales enablement. Faster response times consistently beat flashy production budgets when it comes to buyer trust. How quickly does your team respond to inbound public inquiries?",
+      "hashtags": [
+        "#CustomerExperience",
+        "#SocialMediaROI",
+        "#EcommerceGrowth",
+        "#MarketingStats"
+      ],
+      "source": "Sprout Social, 2023",
+      "photo_query": "smartphone screen notification desk coffee",
+      "created_at": "2027-01-01T00:31:51.070548+06:00",
+      "posted": false,
+      "provider_used": "gemini_primary"
+    },
+    {
+      "id": "7e60bbd7c8",
       "mode": "personal",
       "platform": "LinkedIn - Personal",
       "pillar": "howto",
-      "hook": "A quick way to find out why a post underperformed.",
-      "photocard_text": "Check the first three seconds of watch time or the hook line before blaming the topic. The idea usually isn't the problem.",
-      "caption": "When a post underperforms, the instinct is often to blame the topic - \"I guess people don't care about this\" - and move on to something else entirely. Before accepting that, I always check the entry point first: for video, the first three seconds of retention; for a static post, whether the hook line actually earns a second of attention. More often than I expected starting out, the topic was fine and the entry point was the actual problem - a slow opening shot, a vague first sentence, a caption that buried the interesting part two lines down. Fixing the entry point and trying a close variation of the same topic again frequently performs much better than the original attempt did. Topics deserve more than one try before you write them off, as long as each retry actually changes the opening instead of repeating the same weak entry point with different words around it.",
+      "hook": "Audit your bio using this five-second clarity test.",
+      "photocard_text": "Your bio should answer three things instantly: who you help, what problem you solve, and what to do next.",
+      "caption": "Most company profiles fail before a visitor even scrolls to their first post. Open your profile right now on mobile and check if an unfamiliar buyer can understand your offer in under five seconds. Your bio does not need clever taglines or jargon. It needs three plain-English sentences. First, define who you serve. Second, state the exact problem you eliminate. Third, give one single call to action, whether that is claiming a free trial, downloading a guide, or booking a discovery call. For a boutique fitness studio, that looks like: 'Helping busy professionals in downtown build sustainable strength. Drop in for your first class free below.' Clarity will always convert better than poetic branding. Take two minutes today to review your current profile bio.",
       "hashtags": [
         "#SocialMediaTips",
-        "#ContentPerformance",
-        "#MarketingTips",
-        "#HelloFides"
+        "#ConversionOptimization",
+        "#CopywritingTips",
+        "#BrandClarity"
       ],
       "source": "",
-      "photo_query": "analytics chart phone screen hand",
-      "created_at": "2026-12-26T22:48:20.022471+06:00",
+      "photo_query": "holding smartphone outdoors screen mockup",
+      "created_at": "2027-01-01T00:31:51.070548+06:00",
       "posted": false,
-      "provider_used": "local_bank"
+      "provider_used": "gemini_primary"
     },
     {
-      "id": "4d7af78fa8",
+      "id": "a3a9764156",
       "mode": "personal",
       "platform": "LinkedIn - Personal",
       "pillar": "lesson",
-      "hook": "I once ignored a quiet platform. That was a mistake.",
-      "photocard_text": "The platform with the smallest audience was where the most qualified leads were actually asking questions. Size isn't the same as relevance.",
-      "caption": "Early in managing a mix of accounts for one client, I put most of the effort into the platform with the biggest follower count and treated a smaller, quieter platform as an afterthought - occasional reposts, nothing original. It turned out that quieter platform, despite the much smaller audience, was where the most specific, purchase-ready questions were actually being asked in comments and messages, because the people there were further along in deciding to buy, not just browsing. I had been measuring importance by audience size instead of by audience intent, and it cost real inquiries for longer than it should have. Once I started treating that smaller platform as a priority instead of an afterthought - original content, faster replies - the inquiry volume from it noticeably picked up. The lesson was straightforward in hindsight: a smaller, more intentional audience can matter more than a bigger, more passive one, and it's worth checking where your real conversations are happening, not just where your biggest number lives.",
+      "hook": "Our highest converting content looked surprisingly unpolished.",
+      "photocard_text": "High production value can create distance. Simple, clear documentation often converts better than studio-grade creative.",
+      "caption": "Early in my career, I spent hours obsessing over pristine design templates, exact hex codes, and professional lighting for every asset. Then we ran an experiment for a B2B service company. Alongside their polished studio graphics, we tested plain-text breakdowns, raw screen recordings of their process, and unedited whiteboard sketches. The raw, process-focused posts generated four times more inbound consultation requests than the polished graphics. The lesson was clear: over-production often signals an advertisement, while simple documentation signals real expertise. People scroll past slick ad banners because their brains filter them out. When your content looks like honest notes from the field, decision-makers stop scrolling and pay attention. Focus your budget on message clarity rather than expensive visual effects. What asset style works best for you?",
       "hashtags": [
-        "#LessonsLearned",
-        "#SocialMediaStrategy",
         "#MarketingLessons",
-        "#HelloFides"
+        "#ContentStrategy",
+        "#LeadGeneration",
+        "#AgencyOwner"
       ],
       "source": "",
-      "photo_query": "small business owner desk laptop hands",
-      "created_at": "2026-12-26T22:48:20.022471+06:00",
+      "photo_query": "whiteboard marker notes meeting room",
+      "created_at": "2027-01-01T00:31:51.070548+06:00",
       "posted": false,
-      "provider_used": "local_bank"
+      "provider_used": "gemini_primary"
+    },
+    {
+      "id": "703c73ba19",
+      "mode": "personal",
+      "platform": "LinkedIn - Personal",
+      "pillar": "strategy",
+      "hook": "Build your content strategy around your sales objections.",
+      "photocard_text": "The fastest route to a full content pipeline is answering the exact objections your sales team hears every week.",
+      "caption": "If you ever run out of ideas for social content, talk to whoever answers your prospect calls. When founders tell me their content is dry, I ask them to list the top five reasons buyers hesitate before purchasing. Is it implementation time? Integration friction? Price comparison against cheaper alternatives? Every single hesitation is a dedicated social post waiting to be written. For a SaaS business, breaking down your average 14-day onboarding timeline eliminates fear before the first demo. For a local service contractor, explaining why low-bid quotes cost more long-term establishes authority. Content should handle objections early so discovery calls become straightforward closing conversations. When you address friction publicly, you attract better-qualified leads who already understand your value. What is the single biggest hesitation your buyers express?",
+      "hashtags": [
+        "#SalesEnablement",
+        "#B2BSales",
+        "#ContentStrategy",
+        "#MarketingStrategy"
+      ],
+      "source": "",
+      "photo_query": "notebook pen open laptop workspace",
+      "created_at": "2027-01-01T00:31:51.070548+06:00",
+      "posted": false,
+      "provider_used": "gemini_primary"
+    },
+    {
+      "id": "b6cdc0a893",
+      "mode": "personal",
+      "platform": "LinkedIn - Personal",
+      "pillar": "stats",
+      "hook": "Video content drives higher search discovery on LinkedIn.",
+      "photocard_text": "Video posts on LinkedIn see 5x more engagement than other content formats, driving significant professional reach.",
+      "caption": "If you are marketing to business buyers, text alone leaves major reach on the table. According to LinkedIn's official platform data from 2023, video content generates 5 times more engagement than standard text or static image posts. Professional audiences still read, but concise video allows founders and marketing leaders to demonstrate authentic domain knowledge fast. A two-minute screen walkthrough of a practical workflow or a concise perspective on industry shifts builds credibility that text alone cannot replicate. You do not need cinema cameras or teleprompters. A clean webcam, decent microphone, and clear points delivered directly to camera are sufficient. At HelloFides, we advise integrating at least one direct-to-camera piece each week to build genuine authority with corporate decision-makers. Have you tested native video on LinkedIn lately?",
+      "hashtags": [
+        "#LinkedInMarketing",
+        "#VideoStrategy",
+        "#B2BMarketing",
+        "#SocialMediaStats"
+      ],
+      "source": "LinkedIn, 2023",
+      "photo_query": "desk microphone recording podcast setup",
+      "created_at": "2027-01-01T00:31:51.070548+06:00",
+      "posted": false,
+      "provider_used": "gemini_primary"
+    },
+    {
+      "id": "a7e834e4b2",
+      "mode": "personal",
+      "platform": "LinkedIn - Personal",
+      "pillar": "howto",
+      "hook": "A simple framework to write scannable captions.",
+      "photocard_text": "Write your captions using three sections: The Core Reality, The Working Solution, and The Micro Action.",
+      "caption": "No one on social media reads unbroken blocks of dense text. If your post looks like a legal contract, people keep scrolling. Here is the three-part framework I use daily to keep captions scannable and impactful. First comes The Core Reality: state an undeniable observation or friction point in one or two sentences. Next is The Working Solution: give two to four concise bullet points detailing exactly how to fix that friction, without withholding practical details. Finally, close with The Micro Action: one singular question or direct next step for the reader. Short paragraphs give mobile eyes room to breathe, while deliberate line breaks pull readers down the page effortlessly. Save this simple structure and test it on your next draft.",
+      "hashtags": [
+        "#Copywriting",
+        "#ContentCreation",
+        "#SocialMediaManagement",
+        "#MarketingTips"
+      ],
+      "source": "",
+      "photo_query": "clean minimalist desk tablet pen",
+      "created_at": "2027-01-01T00:31:51.070548+06:00",
+      "posted": false,
+      "provider_used": "gemini_primary"
+    },
+    {
+      "id": "7bcc07106d",
+      "mode": "personal",
+      "platform": "LinkedIn - Personal",
+      "pillar": "lesson",
+      "hook": "Broad audiences hurt niche service businesses.",
+      "photocard_text": "Viral reach means nothing if the people engaging have zero budget, interest, or need for your actual service.",
+      "caption": "Early on, I celebrated when a post picked up massive traction and thousands of impressions. But when I checked the backend analytics, zero pipeline came from that spike. The post had touched a broad, generic workplace topic that attracted casual browsers rather than paying decision-makers. That experience shifted how HelloFides approaches measurement entirely. Today, I would rather a post get three hundred views from targeted marketing directors or commercial real estate founders than fifty thousand views from random accounts. Specificity filters your audience automatically. When your content tackles nuanced operational challenges, your vanity metrics drop, but your conversion quality skyrockets. Stop optimizing for broad applause and start optimizing for qualified relevance. Focus your content on the twenty people in your sector who actually write checks. What metric do you prioritize?",
+      "hashtags": [
+        "#B2BStrategy",
+        "#MarketingLessons",
+        "#QualityOverQuantity",
+        "#AgencyGrowth"
+      ],
+      "source": "",
+      "photo_query": "business analytics graph report wooden table",
+      "created_at": "2027-01-01T00:31:51.070548+06:00",
+      "posted": false,
+      "provider_used": "gemini_primary"
+    },
+    {
+      "id": "4f8a72b5ed",
+      "mode": "personal",
+      "platform": "LinkedIn - Personal",
+      "pillar": "strategy",
+      "hook": "Stop archiving your best-performing social content.",
+      "photocard_text": "Your audience forgets your best posts after ninety days. Build an evergreen rotation for your proven winners.",
+      "caption": "Most brands publish their strongest post once, collect comments, and let it disappear forever into their archive. That is a massive waste of proven assets. The reality of social algorithms is that only a small fraction of your audience saw that post the first time. Three months later, you have hundreds of new followers who never encountered it at all. Pull your top five highest-performing posts from last quarter right now. Update the opening line, refine the examples to reflect current trends, adjust the graphic, and schedule them back into your feed. Strong ideas deserve consistent repetition, not single-use retirement. Top media companies rely on syndication; your company page should do the exact same thing to maximize ROI on content creation. Which post from earlier this year deserves a second run?",
+      "hashtags": [
+        "#ContentRepurposing",
+        "#SocialMediaGrowth",
+        "#MarketingROI",
+        "#StrategyTips"
+      ],
+      "source": "",
+      "photo_query": "calendar planner open on desk with coffee",
+      "created_at": "2027-01-01T00:31:51.070548+06:00",
+      "posted": false,
+      "provider_used": "gemini_primary"
+    },
+    {
+      "id": "360d18806d",
+      "mode": "personal",
+      "platform": "LinkedIn - Personal",
+      "pillar": "stats",
+      "hook": "Short videos under sixty seconds maintain peak retention.",
+      "photocard_text": "Videos under 60 seconds retain an average of 53% of viewers until the final frame.",
+      "caption": "Capturing attention is relatively simple, but holding it requires tight editing discipline. According to the Vidyard Video Benchmarks Report 2023, videos under 60 seconds maintain an average viewer retention rate of 53 percent through the final frame, dropping steeply once runtimes cross the two-minute mark. For founders and product teams creating short-form walkthroughs, every second past forty-five seconds must earn its place. Cut out prolonged throat-clearing introductions, remove conversational pauses, and dive directly into the operational tip within the first two seconds. If your educational video drags, viewers swipe away before reaching your call to action. Keep your core concepts focused on one single problem per clip. Measure retention drop-off in your analytics to tighten your pacing. What is your average video completion rate right now?",
+      "hashtags": [
+        "#VideoMarketing",
+        "#ContentPerformance",
+        "#VideoStats",
+        "#SocialMediaInsights"
+      ],
+      "source": "Vidyard, 2023",
+      "photo_query": "digital camera lens recording video studio",
+      "created_at": "2027-01-01T00:31:51.070548+06:00",
+      "posted": false,
+      "provider_used": "gemini_primary"
     }
   ],
   "last_refill_attempt": {
-    "company": "2026-12-26",
-    "personal": "2026-12-26"
+    "company": "2026-12-31",
+    "personal": "2026-12-31"
   }
 }
