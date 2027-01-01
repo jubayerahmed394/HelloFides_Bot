@@ -1,24 +1,6 @@
 {
   "company": [
     {
-      "id": "f1ef4cbd7c",
-      "mode": "company",
-      "platform": "Facebook - HelloFides",
-      "pillar": "howto",
-      "hook": "The fastest way to get more comments on your posts.",
-      "photocard_text": "End with a specific, easy-to-answer question, not a generic \"thoughts?\". Specific questions get specific replies.",
-      "caption": "Ending a post with \"thoughts?\" rarely gets a response, because it's too open-ended for most people to bother answering. Swapping that for a specific, low-effort question - one with an easy, obvious answer like picking between two options or naming a favorite from a short list - tends to get noticeably more replies, because there's almost nothing to think about before typing one. More comments also tends to help the post get shown to more people in the first place, so this small wording change can have a bigger effect than it looks like it should. Try it on your next post and see what happens to your comment count. We're happy to help you brainstorm a few if you'd like.",
-      "hashtags": [
-        "#SocialMediaTips",
-        "#FacebookMarketing"
-      ],
-      "source": "",
-      "photo_query": "phone comment bubble icon mockup",
-      "created_at": "2026-12-26T22:49:03.995617+06:00",
-      "posted": false,
-      "provider_used": "local_bank"
-    },
-    {
       "id": "31588b139f",
       "mode": "company",
       "platform": "Facebook - HelloFides",
@@ -200,26 +182,6 @@
     }
   ],
   "personal": [
-    {
-      "id": "a58e9c97f8",
-      "mode": "personal",
-      "platform": "LinkedIn - Personal",
-      "pillar": "strategy",
-      "hook": "Your distribution plan matters more than your publishing frequency.",
-      "photocard_text": "Posting five days a week means nothing if you have zero distribution plan for what happens after you hit publish.",
-      "caption": "Most small business owners treat posting like checking a box. You write a post, schedule it for 9 AM Eastern, and move on to your next task. But publishing is only twenty percent of the job. The real leverage comes from distribution. When we build strategies at HelloFides, we map out where a single asset travels after launch. Does it get linked in your weekly email newsletter? Does your sales team use it as a touchpoint for prospects? Do you pitch the core concept into industry Slack communities? If your content only lives in a single social feed, you are working five times harder than necessary for minimal return. Build a distribution checklist before you add another post to your calendar. How do you repurpose your top posts?",
-      "hashtags": [
-        "#SocialMediaStrategy",
-        "#ContentMarketing",
-        "#B2BMarketing",
-        "#SmallBusinessTips"
-      ],
-      "source": "",
-      "photo_query": "hands typing on modern workspace laptop",
-      "created_at": "2027-01-01T00:31:51.070548+06:00",
-      "posted": false,
-      "provider_used": "gemini_primary"
-    },
     {
       "id": "bf966c39bb",
       "mode": "personal",

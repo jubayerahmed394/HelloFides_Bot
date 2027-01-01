@@ -8653,6 +8653,38 @@
         "source_url": "https://unsplash.com/photos/text-Wt33T42JNCM",
         "license_note": "Unsplash License - free for commercial use. Attribution required: \"Photo by Tamanna Rumee on Unsplash\" (unsplash.com/license)."
       }
+    },
+    "a58e9c97f8": {
+      "entry": {
+        "id": "a58e9c97f8",
+        "mode": "personal",
+        "platform": "LinkedIn - Personal",
+        "pillar": "strategy",
+        "hook": "Your distribution plan matters more than your publishing frequency.",
+        "photocard_text": "Posting five days a week means nothing if you have zero distribution plan for what happens after you hit publish.",
+        "caption": "Most small business owners treat posting like checking a box. You write a post, schedule it for 9 AM Eastern, and move on to your next task. But publishing is only twenty percent of the job. The real leverage comes from distribution. When we build strategies at HelloFides, we map out where a single asset travels after launch. Does it get linked in your weekly email newsletter? Does your sales team use it as a touchpoint for prospects? Do you pitch the core concept into industry Slack communities? If your content only lives in a single social feed, you are working five times harder than necessary for minimal return. Build a distribution checklist before you add another post to your calendar. How do you repurpose your top posts?",
+        "hashtags": [
+          "#SocialMediaStrategy",
+          "#ContentMarketing",
+          "#B2BMarketing",
+          "#SmallBusinessTips"
+        ],
+        "source": "",
+        "photo_query": "hands typing on modern workspace laptop",
+        "created_at": "2027-01-01T00:31:51.070548+06:00",
+        "posted": false,
+        "provider_used": "gemini_primary"
+      },
+      "layout_key": "L2",
+      "chat_id": 8789122019,
+      "message_id": 1200,
+      "photo_credit": {
+        "source": "unsplash",
+        "id": "WMUjulF5wOY",
+        "photographer": "Aleksandra Sapozhnikova",
+        "source_url": "https://unsplash.com/photos/woman-working-on-a-laptop-with-notebook-and-notebook-WMUjulF5wOY",
+        "license_note": "Unsplash License - free for commercial use. Attribution required: \"Photo by Aleksandra Sapozhnikova on Unsplash\" (unsplash.com/license)."
+      }
     }
   },
   "pending_topics": {},
